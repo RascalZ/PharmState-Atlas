@@ -28,6 +28,13 @@ def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 
+def original_path(recorded_path):
+    path = Path(recorded_path)
+    if path.parts[0] == "ODRP修正_20261104":
+        path = Path("PharmState-Research", *path.parts[1:])
+    return HERE.parents[1] / path
+
+
 def validate_records(csv_rows, definitions):
     signatures = {row["signature_id"]: row for row in definitions}
     require(len(signatures) == 11, "Expected eleven distinct source-specific signatures")
@@ -94,7 +101,7 @@ def load(verify_originals):
         data = (HERE / "sources" / item["filename"]).read_bytes()
         require(digest(data) == item["sha256"], "Frozen hash mismatch: " + key)
         if verify_originals:
-            require(data == (HERE.parents[1] / item["source_path"]).read_bytes(), "Original has changed: " + key)
+            require(data == original_path(item["source_path"]).read_bytes(), "Original has changed: " + key)
         sources.append((key, item["source_path"], item["sha256"], item["row_count"]))
         if key == "signature-definitions":
             definitions = json.loads(data)
@@ -110,7 +117,7 @@ def load(verify_originals):
         csv_rows[key] = rows
     validate_records(csv_rows, definitions)
     if verify_originals:
-        merged_path = HERE.parents[1] / manifest["sources"]["krieger-response"]["crosscheck"]
+        merged_path = original_path(manifest["sources"]["krieger-response"]["crosscheck"])
         with merged_path.open(encoding="utf-8-sig", newline="") as stream:
             merged = {(r["pdo_id"], r["drug"]): r for r in csv.DictReader(stream)}
         require(len(merged) == 72, "Unexpected number of cross-check pairs")

@@ -11,7 +11,7 @@ from pathlib import Path
 from supplementary_tables import OUTPUT, extract
 
 ROOT = Path(__file__).resolve().parents[1]
-REPAIR = ROOT / "ODRP修正_20261104"
+REPAIR = ROOT / "PharmState-Research"
 MAN = REPAIR / "manuscript"
 SITE = ROOT / "PharmState Atlas"
 SNAP = SITE / "analysis-data/snapshot"
@@ -72,6 +72,8 @@ def check_atlas(strict):
         path = Path(src["path"])
         if path.parts[0] == "LumenAtlas":
             path = Path("PharmState Atlas", *path.parts[1:])
+        elif path.parts[0] == "ODRP修正_20261104":
+            path = Path("PharmState-Research", *path.parts[1:])
         file = ROOT / path
         if not strict and not file.exists() and key == "utrecht-response":
             continue

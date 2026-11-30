@@ -16,7 +16,7 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 PROJECT = HERE.parents[1]
-REPAIR = PROJECT / "ODRP修正_20261104"
+REPAIR = PROJECT / "PharmState-Research"
 EXPLORATION = REPAIR / "exploration"
 HISTORY = EXPLORATION / "pdac_predicted_sr_20261105" / "summaries"
 UTRECHT = EXPLORATION / "utrecht_irinotecan_bulk_pilot_20261124" / "tables"

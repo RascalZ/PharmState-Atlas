@@ -20,13 +20,13 @@ Krieger 的预设主签名与同药替代签名保留原始来源。常规 AUC �
 
 ## 复跑
 
-在分析型文章课题目录（含 `PharmState Atlas` 和 `ODRP修正_20261104`）打开 PowerShell。构建需要 NumPy。配置本地服务时保留 `analysis-data/snapshot` 与来源目录的相对关系。
+在分析型文章课题目录（含 `PharmState Atlas` 和 `PharmState-Research`）打开 PowerShell。构建需要 NumPy。配置本地服务时保留 `analysis-data/snapshot` 与来源目录的相对关系。
 
 ```powershell
 python -B -X utf8 './PharmState Atlas/analysis-data/build.py'
-python -B -X utf8 './ODRP修正_20261104/exploration/pharmstate_tools_20261130/webdata/verify_snapshot.py'
+python -B -X utf8 './PharmState-Research/exploration/pharmstate_tools_20261130/webdata/verify_snapshot.py'
 & './PharmState Atlas/Start-Preview.ps1' -Restart
-python -B -X utf8 './ODRP修正_20261104/exploration/pharmstate_tools_20261130/webdata/verify_snapshot.py' --http
+python -B -X utf8 './PharmState-Research/exploration/pharmstate_tools_20261130/webdata/verify_snapshot.py' --http
 ```
 
 构建在全部来源核对后写入按内容指纹命名的文件，最后原子切换清单。复核脚本逐行比对来源，用独立的平均秩算法再次计算可估的供者相关系数。运行结果分别保存为 `file_checks.json` 与 `http_checks.json`。

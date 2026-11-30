@@ -12,7 +12,7 @@ from openpyxl import load_workbook
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "PharmState Atlas"
-UTRECHT = ROOT / "ODRP修正_20261104/exploration/utrecht_irinotecan_bulk_pilot_20261124"
+UTRECHT = ROOT / "PharmState-Research/exploration/utrecht_irinotecan_bulk_pilot_20261124"
 WORKBOOK_URLS = (
     "https://www.ebi.ac.uk/biostudies/files/S-EPMC6428276/NIHMS82103-supplement-Supp_Table_S2.xlsx",
     "https://ars.els-cdn.com/content/image/1-s2.0-S0092867415003736-mmc3.xlsx",

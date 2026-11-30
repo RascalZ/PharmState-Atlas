@@ -7,7 +7,7 @@ from xml.etree import ElementTree
 from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / "ODRP修正_20261104/manuscript/round2_spacing_20261127/补充结果与图注.docx"
+SOURCE = ROOT / "PharmState-Research/manuscript/round2_spacing_20261127/补充结果与图注.docx"
 OUTPUT = ROOT / "reproduce/supplementary"
 WORD = {"w": "http://schemas.openxmlformats.org/wordprocessingml/2006/main"}
 TABLES = (

@@ -15,7 +15,7 @@ An existing copy of the authors’ **Supplemental Table S2** can be supplied wit
 The independent tool audit compares each payload with its registered sources and checks rank correlations and censoring. To rebuild both snapshots into a separate directory, use the second command below after installing NumPy. Compare the two logical payload digests in the new manifest with the [frozen manifest](../PharmState%20Atlas/analysis-data/snapshot/manifest.json).
 
 ```powershell
-python -B -X utf8 "ODRP修正_20261104/exploration/pharmstate_tools_20261130/webdata/verify_snapshot.py"
+python -B -X utf8 "PharmState-Research/exploration/pharmstate_tools_20261130/webdata/verify_snapshot.py"
 python -B -X utf8 "PharmState Atlas/analysis-data/build.py" --output "$env:TEMP/PharmState-rebuilt"
 ```
 
@@ -41,5 +41,5 @@ The website listens at `http://127.0.0.1:4177/` and the MySQL instance at `127.0
 ```powershell
 python -B -X utf8 "PharmState Atlas/checks/verify_search_api.py"
 python -B -X utf8 "PharmState Atlas/checks/verify_figure_api.py"
-python -B -X utf8 "ODRP修正_20261104/exploration/pharmstate_tools_20261130/webdata/verify_snapshot.py" --http
+python -B -X utf8 "PharmState-Research/exploration/pharmstate_tools_20261130/webdata/verify_snapshot.py" --http
 ```

@@ -9,8 +9,8 @@ const snapshot = new URL('../analysis-data/snapshot/', import.meta.url);
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 const sourceRoots = [
   'PharmState Atlas/evidence/sources/',
-  'ODRP修正_20261104/exploration/',
-  'ODRP修正_20261104/scoring/'
+  'PharmState-Research/exploration/',
+  'PharmState-Research/scoring/'
 ];
 
 export async function analysisReader(catalogRelease, resource) {
@@ -34,8 +34,10 @@ export async function analysisReader(catalogRelease, resource) {
     async source(key) {
       if (!Object.hasOwn(manifest.sources,key)) return null;
       const entry = manifest.sources[key];
-      // Frozen releases record the original site folder in their source addresses.
-      const sourcePath = entry.path.replace(/^LumenAtlas\/evidence\/sources\//, 'PharmState Atlas/evidence/sources/');
+      // Earlier inventories retain the directory names used at the time of the analysis.
+      const sourcePath = entry.path
+        .replace(/^LumenAtlas\/evidence\/sources\//, 'PharmState Atlas/evidence/sources/')
+        .replace(/^ODRP修正_20261104\//, 'PharmState-Research/');
       const target = path.resolve(project,sourcePath);
       const relative = path.relative(project,target).split(path.sep).join('/');
       if (relative !== sourcePath || !sourceRoots.some(prefix=>relative.startsWith(prefix)) ||

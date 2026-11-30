@@ -4,9 +4,9 @@
 
 | Research material | Entry point |
 | --- | --- |
-| Author-reviewed manuscript, v3.2, 30 November 2026 | [Manuscript PDF](ODRP修正_20261104/manuscript/utrecht_v3.2_20261130/作者审定稿_v3.2.pdf) · [Editable Word file](ODRP修正_20261104/manuscript/utrecht_v3.2_20261130/作者审定稿_v3.2.docx) |
-| Six main figures and supplementary figures S1–S18 | [Figure and source guide](docs/analysis.md) · [Supplementary figure booklet](ODRP修正_20261104/manuscript/utrecht_v3.2_20261130/Supplementary_Figures_S1-S18.pdf) |
-| Data and methods | [Source editions, assay definitions and access](docs/data-sources.md) · [Analysis scripts and tables](ODRP修正_20261104/exploration/) |
+| Author-reviewed manuscript, v3.2, 30 November 2026 | [Manuscript PDF](PharmState-Research/manuscript/utrecht_v3.2_20261130/作者审定稿_v3.2.pdf) · [Editable Word file](PharmState-Research/manuscript/utrecht_v3.2_20261130/作者审定稿_v3.2.docx) |
+| Six main figures and supplementary figures S1–S18 | [Figure and source guide](docs/analysis.md) · [Supplementary figure booklet](PharmState-Research/manuscript/utrecht_v3.2_20261130/Supplementary_Figures_S1-S18.pdf) |
+| Data and methods | [Source editions, assay definitions and access](docs/data-sources.md) · [Analysis scripts and tables](PharmState-Research/exploration/) |
 | Interactive database | [Website source](PharmState%20Atlas/) · [Build and run the local preview](docs/local-preview.md) · [OpenAPI definition](PharmState%20Atlas/web/public/openapi.json) |
 
 The catalog contains 11 studies. Seven contribute 747 searchable records in this edition. The records comprise 483 figure-source comparisons, 132 culture-by-signature scores and 132 measured assay observations. The latter include 72 pancreatic organoid–drug pairs and 60 repeated irinotecan measurements on 19 colorectal organoid lines from 18 donors. Record counts describe different experimental units.
@@ -27,4 +27,4 @@ The release stores derived research tables. The 60 source observations from Utre
 
 ## Release scope
 
-The paper is v3.2. The separate website catalog release is `r1-table1-20261124-s6` and the analysis snapshot is `pharmstate-tools-20261130`. The catalog is designated `local_preview`. The frozen eligibility decisions continue to govern use of each study. Cell-level reruns also require the corresponding expression inputs, assay metadata and study-specific protocols. [Eligibility errata](ODRP修正_20261104/cohort/eligibility_errata_20261104.json) · [Release decision](ODRP修正_20261104/current_repair_release.json)
+The paper is v3.2. The separate website catalog release is `r1-table1-20261124-s6` and the analysis snapshot is `pharmstate-tools-20261130`. The catalog is designated `local_preview`. The frozen eligibility decisions continue to govern use of each study. Cell-level reruns also require the corresponding expression inputs, assay metadata and study-specific protocols. [Eligibility errata](PharmState-Research/cohort/eligibility_errata_20261104.json) · [Release decision](PharmState-Research/current_repair_release.json)

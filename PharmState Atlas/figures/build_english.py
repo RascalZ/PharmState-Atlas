@@ -21,9 +21,10 @@ CULTURES = {
 def translate(key, value):
     if key == "culture_model" and value in CULTURES:
         return CULTURES[value]
-    if key == "count_source" and value.startswith("ODRP修正_20261104/"):
-        # The English copy gives the path relative to the frozen repair-release root.
-        return value.removeprefix("ODRP修正_20261104/")
+    if key == "count_source":
+        for prefix in ("PharmState-Research/", "ODRP修正_20261104/"):
+            if value.startswith(prefix):
+                return value.removeprefix(prefix)
     if re.search(r"[\u3400-\u9fff]", value):
         raise ValueError(f"Unmapped source text in {key}")
     return value
