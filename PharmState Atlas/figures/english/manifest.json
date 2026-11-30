@@ -1,0 +1,26 @@
+{
+  "1A": {
+    "filename": "Fig1A_source.csv",
+    "rows": 42,
+    "originalSha256": "ab2cb85581a4fbf7be001e1957bcab101abb429a14592e5e03888f362fca0a6d",
+    "englishSha256": "eec45663dc1e4af37a2d89be1d6d1fcd960c193ebcc16bed32765625bd182f77"
+  },
+  "1B": {
+    "filename": "Fig1B_source.csv",
+    "rows": 400,
+    "originalSha256": "27ae6460b44f14f59bf43d1d122788774d9632de08590d92e99a428c3e083a06",
+    "englishSha256": "27ae6460b44f14f59bf43d1d122788774d9632de08590d92e99a428c3e083a06"
+  },
+  "1C": {
+    "filename": "Fig1C_source.csv",
+    "rows": 9,
+    "originalSha256": "e3154b19f6cb0179160fe7e5db267770cbc1b492855e6a6e69e75db87302959f",
+    "englishSha256": "e3154b19f6cb0179160fe7e5db267770cbc1b492855e6a6e69e75db87302959f"
+  },
+  "2": {
+    "filename": "figure2_actual_rates_source.csv",
+    "rows": 32,
+    "originalSha256": "409dcc1213043a2d16ad813d3de32fae0fc25c469af30c34977c6cf92a153cb6",
+    "englishSha256": "359f7410dcd2b8b9f64b5dca624afbfd66f22b8cfdeabf73383dcb73a07d7dd1"
+  }
+}

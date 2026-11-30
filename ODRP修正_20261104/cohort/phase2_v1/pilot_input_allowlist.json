@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T09:00:42.639916+00:00",
+  "policy": "Reject unlisted datasets or any sample-axis mismatch; separately verify expression contract",
+  "production_release": false,
+  "datasets": {
+    "GSE102064": {
+      "local_sample_ids": [
+        "GSM2722663",
+        "GSM2722664"
+      ],
+      "canonical_sample_keys": [
+        "GSE102064:GSM2722663",
+        "GSE102064:GSM2722664"
+      ],
+      "GSM_accessions": [
+        "GSM2722663",
+        "GSM2722664"
+      ],
+      "identity_gate": "passed",
+      "expression_gate": "requires_source_and_axis_validation_before_run",
+      "purpose": "algorithm_regression_only"
+    },
+    "GSE172016": {
+      "local_sample_ids": [
+        "UK1225",
+        "UK1226",
+        "UK1236",
+        "UK1254",
+        "UK1393",
+        "UK2238",
+        "UK2326"
+      ],
+      "canonical_sample_keys": [
+        "GSE172016:GSM5346213",
+        "GSE172016:GSM5346214",
+        "GSE172016:GSM5346215",
+        "GSE172016:GSM5346216",
+        "GSE172016:GSM5346217",
+        "GSE172016:GSM5346218",
+        "GSE172016:GSM5346219"
+      ],
+      "GSM_accessions": [
+        "GSM5346213",
+        "GSM5346214",
+        "GSM5346215",
+        "GSM5346216",
+        "GSM5346217",
+        "GSM5346218",
+        "GSM5346219"
+      ],
+      "identity_gate": "passed",
+      "expression_gate": "requires_source_and_axis_validation_before_run",
+      "purpose": "small_PDO_scoring_pilot_no_claim_of_drug_response_validation"
+    }
+  },
+  "GSE217956": "excluded_this_period_despite_expression_repair_identity_unresolved"
+}

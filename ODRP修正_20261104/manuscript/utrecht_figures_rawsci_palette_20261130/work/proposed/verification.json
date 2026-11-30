@@ -1,0 +1,54 @@
+{
+  "upstream_figure_skill_commit": "1df9940dd01ac939f072b12fe28d6353b79b90f9",
+  "rerun_from_project_python": "F:\\课题\\类器官数据\\ODRP修正_20261104\\manuscript\\utrecht_figures_rawsci_palette_20261130\\work\\proposed\\render.py",
+  "input_digests_and_rows": {
+    "exploration/pdac_r4_source_matched_controls_20261106/tables/all_primary_target_pathways.csv": {
+      "rows": 6384,
+      "sha256": "81267828f4d314fd1216590918ec8505277e294c9b035efe9692d4dd20159ebc"
+    },
+    "exploration/pdac_r4_source_matched_controls_20261106/tables/paired_reference_endpoints.csv": {
+      "rows": 399,
+      "sha256": "15e65e4ec81e4ca05460174c5896d57b5542a8b7d03df06d4c8786524c581f6a"
+    },
+    "exploration/r3_irinotecan_crc_multiome_20261120/figures/R3_B_tumour_normal_irinotecan_source.csv": {
+      "rows": 36,
+      "sha256": "3ce6451dc7b53f03f15ea916da1ce98413fee3add652b611f9861a96edcac269"
+    }
+  },
+  "data_preservation": {
+    "paclitaxel": "16 observed NES, two banks of 199 pairs evaluated on the identical combinations; 4 and 78 pairs met the unrounded minimum.",
+    "irinotecan": "18 donor–method rows for the prespecified 164-gene universe, 9 donors per method, each paired between adjacent normal and tumor. The reported response is the within-line high-minus-low expression contrast. Donor means have equal weights."
+  },
+  "pages": {
+    "Paclitaxel_enrichment": {
+      "width_mm": 183.0,
+      "height_mm": 174.0,
+      "png_pixels": [
+        2161,
+        2055
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "numeric_labels_equal_to_approved_english_pdf": true,
+      "vector_artwork": true,
+      "cjk_characters": 0
+    },
+    "Irinotecan_paired": {
+      "width_mm": 182.74,
+      "height_mm": 175.68,
+      "png_pixels": [
+        2161,
+        2078
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "numeric_labels_equal_to_approved_english_pdf": true,
+      "vector_artwork": true,
+      "cjk_characters": 0
+    }
+  }
+}

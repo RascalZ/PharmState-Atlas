@@ -1,0 +1,2 @@
+﻿source_file,source_line,pair_id,family,method,mode,n_common_genes,rho_logFC,rho_rank_statistic
+exploration/pdac_r4_source_matched_controls_20261106/tables/all_source_gene_effect_correlations.csv,4,real,real,bcs,full,16249,-0.4582614263373091,-0.4643928828546546

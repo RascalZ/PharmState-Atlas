@@ -1,0 +1,87 @@
+{
+  "created_at_utc": "2026-11-04T09:00:42.740908+00:00",
+  "policy_version": "conservative_patient_and_sample_identity_v1",
+  "unit_decisions": {
+    "excluded_identity_unresolved": 1391,
+    "identity_candidate_pending_expression": 404,
+    "reference_only_not_current_PDO_pilot": 86
+  },
+  "unit_decisions_by_modality": {
+    "bulk": {
+      "excluded_identity_unresolved": 1346,
+      "identity_candidate_pending_expression": 250,
+      "reference_only_not_current_PDO_pilot": 68
+    },
+    "single-cell": {
+      "identity_candidate_pending_expression": 154,
+      "reference_only_not_current_PDO_pilot": 18,
+      "excluded_identity_unresolved": 45
+    }
+  },
+  "sc_cell_decisions": {
+    "excluded_identity_unresolved": 139520,
+    "identity_candidate_pending_expression": 157704,
+    "reference_only_not_current_PDO_pilot": 65039
+  },
+  "candidate_cell_index_rows": 157704,
+  "actual_pilot_datasets": [
+    "GSE102064",
+    "GSE172016"
+  ],
+  "all_candidate_data_scientifically_released": false,
+  "source_registry_unchanged": true,
+  "original_files_deleted": false,
+  "reclassified_12863_single_cell_columns": "Retained in source quarantine table; not automatically added to bulk or pilot",
+  "inputs": {
+    "studies": {
+      "path": "F:\\课题\\类器官数据\\ODRP修正_20261104\\identity\\studies\\study_registry.csv",
+      "sha256": "624c82e87d28efa86eb8ca9492e4c8a25a05a54581c4dd6fc5c24e57aae4c25a"
+    },
+    "bulk": {
+      "path": "F:\\课题\\类器官数据\\ODRP修正_20261104\\identity\\studies\\bulk_sample_registry.csv",
+      "sha256": "13c02d2afa5ad8ea9a719b8518ddedc990e5276f623fd907f1fe8eca587930e6"
+    },
+    "sc_samples": {
+      "path": "F:\\课题\\类器官数据\\ODRP修正_20261104\\identity\\cells\\sample_identity.csv",
+      "sha256": "e419a3cfd715f3b8e70a839fed797bdbd0f92a0ecde1fd5b433b263887c2fa08"
+    },
+    "sc_cells": {
+      "path": "F:\\课题\\类器官数据\\ODRP修正_20261104\\identity\\cells\\cell_identity.csv",
+      "sha256": "944f3394f17a29a554e4953b48824c214841f3d20dbec9f8c134cbc8e8d15e7b"
+    },
+    "reclassified_cells": {
+      "path": "F:\\课题\\类器官数据\\ODRP修正_20261104\\identity\\studies\\quarantined_cell_index.csv",
+      "sha256": "d8b991312617a471db45b56a03a6e5fa47818829cf47951066a47e318ce5c108"
+    }
+  },
+  "outputs": {
+    "candidate_cell_index.csv": {
+      "sha256": "f8e68c0293cb60b657f3c30fce3dbdc8fd13a07c8db5b4b6c79d58ab02b3fc90",
+      "bytes": 9899708
+    },
+    "excluded_identity_units.csv": {
+      "sha256": "2da1b410c323d5bb44a00507e1496e7896ab1bb0e27c3521e9e6e29759c4407d",
+      "bytes": 458477
+    },
+    "identity_candidate_units.csv": {
+      "sha256": "5f869e61f3c750a5bb2f7a595585be730c3b384cccd6e0b40155fda13f7606d6",
+      "bytes": 146048
+    },
+    "identity_scope_registry.csv": {
+      "sha256": "c81fba5333ac8be19b0cc4a8aa91daa7d80038ff25c310b5514d834ca47f8b35",
+      "bytes": 637257
+    },
+    "known_reference_units.csv": {
+      "sha256": "7214e23e6c99e2a4b240ea12c3628303a653e1138f82fab104eb54baa1721e21",
+      "bytes": 33096
+    },
+    "pilot_input_allowlist.json": {
+      "sha256": "04ba1b586c287c712489a38938bbb36200d294b5363b8bbec4b4c514f61c3b72",
+      "bytes": 1630
+    },
+    "study_disposition.csv": {
+      "sha256": "545746354a7073446db4d5d48ad45fb7c1c88b8e02f71afa3af4d64f91fa6241",
+      "bytes": 2354
+    }
+  }
+}

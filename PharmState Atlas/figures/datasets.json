@@ -1,0 +1,6 @@
+{
+  "1A":{"key":"cycle-rna","label":"Donor-level cell-cycle RNA differences","original":"Fig1A_source.csv"},
+  "1B":{"key":"matched-sets","label":"Matched gene-set controls","original":"Fig1B_source.csv"},
+  "1C":{"key":"paired-rna-atac","label":"Same-nucleus RNA and chromatin accessibility","original":"Fig1C_source.csv"},
+  "2":{"key":"joint-low","label":"Joint-low events and denominators across three programs","original":"figure2_actual_rates_source.csv"}
+}

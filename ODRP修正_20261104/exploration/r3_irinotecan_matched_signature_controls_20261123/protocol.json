@@ -1,0 +1,34 @@
+{
+  "frozen_at": "2026-11-23T14:25:54+08:00",
+  "version": "1.0",
+  "primary": [
+    "GSE294559",
+    "Krieger2021_PDAC"
+  ],
+  "possible_extension": [
+    "GSE297148",
+    "GSE214295",
+    "GSE173278",
+    "GSE185214"
+  ],
+  "known": "Frozen two-method high vs low real CRC +0.0878 (8/9), Krieger +0.1771 (12/12). Old CRC 199 replaced readout, here only grouping genes change.",
+  "seed": 20898261123,
+  "planned_per_study": 199,
+  "real_signature": "sig-20898",
+  "response": "fixed 164 mean log1p(CP10k); no signature dependence of outcome",
+  "unit_and_scoring": "Frozen raw UMI, exact native features and cell IDs. UCell 2.8.0 average ties, maxRank=1500, actual measured arm size. Beyondcell original signed arms on log1p CP10k, sample SD, sign difference rounded to 2 decimals, >=50 detected across arms; min 200 mapped per arm in each eligible unit. Strict original quartile rules; >=400 finite, 4 distinct, >=100 each tail. Test both parents then S/S vs R/R; ties never middle or tail.",
+  "mapping": "500 disjoint named slots, up250/down250. Exact vector of measured/absent across raw unit axes (within both studies for shared bank). Absent slots get genuine off-platform GENCODE v44 or other verified native human gene names; no expression imputation. Exclude true genes, all 164 outcomes, ambiguous technical keys, and numeric duplicate variants of excluded symbols.",
+  "matching": "For each native gene use culture mean log1p(CP10k) and fraction RNA counts>0, aggregate equal units per donor then equal donors per study. Shared kNN in four raw standardized features (two per study), plus two rank-percentile coordinates per study. Scale using all measured features; rank coordinates weighted 0.5. Same measured-mask first, prioritized large feature norm/rare strata first; random pick without replacement from up to 24 nearest unused candidates. Independent replicate seeds. Keep every failure and no redraw for effects. Same name cannot occur twice in a set. Matching uses no cycle phenotype or correlations. Off-axis slots compete in their own mask.",
+  "match_QC": "Each arm must preserve mapped counts in every unit, physical 250 slots. Per study and arm on measured genes: absolute difference of equal-donor mean expression/detection divided by pooled arm SD <=0.10 for both, two-sample KS statistic <=0.12 for both, 95th percentile across units of absolute arm mean detection gap <=0.03 and expression gap <=0.05. A failed list is not used in a qualified rank.",
+  "bank_choice": "Try 199 common lists first, before any control outcomes. If at least 190/199 simultaneously pass in both studies, use common bank in both; otherwise generate exactly 199 study-specific lists per study from separate fixed seed streams. No tuning. Extension uses same criteria, study-specific lists to match its own assay and raw units.",
+  "RNA_model": "Original R preflight and design: M1 group + ns(log1p(total RNA),3), intersect 5th-95th depth ranges, >=100 per arm and mixed bins, >=0.5 mixed fraction, >=4 distinct depths, full rank, kappa <=1e8, residual group variance fraction >=.05, outcome variance >1e-12.",
+  "ranking": "Real and control use identical eligible cultures in each donor, then equal donors. One-sided k=sum(control >= real on same donors/units), smoothed (k+1)/(m+1), type7 median and 2.5th/97.5th percentile of control effects. Primary fixed 9/12 full roster; partial separately and retain zero-coverage. Leave one donor: fixed full-list bank and alternative all lists covering remaining fixed roster, comparable cultures each time. Donor results including reverse/abs<0.01 in tables.",
+  "extension_rule": "Both primary studies require >=190 quality-passing lists out of 199, >=100 complete-donor controls each, and (k+1)/(m+1) <=.05 in both. 100 ensures minimum rank step under .01. Donor omission is sensitivity, not an extra gate. If triggered test remaining four study strata with their original real-eligible donor/units, separately report complete registered-roster rank (unavailable if true signature cannot cover registered donors) and eligible-scope rank. No pooled ranking across studies.",
+  "scope": "Internal descriptive expression comparison, observational ranking; no release change.",
+  "software": {
+    "Python": "3.12.14",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "R": "Rscript (R) version 4.4.0 (2024-04-24)"
+  }
+}

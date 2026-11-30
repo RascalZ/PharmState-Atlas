@@ -1,0 +1,3522 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "PharmState Atlas API",
+    "version": "r1-table1-20261124-s6",
+    "description": "Read-only API. Pagination, fields and counts refer to the current frozen release."
+  },
+  "servers": [
+    {
+      "url": "."
+    }
+  ],
+  "paths": {
+    "/api/tools/pathways": {
+      "get": {
+        "summary": "Donor-level pathway expression contrasts, matched reference sets and historical Hallmark enrichment",
+        "x-example-path": "/api/tools/pathways",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Frozen local preview snapshot",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "version": {
+                      "type": "string"
+                    },
+                    "publicationStatus": {
+                      "type": "string"
+                    },
+                    "hallmark": {
+                      "type": "object"
+                    },
+                    "case": {
+                      "type": "object"
+                    }
+                  },
+                  "required": [
+                    "version",
+                    "publicationStatus",
+                    "hallmark",
+                    "case"
+                  ]
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Snapshot unavailable"
+          }
+        }
+      }
+    },
+    "/api/tools/paired-response": {
+      "get": {
+        "summary": "Same-line signature, cell-state and in vitro response pairs",
+        "x-example-path": "/api/tools/paired-response",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Frozen local preview snapshot",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "version": {
+                      "type": "string"
+                    },
+                    "publicationStatus": {
+                      "type": "string"
+                    },
+                    "series": {
+                      "type": "array",
+                      "items": {
+                        "type": "object"
+                      }
+                    }
+                  },
+                  "required": [
+                    "version",
+                    "publicationStatus",
+                    "series"
+                  ]
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Snapshot unavailable"
+          }
+        }
+      }
+    },
+    "/api/tools/sources/{key}": {
+      "get": {
+        "summary": "Download a registered frozen source file by key",
+        "x-example-path": "/api/tools/sources/krieger-response",
+        "parameters": [
+          {
+            "name": "key",
+            "in": "path",
+            "required": true,
+            "description": "Source key returned by the snapshot",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Source table, protocol or archive"
+          },
+          "404": {
+            "description": "Source key not found"
+          },
+          "503": {
+            "description": "Source could not be verified"
+          }
+        }
+      }
+    },
+    "/api/health": {
+      "get": {
+        "summary": "Service health and release",
+        "x-example-path": "/api/health",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "service": {
+                      "type": "string"
+                    },
+                    "ready": {
+                      "type": "boolean"
+                    },
+                    "releaseId": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "service",
+                    "ready",
+                    "releaseId"
+                  ]
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matches If-None-Match"
+          },
+          "400": {
+            "description": "Invalid query parameters or URL",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Resource not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Only GET and HEAD are supported",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Release or service temporarily unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/catalog": {
+      "get": {
+        "summary": "Study catalog",
+        "x-example-path": "/api/catalog",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Catalog"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matches If-None-Match"
+          },
+          "400": {
+            "description": "Invalid query parameters or URL",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Resource not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Only GET and HEAD are supported",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Release or service temporarily unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/catalog/{slug}": {
+      "get": {
+        "summary": "Study detail",
+        "x-example-path": "/api/catalog/krieger",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "description": "Study key",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CatalogStudy"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matches If-None-Match"
+          },
+          "400": {
+            "description": "Invalid query parameters or URL",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Resource not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Only GET and HEAD are supported",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Release or service temporarily unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/atlas": {
+      "get": {
+        "summary": "Statistics and entity index",
+        "x-example-path": "/api/atlas",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Atlas"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matches If-None-Match"
+          },
+          "400": {
+            "description": "Invalid query parameters or URL",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Resource not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Only GET and HEAD are supported",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Release or service temporarily unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/search": {
+      "get": {
+        "summary": "Search evidence",
+        "x-example-path": "/api/search?study=krieger&drug=gemcitabine&pageSize=2",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "description": "Keywords separated by spaces. All terms must match.",
+            "schema": {
+              "type": "string",
+              "maxLength": 240
+            }
+          },
+          {
+            "name": "gene",
+            "in": "query",
+            "required": false,
+            "description": "Exact signature member symbol (case-insensitive)",
+            "schema": {
+              "type": "string",
+              "maxLength": 64,
+              "pattern": "^[A-Za-z0-9_.@-]+$"
+            }
+          },
+          {
+            "name": "type",
+            "in": "query",
+            "required": false,
+            "description": "Evidence type key",
+            "schema": {
+              "type": "string",
+              "maxLength": 240
+            }
+          },
+          {
+            "name": "study",
+            "in": "query",
+            "required": false,
+            "description": "Study key, e.g. krieger",
+            "schema": {
+              "type": "string",
+              "maxLength": 240
+            }
+          },
+          {
+            "name": "drug",
+            "in": "query",
+            "required": false,
+            "description": "Drug key",
+            "schema": {
+              "type": "string",
+              "maxLength": 240
+            }
+          },
+          {
+            "name": "source",
+            "in": "query",
+            "required": false,
+            "description": "Signature source, e.g. CTRP",
+            "schema": {
+              "type": "string",
+              "maxLength": 240
+            }
+          },
+          {
+            "name": "state",
+            "in": "query",
+            "required": false,
+            "description": "Cell-state readout key",
+            "schema": {
+              "type": "string",
+              "maxLength": 240
+            }
+          },
+          {
+            "name": "tissue",
+            "in": "query",
+            "required": false,
+            "description": "Registered tumor site derived from the study cancer category. Mixed pancreatic and biliary cohorts are grouped separately.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "pancreas",
+                "colorectum",
+                "brain",
+                "ovary",
+                "pancreatobiliary"
+              ]
+            }
+          },
+          {
+            "name": "disease",
+            "in": "query",
+            "required": false,
+            "description": "Disease key",
+            "schema": {
+              "type": "string",
+              "maxLength": 240
+            }
+          },
+          {
+            "name": "model",
+            "in": "query",
+            "required": false,
+            "description": "Culture model key",
+            "schema": {
+              "type": "string",
+              "maxLength": 240
+            }
+          },
+          {
+            "name": "donor",
+            "in": "query",
+            "required": false,
+            "description": "Study key::donor ID",
+            "schema": {
+              "type": "string",
+              "maxLength": 240
+            }
+          },
+          {
+            "name": "signature",
+            "in": "query",
+            "required": false,
+            "description": "Signature ID",
+            "schema": {
+              "type": "string",
+              "maxLength": 240
+            }
+          },
+          {
+            "name": "method",
+            "in": "query",
+            "required": false,
+            "description": "Assay or scoring method",
+            "schema": {
+              "type": "string",
+              "maxLength": 240
+            }
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "required": false,
+            "description": "Comparison, scoring or assay status",
+            "schema": {
+              "type": "string",
+              "maxLength": 240
+            }
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "required": false,
+            "description": "Sort field for all matching records",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "type",
+                "drug",
+                "study",
+                "subject",
+                "status",
+                "sourceRow"
+              ]
+            }
+          },
+          {
+            "name": "order",
+            "in": "query",
+            "required": false,
+            "description": "Use with sort",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "asc",
+                "desc"
+              ]
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "description": "Page number, starting at 1",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9999999,
+              "default": 1
+            }
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "required": false,
+            "description": "Records per page",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Search"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matches If-None-Match"
+          },
+          "400": {
+            "description": "Invalid query parameters or URL",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Resource not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Only GET and HEAD are supported",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Release or service temporarily unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/search.csv": {
+      "get": {
+        "summary": "Export all matching records",
+        "x-example-path": "/api/search.csv?drug=gemcitabine",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "description": "Keywords separated by spaces. All terms must match.",
+            "schema": {
+              "type": "string",
+              "maxLength": 240
+            }
+          },
+          {
+            "name": "gene",
+            "in": "query",
+            "required": false,
+            "description": "Exact signature member symbol (case-insensitive)",
+            "schema": {
+              "type": "string",
+              "maxLength": 64,
+              "pattern": "^[A-Za-z0-9_.@-]+$"
+            }
+          },
+          {
+            "name": "type",
+            "in": "query",
+            "required": false,
+            "description": "Evidence type key",
+            "schema": {
+              "type": "string",
+              "maxLength": 240
+            }
+          },
+          {
+            "name": "study",
+            "in": "query",
+            "required": false,
+            "description": "Study key, e.g. krieger",
+            "schema": {
+              "type": "string",
+              "maxLength": 240
+            }
+          },
+          {
+            "name": "drug",
+            "in": "query",
+            "required": false,
+            "description": "Drug key",
+            "schema": {
+              "type": "string",
+              "maxLength": 240
+            }
+          },
+          {
+            "name": "source",
+            "in": "query",
+            "required": false,
+            "description": "Signature source, e.g. CTRP",
+            "schema": {
+              "type": "string",
+              "maxLength": 240
+            }
+          },
+          {
+            "name": "state",
+            "in": "query",
+            "required": false,
+            "description": "Cell-state readout key",
+            "schema": {
+              "type": "string",
+              "maxLength": 240
+            }
+          },
+          {
+            "name": "tissue",
+            "in": "query",
+            "required": false,
+            "description": "Registered tumor site derived from the study cancer category. Mixed pancreatic and biliary cohorts are grouped separately.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "pancreas",
+                "colorectum",
+                "brain",
+                "ovary",
+                "pancreatobiliary"
+              ]
+            }
+          },
+          {
+            "name": "disease",
+            "in": "query",
+            "required": false,
+            "description": "Disease key",
+            "schema": {
+              "type": "string",
+              "maxLength": 240
+            }
+          },
+          {
+            "name": "model",
+            "in": "query",
+            "required": false,
+            "description": "Culture model key",
+            "schema": {
+              "type": "string",
+              "maxLength": 240
+            }
+          },
+          {
+            "name": "donor",
+            "in": "query",
+            "required": false,
+            "description": "Study key::donor ID",
+            "schema": {
+              "type": "string",
+              "maxLength": 240
+            }
+          },
+          {
+            "name": "signature",
+            "in": "query",
+            "required": false,
+            "description": "Signature ID",
+            "schema": {
+              "type": "string",
+              "maxLength": 240
+            }
+          },
+          {
+            "name": "method",
+            "in": "query",
+            "required": false,
+            "description": "Assay or scoring method",
+            "schema": {
+              "type": "string",
+              "maxLength": 240
+            }
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "required": false,
+            "description": "Comparison, scoring or assay status",
+            "schema": {
+              "type": "string",
+              "maxLength": 240
+            }
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "required": false,
+            "description": "Sort field for all matching records",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "type",
+                "drug",
+                "study",
+                "subject",
+                "status",
+                "sourceRow"
+              ]
+            }
+          },
+          {
+            "name": "order",
+            "in": "query",
+            "required": false,
+            "description": "Use with sort",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "asc",
+                "desc"
+              ]
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "description": "Export every matching row, regardless of pagination",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9999999,
+              "default": 1
+            }
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "required": false,
+            "description": "Export every matching row, regardless of pagination",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matches If-None-Match"
+          },
+          "400": {
+            "description": "Invalid query parameters or URL",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Resource not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Only GET and HEAD are supported",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Release or service temporarily unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/signatures/{id}": {
+      "get": {
+        "summary": "Signature and member directions",
+        "x-example-path": "/api/signatures/sig-20898",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "description": "Source signature ID",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Signature"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matches If-None-Match"
+          },
+          "400": {
+            "description": "Invalid query parameters or URL",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Resource not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Only GET and HEAD are supported",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Release or service temporarily unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/datasets": {
+      "get": {
+        "summary": "Analysis datasets and included studies",
+        "x-example-path": "/api/datasets",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DatasetInventory"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matches If-None-Match"
+          },
+          "400": {
+            "description": "Invalid query parameters or URL",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Resource not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Only GET and HEAD are supported",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Release or service temporarily unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/figures": {
+      "get": {
+        "summary": "Chart and study index",
+        "x-example-path": "/api/figures",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Figures"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matches If-None-Match"
+          },
+          "400": {
+            "description": "Invalid query parameters or URL",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Resource not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Only GET and HEAD are supported",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Release or service temporarily unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "deprecated": true
+      }
+    },
+    "/api/datasets/{key}": {
+      "get": {
+        "summary": "Donor- or study-level observations and sources",
+        "x-example-path": "/api/datasets/paired-rna-atac?study=gse294559",
+        "parameters": [
+          {
+            "name": "key",
+            "in": "path",
+            "required": true,
+            "description": "Analysis dataset ID",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "cycle-rna",
+                "matched-sets",
+                "paired-rna-atac",
+                "joint-low"
+              ]
+            }
+          },
+          {
+            "name": "study",
+            "in": "query",
+            "required": false,
+            "description": "Optional study key",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Figure"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matches If-None-Match"
+          },
+          "400": {
+            "description": "Invalid query parameters or URL",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Resource not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Only GET and HEAD are supported",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Release or service temporarily unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/figures/{panel}": {
+      "get": {
+        "summary": "Panel values and source rows",
+        "x-example-path": "/api/figures/1C?study=gse294559",
+        "parameters": [
+          {
+            "name": "panel",
+            "in": "path",
+            "required": true,
+            "description": "Panel ID",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "1A",
+                "1B",
+                "1C",
+                "2"
+              ]
+            }
+          },
+          {
+            "name": "study",
+            "in": "query",
+            "required": false,
+            "description": "Optional study key",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Figure"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matches If-None-Match"
+          },
+          "400": {
+            "description": "Invalid query parameters or URL",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Resource not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Only GET and HEAD are supported",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Release or service temporarily unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "deprecated": true
+      }
+    },
+    "/api/datasets/{key}/source.csv": {
+      "get": {
+        "summary": "Complete source CSV",
+        "x-example-path": "/api/datasets/paired-rna-atac/source.csv",
+        "parameters": [
+          {
+            "name": "key",
+            "in": "path",
+            "required": true,
+            "description": "Analysis dataset ID",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "cycle-rna",
+                "matched-sets",
+                "paired-rna-atac",
+                "joint-low"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matches If-None-Match"
+          },
+          "400": {
+            "description": "Invalid query parameters or URL",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Resource not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Only GET and HEAD are supported",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Release or service temporarily unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/figures/{panel}/source.csv": {
+      "get": {
+        "summary": "Frozen figure source table",
+        "x-example-path": "/api/figures/1C/source.csv",
+        "parameters": [
+          {
+            "name": "panel",
+            "in": "path",
+            "required": true,
+            "description": "Panel ID",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "1A",
+                "1B",
+                "1C",
+                "2"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matches If-None-Match"
+          },
+          "400": {
+            "description": "Invalid query parameters or URL",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Resource not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Only GET and HEAD are supported",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Release or service temporarily unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "deprecated": true
+      }
+    },
+    "/api/evidence-sources": {
+      "get": {
+        "summary": "Supplementary data file index",
+        "x-example-path": "/api/evidence-sources",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Source"
+                  }
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matches If-None-Match"
+          },
+          "400": {
+            "description": "Invalid query parameters or URL",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Resource not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Only GET and HEAD are supported",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Release or service temporarily unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/evidence-sources/{key}.csv": {
+      "get": {
+        "summary": "Scoring or measured response source table",
+        "x-example-path": "/api/evidence-sources/krieger-scores.csv",
+        "parameters": [
+          {
+            "name": "key",
+            "in": "path",
+            "required": true,
+            "description": "Source table key",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "krieger-scores",
+                "krieger-response",
+                "utrecht-response"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matches If-None-Match"
+          },
+          "400": {
+            "description": "Invalid query parameters or URL",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Resource not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Only GET and HEAD are supported",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Release or service temporarily unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/evidence-sources/signature-definitions.json": {
+      "get": {
+        "summary": "All original signature definitions",
+        "x-example-path": "/api/evidence-sources/signature-definitions.json",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SignatureDefinition"
+                  }
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matches If-None-Match"
+          },
+          "400": {
+            "description": "Invalid query parameters or URL",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Resource not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Only GET and HEAD are supported",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Release or service temporarily unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/datasets/{key}/english.csv": {
+      "get": {
+        "summary": "English reader edition of the full source CSV",
+        "x-example-path": "/api/datasets/paired-rna-atac/english.csv",
+        "parameters": [
+          {
+            "name": "key",
+            "in": "path",
+            "required": true,
+            "description": "Analysis dataset ID",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "cycle-rna",
+                "matched-sets",
+                "paired-rna-atac",
+                "joint-low"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matches If-None-Match"
+          },
+          "400": {
+            "description": "Invalid query parameters or URL",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Resource not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Only GET and HEAD are supported",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Release or service temporarily unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/figures/{panel}/english.csv": {
+      "get": {
+        "summary": "English reader edition of the full source CSV",
+        "x-example-path": "/api/figures/1C/english.csv",
+        "parameters": [
+          {
+            "name": "panel",
+            "in": "path",
+            "required": true,
+            "description": "Panel ID",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "1A",
+                "1B",
+                "1C",
+                "2"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matches If-None-Match"
+          },
+          "400": {
+            "description": "Invalid query parameters or URL",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Resource not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "Only GET and HEAD are supported",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Release or service temporarily unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "deprecated": true
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Error": {
+        "type": "object",
+        "properties": {
+          "error": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "error"
+        ]
+      },
+      "Study": {
+        "type": "object",
+        "properties": {
+          "slug": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "titleEn": {
+            "type": "string"
+          },
+          "cancerCode": {
+            "type": "string"
+          },
+          "cancer": {
+            "type": "string"
+          },
+          "modelCode": {
+            "type": "string"
+          },
+          "model": {
+            "type": "string"
+          },
+          "platform": {
+            "type": "string"
+          },
+          "scope": {
+            "type": "string"
+          },
+          "comparison": {
+            "type": "string"
+          },
+          "sourceUrl": {
+            "type": "string"
+          },
+          "sourceName": {
+            "type": "string"
+          },
+          "reference": {
+            "type": "string"
+          },
+          "context": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "donors": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "units": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "eligibility": {
+            "type": "string",
+            "enum": [
+              "scoped",
+              "hold"
+            ]
+          },
+          "sourceLine": {
+            "type": "integer"
+          },
+          "paperOrder": {
+            "type": "integer"
+          },
+          "order": {
+            "type": "integer"
+          },
+          "accession": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "tissue": {
+            "$ref": "#/components/schemas/TumorSite"
+          }
+        },
+        "required": [
+          "slug",
+          "name",
+          "title",
+          "titleEn",
+          "cancerCode",
+          "cancer",
+          "modelCode",
+          "model",
+          "platform",
+          "scope",
+          "comparison",
+          "sourceUrl",
+          "sourceName",
+          "reference",
+          "context",
+          "donors",
+          "units",
+          "eligibility",
+          "sourceLine",
+          "paperOrder",
+          "order",
+          "accession",
+          "tissue"
+        ]
+      },
+      "Source": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "unit": {
+            "type": "string"
+          },
+          "browseUrl": {
+            "type": "string"
+          },
+          "rowCount": {
+            "type": "integer"
+          },
+          "format": {
+            "type": "string",
+            "enum": [
+              "CSV",
+              "JSON"
+            ]
+          }
+        },
+        "required": [
+          "key",
+          "title",
+          "unit",
+          "browseUrl",
+          "rowCount",
+          "format"
+        ]
+      },
+      "SignatureDefinition": {
+        "type": "object",
+        "properties": {
+          "library": {
+            "type": "string"
+          },
+          "signature_id": {
+            "type": "string"
+          },
+          "drug": {
+            "type": "string"
+          },
+          "study": {
+            "type": "string"
+          },
+          "original_id": {
+            "type": "string"
+          },
+          "measured_drug": {
+            "type": "string"
+          },
+          "primary_for_drug": {
+            "type": "boolean"
+          },
+          "cid": {
+            "anyOf": [
+              {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              {
+                "type": "integer"
+              }
+            ]
+          },
+          "up": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "down": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "library",
+          "signature_id",
+          "drug",
+          "study",
+          "original_id",
+          "measured_drug",
+          "primary_for_drug",
+          "cid",
+          "up",
+          "down"
+        ]
+      },
+      "Signature": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "drug": {
+            "type": "string"
+          },
+          "library": {
+            "type": "string"
+          },
+          "originalId": {
+            "type": "string"
+          },
+          "sourceFile": {
+            "type": "string"
+          },
+          "releaseId": {
+            "type": "string"
+          },
+          "cid": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "genes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "symbol": {
+                  "type": "string"
+                },
+                "direction": {
+                  "type": "string",
+                  "enum": [
+                    "up",
+                    "down"
+                  ]
+                }
+              },
+              "required": [
+                "symbol",
+                "direction"
+              ]
+            }
+          }
+        },
+        "required": [
+          "id",
+          "source",
+          "drug",
+          "library",
+          "originalId",
+          "sourceFile",
+          "releaseId",
+          "cid",
+          "genes"
+        ]
+      },
+      "Facet": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "count": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "value",
+          "label",
+          "count"
+        ]
+      },
+      "Measure": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "value": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "unit": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "value",
+          "unit"
+        ]
+      },
+      "GeneHit": {
+        "type": "object",
+        "properties": {
+          "symbol": {
+            "type": "string"
+          },
+          "direction": {
+            "type": "string",
+            "enum": [
+              "up",
+              "down",
+              "up/down"
+            ]
+          }
+        },
+        "required": [
+          "symbol",
+          "direction"
+        ]
+      },
+      "Evidence": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "drug": {
+            "type": "string"
+          },
+          "drugLabel": {
+            "type": "string"
+          },
+          "studySlug": {
+            "type": "string"
+          },
+          "studyName": {
+            "type": "string"
+          },
+          "disease": {
+            "type": "string"
+          },
+          "model": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "typeLabel": {
+            "type": "string"
+          },
+          "method": {
+            "type": "string"
+          },
+          "subject": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "statusLabel": {
+            "type": "string"
+          },
+          "result": {
+            "type": "string"
+          },
+          "denominator": {
+            "type": "string"
+          },
+          "sourceFile": {
+            "type": "string"
+          },
+          "sourceUrl": {
+            "type": "string"
+          },
+          "signature": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "signatureSource": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "donor": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "pointUrl": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "sourceRow": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "details": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "label": {
+                  "type": "string"
+                },
+                "value": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "label",
+                "value"
+              ]
+            }
+          },
+          "measures": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Measure"
+            }
+          },
+          "matchedGene": {
+            "$ref": "#/components/schemas/GeneHit"
+          },
+          "tissue": {
+            "$ref": "#/components/schemas/TumorSite"
+          }
+        },
+        "required": [
+          "id",
+          "drug",
+          "drugLabel",
+          "studySlug",
+          "studyName",
+          "disease",
+          "model",
+          "type",
+          "typeLabel",
+          "method",
+          "subject",
+          "status",
+          "statusLabel",
+          "result",
+          "denominator",
+          "sourceFile",
+          "sourceUrl",
+          "signature",
+          "donor",
+          "pointUrl",
+          "sourceRow",
+          "details",
+          "measures",
+          "tissue"
+        ]
+      },
+      "Catalog": {
+        "type": "object",
+        "properties": {
+          "release": {
+            "type": "string"
+          },
+          "releaseId": {
+            "type": "string"
+          },
+          "checkedOn": {
+            "type": "string",
+            "format": "date"
+          },
+          "manuscriptRef": {
+            "type": "string"
+          },
+          "publicationStatus": {
+            "const": "local_preview"
+          },
+          "studies": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Study"
+            }
+          }
+        },
+        "required": [
+          "release",
+          "releaseId",
+          "checkedOn",
+          "manuscriptRef",
+          "publicationStatus",
+          "studies"
+        ]
+      },
+      "CatalogStudy": {
+        "type": "object",
+        "properties": {
+          "release": {
+            "type": "string"
+          },
+          "releaseId": {
+            "type": "string"
+          },
+          "checkedOn": {
+            "type": "string",
+            "format": "date"
+          },
+          "manuscriptRef": {
+            "type": "string"
+          },
+          "publicationStatus": {
+            "const": "local_preview"
+          },
+          "study": {
+            "$ref": "#/components/schemas/Study"
+          }
+        },
+        "required": [
+          "release",
+          "releaseId",
+          "checkedOn",
+          "manuscriptRef",
+          "publicationStatus",
+          "study"
+        ]
+      },
+      "Search": {
+        "type": "object",
+        "properties": {
+          "releaseId": {
+            "type": "string"
+          },
+          "total": {
+            "type": "integer"
+          },
+          "page": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "pageSize": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "inventory": {
+            "type": "object",
+            "properties": {
+              "records": {
+                "type": "integer"
+              },
+              "studies": {
+                "type": "integer"
+              },
+              "drugs": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "records",
+              "studies",
+              "drugs"
+            ]
+          },
+          "facets": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Facet"
+                }
+              },
+              "study": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Facet"
+                }
+              },
+              "drug": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Facet"
+                }
+              },
+              "disease": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Facet"
+                }
+              },
+              "model": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Facet"
+                }
+              },
+              "donor": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Facet"
+                }
+              },
+              "method": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Facet"
+                }
+              },
+              "signature": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Facet"
+                }
+              },
+              "source": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Facet"
+                }
+              },
+              "state": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Facet"
+                }
+              },
+              "status": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Facet"
+                }
+              },
+              "tissue": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Facet"
+                }
+              }
+            },
+            "required": [
+              "type",
+              "study",
+              "drug",
+              "disease",
+              "model",
+              "donor",
+              "method",
+              "signature",
+              "source",
+              "state",
+              "status",
+              "tissue"
+            ]
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Evidence"
+            }
+          }
+        },
+        "required": [
+          "releaseId",
+          "total",
+          "page",
+          "pageSize",
+          "inventory",
+          "facets",
+          "items"
+        ]
+      },
+      "Atlas": {
+        "type": "object",
+        "properties": {
+          "releaseId": {
+            "type": "string"
+          },
+          "checkedOn": {
+            "type": "string",
+            "format": "date"
+          },
+          "totals": {
+            "type": "object",
+            "properties": {
+              "studies": {
+                "type": "integer"
+              },
+              "scopedStudies": {
+                "type": "integer"
+              },
+              "evidenceStudies": {
+                "type": "integer"
+              },
+              "records": {
+                "type": "integer"
+              },
+              "drugs": {
+                "type": "integer"
+              },
+              "diseases": {
+                "type": "integer"
+              },
+              "models": {
+                "type": "integer"
+              },
+              "signatures": {
+                "type": "integer"
+              },
+              "donors": {
+                "type": "integer"
+              },
+              "evaluableDonors": {
+                "type": "integer"
+              },
+              "genes": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "studies",
+              "scopedStudies",
+              "evidenceStudies",
+              "records",
+              "drugs",
+              "diseases",
+              "models",
+              "signatures",
+              "donors",
+              "evaluableDonors",
+              "genes"
+            ]
+          },
+          "studies": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "slug": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "disease": {
+                  "type": "string"
+                },
+                "model": {
+                  "type": "string"
+                },
+                "records": {
+                  "type": "integer"
+                },
+                "donors": {
+                  "type": "integer"
+                },
+                "evaluableDonors": {
+                  "type": "integer"
+                },
+                "ucell": {
+                  "type": "integer"
+                },
+                "beyondcell": {
+                  "type": "integer"
+                },
+                "joint": {
+                  "type": "integer"
+                },
+                "drugs": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "integer"
+                  }
+                },
+                "signatures": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "integer"
+                  }
+                },
+                "jointLowAgreement": {
+                  "type": "object",
+                  "properties": {
+                    "paired": {
+                      "type": "integer"
+                    },
+                    "same": {
+                      "type": "integer"
+                    },
+                    "opposite": {
+                      "type": "integer"
+                    },
+                    "zero": {
+                      "type": "integer"
+                    }
+                  },
+                  "required": [
+                    "paired",
+                    "same",
+                    "opposite",
+                    "zero"
+                  ]
+                },
+                "tissue": {
+                  "$ref": "#/components/schemas/TumorSite"
+                },
+                "measuredRecords": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              },
+              "required": [
+                "slug",
+                "name",
+                "disease",
+                "model",
+                "records",
+                "donors",
+                "evaluableDonors",
+                "ucell",
+                "beyondcell",
+                "joint",
+                "drugs",
+                "signatures",
+                "jointLowAgreement",
+                "tissue",
+                "measuredRecords"
+              ]
+            }
+          },
+          "drugs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "label": {
+                  "type": "string"
+                },
+                "records": {
+                  "type": "integer"
+                },
+                "studies": {
+                  "type": "integer"
+                },
+                "signatures": {
+                  "type": "integer"
+                },
+                "donors": {
+                  "type": "integer"
+                },
+                "evaluableDonors": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "id",
+                "name",
+                "label",
+                "records",
+                "studies",
+                "signatures",
+                "donors",
+                "evaluableDonors"
+              ]
+            }
+          },
+          "signatures": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "source": {
+                  "type": "string"
+                },
+                "drug": {
+                  "type": "string"
+                },
+                "cid": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "up": {
+                  "type": "integer"
+                },
+                "down": {
+                  "type": "integer"
+                },
+                "genes": {
+                  "type": "integer"
+                },
+                "records": {
+                  "type": "integer"
+                },
+                "studies": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "id",
+                "source",
+                "drug",
+                "cid",
+                "up",
+                "down",
+                "genes",
+                "records",
+                "studies"
+              ]
+            }
+          },
+          "donors": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "study": {
+                  "type": "string"
+                },
+                "drugs": {
+                  "type": "integer"
+                },
+                "records": {
+                  "type": "integer"
+                },
+                "evaluable": {
+                  "type": "boolean"
+                },
+                "drugIds": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "evaluatedDrugs": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "id",
+                "study",
+                "drugs",
+                "records",
+                "evaluable",
+                "drugIds",
+                "evaluatedDrugs"
+              ]
+            }
+          },
+          "types": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "label": {
+                  "type": "string"
+                },
+                "records": {
+                  "type": "integer"
+                },
+                "statuses": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "required": [
+                "id",
+                "label",
+                "records",
+                "statuses"
+              ]
+            }
+          },
+          "statuses": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "tissues": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "label": {
+                  "type": "string"
+                },
+                "registeredStudies": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "description": "Studies registered for this site, including catalogue-only studies."
+                },
+                "measuredStudies": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "description": "Studies with at least one indexed measured in vitro drug-response record."
+                },
+                "records": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "description": "All indexed evidence rows in these studies."
+                },
+                "measuredRecords": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "description": "Indexed measured in vitro drug-response rows in these studies."
+                }
+              },
+              "required": [
+                "id",
+                "label",
+                "registeredStudies",
+                "measuredStudies",
+                "records",
+                "measuredRecords"
+              ]
+            }
+          }
+        },
+        "required": [
+          "releaseId",
+          "checkedOn",
+          "totals",
+          "studies",
+          "drugs",
+          "signatures",
+          "donors",
+          "types",
+          "statuses",
+          "tissues"
+        ]
+      },
+      "Fig1A": {
+        "type": "object",
+        "properties": {
+          "studySlug": {
+            "type": "string"
+          },
+          "sourceRow": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "measurement": {
+            "type": "string"
+          },
+          "donor": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "plotted": {
+            "type": "boolean"
+          },
+          "reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "unitIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "upstreamFile": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "upstreamLine": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "highN": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "lowN": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "value": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "nearZero": {
+            "type": "boolean"
+          },
+          "fitUnits": {
+            "type": "integer"
+          },
+          "registeredUnits": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "studySlug",
+          "sourceRow",
+          "measurement",
+          "donor",
+          "plotted",
+          "reason",
+          "unitIds",
+          "upstreamFile",
+          "upstreamLine",
+          "highN",
+          "lowN",
+          "value",
+          "nearZero",
+          "fitUnits",
+          "registeredUnits"
+        ]
+      },
+      "Fig1B": {
+        "type": "object",
+        "properties": {
+          "studySlug": {
+            "type": "string"
+          },
+          "sourceRow": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "measurement": {
+            "type": "string"
+          },
+          "donor": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "plotted": {
+            "type": "boolean"
+          },
+          "reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "unitIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "upstreamFile": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "upstreamLine": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "highN": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "lowN": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "bank": {
+            "type": "string"
+          },
+          "setId": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "matchPass": {
+            "type": "boolean"
+          },
+          "realHighN": {
+            "type": "integer"
+          },
+          "realLowN": {
+            "type": "integer"
+          },
+          "donorN": {
+            "type": "integer"
+          },
+          "unitN": {
+            "type": "integer"
+          },
+          "value": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "donors": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "studySlug",
+          "sourceRow",
+          "measurement",
+          "donor",
+          "plotted",
+          "reason",
+          "unitIds",
+          "upstreamFile",
+          "upstreamLine",
+          "highN",
+          "lowN",
+          "bank",
+          "setId",
+          "kind",
+          "matchPass",
+          "realHighN",
+          "realLowN",
+          "donorN",
+          "unitN",
+          "value",
+          "donors"
+        ]
+      },
+      "Fig1C": {
+        "type": "object",
+        "properties": {
+          "studySlug": {
+            "type": "string"
+          },
+          "sourceRow": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "measurement": {
+            "type": "string"
+          },
+          "donor": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "plotted": {
+            "type": "boolean"
+          },
+          "reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "unitIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "upstreamFile": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "upstreamLine": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "highN": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "lowN": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "rna": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "atac": {
+            "type": [
+              "number",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "studySlug",
+          "sourceRow",
+          "measurement",
+          "donor",
+          "plotted",
+          "reason",
+          "unitIds",
+          "upstreamFile",
+          "upstreamLine",
+          "highN",
+          "lowN",
+          "rna",
+          "atac"
+        ]
+      },
+      "Fig2": {
+        "type": "object",
+        "properties": {
+          "studySlug": {
+            "type": "string"
+          },
+          "sourceRow": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "measurement": {
+            "type": "string"
+          },
+          "donor": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "plotted": {
+            "type": "boolean"
+          },
+          "reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "unitIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "upstreamFile": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "upstreamLine": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "highN": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "lowN": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "method": {
+            "type": "string"
+          },
+          "modelStatus": {
+            "type": "string"
+          },
+          "modelReason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "candidateHighN": {
+            "type": "integer"
+          },
+          "candidateLowN": {
+            "type": "integer"
+          },
+          "highEvents": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "lowEvents": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "highPct": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "lowPct": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "differencePP": {
+            "type": [
+              "number",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "studySlug",
+          "sourceRow",
+          "measurement",
+          "donor",
+          "plotted",
+          "reason",
+          "unitIds",
+          "upstreamFile",
+          "upstreamLine",
+          "highN",
+          "lowN",
+          "method",
+          "modelStatus",
+          "modelReason",
+          "candidateHighN",
+          "candidateLowN",
+          "highEvents",
+          "lowEvents",
+          "highPct",
+          "lowPct",
+          "differencePP"
+        ]
+      },
+      "Figures": {
+        "type": "object",
+        "properties": {
+          "releaseId": {
+            "type": "string"
+          },
+          "panels": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "enum": [
+                    "1A",
+                    "1B",
+                    "1C",
+                    "2"
+                  ]
+                },
+                "studies": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "rowCount": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "id",
+                "studies",
+                "rowCount"
+              ]
+            }
+          }
+        },
+        "required": [
+          "releaseId",
+          "panels"
+        ]
+      },
+      "Figure": {
+        "type": "object",
+        "properties": {
+          "releaseId": {
+            "type": "string"
+          },
+          "panel": {
+            "type": "string",
+            "enum": [
+              "1A",
+              "1B",
+              "1C",
+              "2"
+            ]
+          },
+          "studies": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "source": {
+            "type": "object",
+            "properties": {
+              "panel": {
+                "type": "string",
+                "enum": [
+                  "1A",
+                  "1B",
+                  "1C",
+                  "2"
+                ]
+              },
+              "path": {
+                "type": "string"
+              },
+              "sha256": {
+                "type": "string"
+              },
+              "rowCount": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "panel",
+              "path",
+              "sha256",
+              "rowCount"
+            ]
+          },
+          "rows": {
+            "type": "array",
+            "items": {
+              "anyOf": [
+                {
+                  "$ref": "#/components/schemas/Fig1A"
+                },
+                {
+                  "$ref": "#/components/schemas/Fig1B"
+                },
+                {
+                  "$ref": "#/components/schemas/Fig1C"
+                },
+                {
+                  "$ref": "#/components/schemas/Fig2"
+                }
+              ]
+            }
+          }
+        },
+        "required": [
+          "releaseId",
+          "panel",
+          "studies",
+          "source",
+          "rows"
+        ]
+      },
+      "DatasetInventory": {
+        "type": "object",
+        "properties": {
+          "releaseId": {
+            "type": "string"
+          },
+          "datasets": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "key": {
+                  "type": "string",
+                  "enum": [
+                    "cycle-rna",
+                    "matched-sets",
+                    "paired-rna-atac",
+                    "joint-low"
+                  ]
+                },
+                "label": {
+                  "type": "string"
+                },
+                "studies": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "rowCount": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "key",
+                "label",
+                "studies",
+                "rowCount"
+              ]
+            }
+          }
+        },
+        "required": [
+          "releaseId",
+          "datasets"
+        ]
+      },
+      "TumorSite": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "label"
+        ]
+      }
+    }
+  }
+}

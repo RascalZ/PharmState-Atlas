@@ -1,0 +1,27 @@
+{
+  "frozen_utc": "2026-11-05T10:38:41.972033+00:00",
+  "protocol_sha256": "bd6dbe87f93df5343ae38eb57a1c45f51491f31b6a30fdf9b8b05aba7b989f3a",
+  "signatures_sha256": "d933afba67d76cff71cedd5d171c4242bf285b5d8031ce3854e9be652391add5",
+  "inputs": [
+    {
+      "path": "F:\\课题\\类器官数据\\ODRP修正_20261104\\eligibility\\signature_scoring_review_20261105\\signature_gene_sets.json",
+      "sha256": "d5dd5f888f68d0bb07f8a31a5a24b33c9dfda8db10e18cbf7a7e1520dbf5f051"
+    },
+    {
+      "path": "F:\\课题\\类器官数据\\NEW\\config\\pilot_pdac_v2.json",
+      "sha256": "42260b3f6b0e5ba55ff5f12e4595dffe116205b0997317e0283dcfd0f94ee865"
+    },
+    {
+      "path": "F:\\课题\\类器官数据\\NEW\\data\\benchmark_candidates\\PDAC_Krieger2021\\derived_v2\\pilot12_metadata.csv",
+      "sha256": "18fb6f6dc4a4b4b73e50ed519315b0bf34eb9c961fae36f7e250f4b2a1b9c071"
+    },
+    {
+      "path": "F:\\课题\\类器官数据\\NEW\\data\\benchmark_candidates\\PDAC_Krieger2021\\derived_v2\\measured_responses_pilot12.csv",
+      "sha256": "99b6df0e05e45453ab3a90502c6d5cabdc25c91b50065d9e3cda2a0a72e1788d"
+    },
+    {
+      "path": "F:\\课题\\类器官数据\\.agents\\skills\\statistical-analysis\\SKILL.md",
+      "sha256": "e112848726b3713267cac65e4e2c15491a0a26ee1ed628db01195f7e43f97997"
+    }
+  ]
+}

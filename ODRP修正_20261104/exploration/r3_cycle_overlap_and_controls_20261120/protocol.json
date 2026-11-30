@@ -1,0 +1,36 @@
+{
+  "study_scope": "Exploratory, post-observation R3 technical sensitivity. Six existing studies and three previously fixed signatures.",
+  "signatures": {
+    "sig-21304": {"drug": "erlotinib", "source": "CTRP", "expected": -1},
+    "sig-20898": {"drug": "irinotecan", "source": "GDSC", "expected": 1},
+    "sig-21426": {"drug": "oxaliplatin", "source": "CTRP", "expected": 1}
+  },
+  "versions": {"common_raw4": 312, "common_raw4_remove_all11": 164},
+  "methods": ["ucell_signed", "bcs"],
+  "additional_models": ["Krieger2021_PDAC", "GSE173278"],
+  "paired": {
+    "model": "Cycle M1 and the original score groups, complete-case, depth, and design gates using the original R preflight and design. Replay all old 312 rows for the two starting studies before fitting any new 164 effect.",
+    "same_support": "Original independent estimates stay in the table. Pair on identical ordered IDs and design. If two eligible supports differ, use their intersection and the same three-DF spline design after rechecking the original minimum supported counts, mixed-bin criteria, design rank, condition, residual group fraction and both outcomes' variance. Keep all scientific and technical HOLD reasons. No fit after failed version input gates.",
+    "aggregation": "Equal common eligible units within each donor, then equal donors within each study and method. No pooling of donors across studies or treating the methods as replicates. Report own-support and paired effects, signed reduced minus full, absolute differences, sign changes and strictly nonzero |effect| < 0.01 separately.",
+    "loo_min_donors": 3,
+    "interpretation": "Stability requires both versions on paired units; list study-level directions by method and note the donor denominator. Rank largest single-study/method change by absolute change of the equal-donor signed mean on the likely comparable roster; also report mean of individual absolute changes. No relative changes dividing by near-zero coefficients.",
+    "tol": 1e-12
+  },
+  "background": {
+    "dataset_id": "GSE294559",
+    "target": "164 fixed cycle genes, all nine verified native RNA inputs",
+    "features": "Per-donor mean log1p(CP10k), detection fraction on every eligible original nucleus. Average each feature across the nine donors with equal weights. No labels, supports or outcomes are used to create or qualify matches.",
+    "pool": "Unique exact-symbol native Gene Expression genes present in all nine datasets; exclude all 312 full cycle genes and all genes in the 11 original signatures. Stratify substitutions by whether the gene is detected anywhere in the cohort.",
+    "seed": 20261120,
+    "rng": "NumPy PCG64",
+    "planned_groups": 199,
+    "max_attempts": 1500,
+    "neighbors": 20,
+    "algorithm": "Adapt the archived nearest-20 matcher to one cohort and a single target list. Variances come from all genes with common unique native symbols. Squared distance of donor-average standardized mean expression and detection plus mean squared per-donor detection difference on a 0.08 scale. For each attempt randomly order slots then draw uniformly from the nearest 20 eligible unused genes for each slot. Distinct genes within each group and distinct unordered groups. Shared across all donors, signatures and methods.",
+    "group_qc": {"abs_smd_max": 0.25, "abs_donor_detection_gap_max": 0.08},
+    "collection_qc": {"abs_smd_median_max": 0.10, "abs_smd_p95_max": 0.25, "abs_donor_gap_median_max": 0.03, "abs_donor_gap_p95_max": 0.08},
+    "qc_output": "Record attempts and reasons, all accepted mappings, feature balance and 10th/50th/90th percentile distance summaries. Release the preplanned background comparison only for all 199 groups and collection thresholds met. Never relax a matching rule on the basis of effects.",
+    "comparison": "Keep exact original 164-cycle eligible support, analyst labels, and M1 design. Substitute just the program score, the unweighted gene average of log1p(CP10k). Per-draw results compare equal means across all nine same donors, oriented by the prespecified drug direction. Exclude any draw at a contrast failing nonfinite or degenerate-tail outcome checks. Report actual signed and oriented mean, reference median, min/max and 2.5/97.5 percentiles, counts >= actual (1e-12 numerical tolerance), and leave-one-donor ranges. These counts describe the sampled reference sets.",
+    "audits": "Match creation receipt before evaluating background effects; repeat all accepted CRC 164 effects from H5 on archived supports, and independently reconstruct and fit all six effects for P001 and the first accepted background group."
+  }
+}

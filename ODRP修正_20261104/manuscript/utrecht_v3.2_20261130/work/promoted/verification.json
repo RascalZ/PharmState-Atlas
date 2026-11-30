@@ -1,0 +1,74 @@
+{
+  "Figure S17": {
+    ".pdf": {
+      "approved_sha256": "79ad27767f89a71c44747144e7c4e38ff992fcfbcd747b41d35d7d9edc413aca",
+      "final_sha256": "b874668280f9d23d7f617d592e3959bb9b8ad287fed228b257b38025f3f28582"
+    },
+    ".png": {
+      "approved_sha256": "6cd2c9fddb6955adfcf0d9be46fd19ff9c1a72da5c44953f16b75752e8a5f532",
+      "final_sha256": "6d79349491c8946c4cb3b7be488ad62a6a64e342147040153c9ae8853b20676f"
+    },
+    "pdf_pixels_changed_within_header_bbox_pt": [
+      11.52,
+      10.08,
+      136.08,
+      18.24
+    ],
+    "vector_path_count": 43,
+    "PDF_text_equal_except_title": true,
+    "page_size_pt": [
+      518.7401733398438,
+      493.22833251953125
+    ],
+    "PNG_pixels_changed_within_header_bbox_px": [
+      48,
+      43,
+      568,
+      76
+    ],
+    "PNG_dimensions": [
+      2161,
+      2055
+    ],
+    "PNG_dpi": [
+      299.9994,
+      299.9994
+    ]
+  },
+  "Figure S18": {
+    ".pdf": {
+      "approved_sha256": "b02d1daf30b14e55217896baeeb24e540b78b2b28d9c1694e1ea66f8aa0c5a2b",
+      "final_sha256": "95cbb60e594736a29876a4914e2a614035b6a3d4672211dd86044548f5eadff8"
+    },
+    ".png": {
+      "approved_sha256": "df1d8a59a8e781aa3fd8dfe01c8f9921e40f9574c48c44e9b8c4e6fe65f13cd4",
+      "final_sha256": "6ac3467708ca3b865260ec68cbef265f39a0a6e397541d8bf5205c09a597b893"
+    },
+    "pdf_pixels_changed_within_header_bbox_pt": [
+      11.52,
+      10.56,
+      136.08,
+      18.72
+    ],
+    "vector_path_count": 140,
+    "PDF_text_equal_except_title": true,
+    "page_size_pt": [
+      518.0,
+      498.0
+    ],
+    "PNG_pixels_changed_within_header_bbox_px": [
+      48,
+      46,
+      567,
+      79
+    ],
+    "PNG_dimensions": [
+      2161,
+      2078
+    ],
+    "PNG_dpi": [
+      299.9994,
+      299.9994
+    ]
+  }
+}

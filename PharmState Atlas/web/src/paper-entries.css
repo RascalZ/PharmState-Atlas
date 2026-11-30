@@ -1,0 +1,9 @@
+.study-paper-list { list-style: none; margin: 0; padding: 0; }
+.study-paper-list li { border-bottom: 1px solid var(--border); }
+.study-paper-list a { display: flex; gap: 10px; align-items: center; padding: 10px 3px; color: var(--ink); font-size: 14px; }
+.study-paper-list a:hover { color: var(--accent); background: var(--hover); text-decoration: none; }
+.study-paper-list strong { font-weight: 550; }
+.study-paper-list span { margin-left: auto; font-size: 12px; color: var(--muted); text-align: end; }
+.study-paper-list svg { flex-shrink: 0; color: var(--accent); }
+.study-paper .bare-link { margin-top: 6px; }
+.study-paper p { color: var(--muted); font-size: 14px; }

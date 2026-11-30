@@ -1,0 +1,119 @@
+{
+  "frozen_at": "2026-11-24T11:07:16+08:00",
+  "protocol": "GSE64392_rank_v1_20261124",
+  "study": "van de Wetering et al., Cell 2015, DOI 10.1016/j.cell.2015.03.053",
+  "unit": "GSE64392/GPL16686; tumor PDO only; 18 donors, 19 lines; P19a/P19b one donor",
+  "scope": "Outcome-blind identity and scoring diagnostics; joint outcome modelling only after scoped scientific authorisation",
+  "gene_universe": "Numeric matrix clusters finite on all 37 author arrays; exactly one non-null Entrez in hugene20sttranscriptcluster.db 8.8.0; official symbol in org.Hs.eg.db 3.19.1. Median intensity of qualifying clusters per official symbol on each array; no subsequent transformations of intensity.",
+  "predictors": "Average ties. Within-array fractional rank = one-based mean rank divided by number of background genes. C = unweighted mean of 158 observed cycle genes. S = mean of 238 observed sig-20898 up genes minus mean of 228 observed down genes. No outcome selection, no replacement genes, no zeros for omissions.",
+  "endpoint": "Drug_ID 1088; author S2b single-agent parent irinotecan; published 6-day relative viability AUC, higher = more residual viability. Median of finite repeats within line; also publish record count, min and max. Retain original direction, no re-integration, no clipping.",
+  "validation": "Same eligible lines in both intercept-containing linear models, C vs C+S. Hold out entire donor; every training donor total weight 1 and every validation donor total weight 1. Center and scale predictors within training fold using donor weights; do not refit the author's upstream RMA. Standardization is predictor-only. No tuning, thresholds, post hoc exclusion, p-values or clipping predictions.",
+  "estimand": "Donor-equal held-out absolute error, mean of the line errors within donor. Delta = MAE_cycle - MAE_cycle_signature. Delete one donor including all its lines; repeat the entire grouped validation, no reuse of predictions.",
+  "failures": "A missing C,S,AUC excludes that line from both models. Report every exclusion. Report zero variance or rank-deficient training fold. With a failed fold do not quote a complete-18-donor MAE.",
+  "assay_link": "Same published line. Same passage, aliquot, well, exact time relative to drug assay and technical replicates' run identities not traceable. GEO two days untreated standard medium; do not equate with matched dosing time.",
+  "published_preprocessing": "GEO reports Affy Power Tools rma_sketch processed CELs. Published common normalization parameters/training reference are not recoverable from the matrix; validation conditional on the published expression scale.",
+  "references": {
+    "geo": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE64392",
+    "geo_matrix": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE64nnn/GSE64392/matrix/GSE64392_series_matrix.txt.gz",
+    "S2": "https://ars.els-cdn.com/content/image/1-s2.0-S0092867415003736-mmc3.xlsx",
+    "methods": "https://ars.els-cdn.com/content/image/1-s2.0-S0092867415003736-mmc7.pdf#page=17",
+    "archive": "https://www.ebi.ac.uk/biostudies/studies/S-EPMC6428276"
+  },
+  "inputs": {
+    "matrix": {
+      "path": "ODRP修正_20261104/exploration/group_round1_iri_drug_response_20261123/sources/geo/GSE64392_series_matrix.txt.gz",
+      "bytes": 6898769,
+      "sha256": "ee44313ca90eb818cf7308b366c506fa2bfb40104ca17842b37bd4be288a9b6d"
+    },
+    "chip_db": {
+      "path": "ODRP修正_20261104/exploration/group_round1_iri_drug_response_20261123/sources/annotation/hugene20sttranscriptcluster.sqlite",
+      "bytes": 16556032,
+      "sha256": "fa6cd1ec2c75cf7af0579676dcdcff6f58488900e1f91d4f2f505063e64ce34f"
+    },
+    "org_db": {
+      "path": "D:/Env/R-4.4.0/library/org.Hs.eg.db/extdata/org.Hs.eg.sqlite",
+      "bytes": 390766592,
+      "sha256": "d8727ef24c9e57345b8aecbcb8bde5834f812162b429b9391237dc638fddd195"
+    },
+    "frozen_gene_map": {
+      "path": "ODRP修正_20261104/exploration/group_round1_iri_drug_response_20261123/tables/primary_gene_coverage.csv",
+      "bytes": 64304,
+      "sha256": "b02b3ff3ec1380a1907ec2b3a75fc190755933e8320f5151a38770931a46bda6"
+    },
+    "cycle_gene_set": {
+      "path": "ODRP修正_20261104/exploration/cross_cancer_state_refinement_20261110/metadata/fixed_program_gene_sets.json",
+      "bytes": 36810,
+      "sha256": "73a53f9b2932945b125a6050f9a96451dc77cb0e7e28ff558f13e4b733ca1fec"
+    },
+    "drug_signature_set": {
+      "path": "ODRP修正_20261104/exploration/cross_cancer_independent_validation_20261110/assets/drug_signatures.json",
+      "bytes": 25338,
+      "sha256": "e187d80e2bdf3b8b01c83b49ab973bddc92d24b2070b0a92eac593fc7f666df3"
+    },
+    "array_manifest": {
+      "path": "ODRP修正_20261104/exploration/group_round1_iri_drug_response_20261123/tables/utrecht_all_arrays.csv",
+      "bytes": 4600,
+      "sha256": "13939a2cb438904347aced0a7a9f88abad4262aaec6dc8d7092013d100f61686"
+    },
+    "line_manifest": {
+      "path": "ODRP修正_20261104/exploration/group_round1_iri_drug_response_20261123/tables/utrecht_line_denominators.csv",
+      "bytes": 972,
+      "sha256": "b8ef3884ad64b52e4c3916eb25cc3a5f096ddfb3bc2a43edc0ad90315f20d488"
+    },
+    "r3_counts": {
+      "path": "ODRP修正_20261104/exploration/group_round3_utrecht_auc_20261123/tables/line_denominators.csv",
+      "bytes": 644,
+      "sha256": "35c2a285ce926292cae760cde796e574b79844fc2526c58fd7e6103bf0cf04f1"
+    },
+    "drug_book": {
+      "path": "ODRP修正_20261104/exploration/group_round3_utrecht_auc_20261123/sources/biostudies_S2.xlsx",
+      "bytes": 310302,
+      "sha256": "9605067b702790c5e937238b40326df58d359cd1c51f2aa47e87e665d03bc4f9"
+    },
+    "publisher_book": {
+      "path": "ODRP修正_20261104/exploration/group_round1_iri_drug_response_20261123/sources/PMC6428276/NIHMS82103-supplement-Supp_Table_S2.xlsx",
+      "bytes": 310302,
+      "sha256": "9605067b702790c5e937238b40326df58d359cd1c51f2aa47e87e665d03bc4f9"
+    },
+    "endpoint_audit": {
+      "path": "ODRP修正_20261104/exploration/group_round3_utrecht_auc_20261123/checks/verification.json",
+      "bytes": 6350,
+      "sha256": "ee32f5e509b868682a3a990a47dea4fd36539a680ac90c611aff52eec3a52154"
+    },
+    "endpoint_rows": {
+      "path": "ODRP修正_20261104/exploration/group_round3_utrecht_auc_20261123/tables/utrecht_60_auc.csv",
+      "bytes": 11863,
+      "sha256": "ce56c39b2edd011339d4b5a86725df846bf6e933c19abc24dfae6c2daf652542"
+    },
+    "annotation_metadata": {
+      "path": "ODRP修正_20261104/exploration/group_round1_iri_drug_response_20261123/audit/annotation_versions.json",
+      "bytes": 3207,
+      "sha256": "7b0da1ba231011c7b88ee5f41ad139e8a609882ef859dd666ece42baf8d31294"
+    },
+    "prior_plan": {
+      "path": "ODRP修正_20261104/exploration/group_round1_iri_drug_response_20261123/增量检验预设方案.md",
+      "bytes": 5837,
+      "sha256": "1cc3f4968b7bccbb750aabe4c655db6768fd4357e9f7cdf8db58ca41500fb42a"
+    },
+    "endpoint_report": {
+      "path": "ODRP修正_20261104/exploration/group_round3_utrecht_auc_20261123/README.md",
+      "bytes": 5383,
+      "sha256": "748dabb345778b5d7bd0d9f553cfed7d0c8bd12277b42299019b3e59110506ad"
+    },
+    "design_simulation": {
+      "path": "ODRP修正_20261104/exploration/group_round4_utrecht_design_20261123/模拟简报.md",
+      "bytes": 3562,
+      "sha256": "74320e6140f3b4d038557ae53618b8d30a4e6e2caa489bedbb4f70963e6b7572"
+    },
+    "release_at_freeze": {
+      "path": "ODRP修正_20261104/current_repair_release.json",
+      "bytes": 1491,
+      "sha256": "db450df47f3435e31f17a63ededf6b810caa5815cc0ff28ea101fcc2be048944"
+    },
+    "errata_at_freeze": {
+      "path": "ODRP修正_20261104/cohort/eligibility_errata_20261104.json",
+      "bytes": 1324,
+      "sha256": "b89d030d54075d1f1293db5ffd76a71e27ab46f4a6dba1661e267d713a865036"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+study,reference,planned,match_pass,member_qualified,real_units,complete,ge,le,median_difference,smoothed_upper,limited
+gse294559,fixed,199,170,1,7,1,0,1,-0.0027420430215649993,0.5,True
+gse294559,symmetric,199,170,170,7,170,0,170,-0.004946636277224693,0.005847953216374269,False
+krieger,fixed,199,191,1,5,1,0,1,-0.0006172853214554499,0.5,True
+krieger,symmetric,199,191,191,5,191,22,169,-0.00475013852519904,0.11979166666666667,False

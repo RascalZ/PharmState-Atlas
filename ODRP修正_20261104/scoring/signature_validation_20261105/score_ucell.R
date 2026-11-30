@@ -1,0 +1,25 @@
+suppressPackageStartupMessages({library(Matrix);library(UCell);library(jsonlite);library(BiocParallel)})
+args <- commandArgs(TRUE)
+folder <- args[1]
+gene <- readLines(file.path(folder,'genes.txt'))
+cell <- readLines(file.path(folder,'cells.txt'))
+meta <- fromJSON(file.path(folder,'matrix.json'))
+x <- readBin(file.path(folder,'x.bin'),'double',n=meta$nnz,size=8,endian='little')
+i <- readBin(file.path(folder,'i.bin'),'integer',n=meta$nnz,size=4,endian='little')
+p <- readBin(file.path(folder,'p.bin'),'integer',n=length(cell)+1,size=4,endian='little')
+counts <- new('dgCMatrix',x=x,i=i,p=p,Dim=as.integer(c(length(gene),length(cell))),Dimnames=list(gene,cell))
+rm(x,i,p);gc()
+stopifnot(validObject(counts),sum(counts)==meta$total_UMI)
+sigs <- fromJSON('signatures.json',simplifyVector=FALSE)
+features <- list()
+for (s in sigs) for (arm in c('up','down')) {
+  g <- intersect(unlist(s[[arm]]),gene)
+  stopifnot(length(g)>=200,length(g)==length(unique(g)))
+  features[[paste0(s$signature_id,'__',arm)]] <- g
+}
+scores <- ScoreSignatures_UCell(counts,features=features,maxRank=1500,name='',chunk.size=100,BPPARAM=SerialParam(),ncores=1,ties.method='average',force.gc=TRUE)
+stopifnot(identical(rownames(scores),cell),ncol(scores)==22,all(is.finite(as.matrix(scores))))
+write.csv(data.frame(cell=rownames(scores),scores,check.names=FALSE),file.path(folder,'ucell.csv'),row.names=FALSE)
+write_json(list(UCell=as.character(packageVersion('UCell')),R=as.character(getRversion()),Matrix=as.character(packageVersion('Matrix')),n_cells=nrow(scores),n_arms=ncol(scores),total_UMI=sum(counts)),file.path(folder,'R_receipt.json'),pretty=TRUE,auto_unbox=TRUE)
+capture.output(sessionInfo(),file=file.path(folder,'R_session.txt'))
+cat('UCELL_COMPLETE',folder,nrow(scores),'cells\n')

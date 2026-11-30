@@ -1,0 +1,13 @@
+.tool-drug-scope {
+  --scope-color: var(--accent);
+  display: inline-block;
+  width: max-content;
+  padding: 2px 7px;
+  border-radius: 3px;
+  background: color-mix(in srgb, var(--scope-color) 10%, var(--paper));
+  color: var(--scope-color);
+  font: 600 12px/1.4 var(--sans);
+  white-space: nowrap;
+}
+.tool-drug-scope[data-drug="Oxaliplatin"] { --scope-color: var(--copper); }
+.study-paper-list .tool-drug-scope { color: var(--scope-color); }

@@ -1,0 +1,11 @@
+suppressPackageStartupMessages(library(GenomicRanges))
+e <- new.env(parent=emptyenv())
+n <- load("inputs/public/blacklist_hg38_unified.rda",envir=e)
+stopifnot(identical(n,"blacklist_hg38_unified"))
+gr <- e[[n]]
+stopifnot(inherits(gr,"GRanges"))
+b <- data.frame(chrom=as.character(seqnames(gr)),start0=start(gr)-1L,end=end(gr))
+stopifnot(all(b$start0>=0),all(b$end>b$start0))
+dir.create("inputs/consensus",recursive=TRUE,showWarnings=FALSE)
+write.table(b,"inputs/consensus/blacklist_hg38.bed",sep="\t",row.names=FALSE,col.names=FALSE,quote=FALSE)
+cat("SIGNAC_BLACKLIST",nrow(b),"regions, BED start from start(gr)-1\n")

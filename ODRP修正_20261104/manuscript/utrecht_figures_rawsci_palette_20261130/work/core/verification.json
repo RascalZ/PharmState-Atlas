@@ -1,0 +1,38 @@
+[
+  {
+    "figure": 2,
+    "page_count": 1,
+    "comparable_vector_paths": 73,
+    "unchanged_numeric_labels": 95,
+    "raster_layers": 0,
+    "dpi": 300,
+    "pdf_sha256": "2147d432ec210d55b1a780c1551353cda29336fd72a67ecbcd21be940fae2f57"
+  },
+  {
+    "figure": 3,
+    "page_count": 1,
+    "comparable_vector_paths": 451,
+    "unchanged_numeric_labels": 77,
+    "raster_layers": 0,
+    "dpi": 300,
+    "pdf_sha256": "f2f161e25bcad6115a5ca4faea923d0faffeeeb78ea58e15ca4b5bd73aa06582"
+  },
+  {
+    "figure": 4,
+    "page_count": 1,
+    "comparable_vector_paths": 111,
+    "unchanged_numeric_labels": 40,
+    "raster_layers": 0,
+    "dpi": 300,
+    "pdf_sha256": "9a3ec9da6bbff19709a93affd1ef65a906271feb9874afb49e349a9e8c2842f2"
+  },
+  {
+    "figure": 5,
+    "page_count": 1,
+    "comparable_vector_paths": 265,
+    "unchanged_numeric_labels": 97,
+    "raster_layers": 0,
+    "dpi": 300,
+    "pdf_sha256": "de518b3a49928a4e11fd36a8d0d31d9317e6629d330177391608aaa9ff4b85b2"
+  }
+]

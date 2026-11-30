@@ -1,0 +1,6 @@
+﻿culture,donor,dna_repair_contrast,proliferation_inhibition_auc,expression_file,expression_row,measurement_file,measurement_row
+p018,p018,0.007326126713851,0.28995562,donor_effects.csv,9,measured_responses_pilot12.csv,11
+p022,p022,0.0088359881767353,0.1198497,donor_effects.csv,21,measured_responses_pilot12.csv,23
+p032,p032,-0.0064823205107849,0.13570944,donor_effects.csv,39,measured_responses_pilot12.csv,41
+p039,p039,-0.0065440410731491,0.34198607,donor_effects.csv,45,measured_responses_pilot12.csv,47
+p100,p100,0.0134666738094732,0.16417696,donor_effects.csv,69,measured_responses_pilot12.csv,71

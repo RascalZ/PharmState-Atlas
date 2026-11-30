@@ -1,0 +1,36 @@
+{
+  "sentinel": [
+    {
+      "unit": "GSE294559_P001",
+      "max_abs_raw_readout_error": 3.608224830031759e-16,
+      "high_n": 466,
+      "low_n": 577,
+      "status": "estimated",
+      "depth_difference": -4.649058915617843e-16,
+      "depth_cycle_difference": -5.819997261902188e-16
+    },
+    {
+      "unit": "p003",
+      "max_abs_raw_readout_error": 7.216449660063518e-16,
+      "high_n": 44,
+      "low_n": 67,
+      "status": "HOLD"
+    },
+    {
+      "unit": "p018",
+      "max_abs_raw_readout_error": 8.881784197001252e-16,
+      "high_n": 429,
+      "low_n": 182,
+      "status": "estimated",
+      "depth_difference": 2.662800535624399e-15,
+      "depth_cycle_difference": 4.7921736023859296e-15
+    }
+  ],
+  "roster_count": 21,
+  "frozen_sources": "fingerprints/axis/raw counts/group labels/cycle checks in input_audit.json",
+  "analysis": "primary, full, common; both same-support models; all 12 study rows reconciled; AUC rank independently checked",
+  "scope": "technical and numerical QA of limited exploration only",
+  "python": "3.12.14",
+  "numpy": "1.26.4",
+  "pandas": "2.2.3"
+}

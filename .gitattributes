@@ -1,0 +1,9 @@
+# The analysis manifests hash the original file bytes, including their line endings.
+* -text
+*.pdf binary
+*.docx binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.gif binary
+*.gz binary

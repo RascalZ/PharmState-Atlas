@@ -1,0 +1,1181 @@
+{
+  "completed_utc": "2026-11-05T10:55:57.853352+00:00",
+  "n_files": 235,
+  "files": [
+    {
+      "path": "activity_log.jsonl",
+      "bytes": 5092,
+      "sha256": "fc6020ff11f287aea3a0cadb5e35554d54b37cc5b2e3850979c86c2b53d4db48"
+    },
+    {
+      "path": "activity_record.json",
+      "bytes": 1958,
+      "sha256": "d47044db431b2912c6e0dbe4ad8098d56cc2d81e5b2ea8c7c2ec1d79109e0249"
+    },
+    {
+      "path": "algorithm_crosscheck.json",
+      "bytes": 389,
+      "sha256": "2cf02493bd96206f5544c9d99fd14b6edb533da55c6a369aaccfa11e0fd4f36b"
+    },
+    {
+      "path": "analyze_validation.py",
+      "bytes": 11952,
+      "sha256": "7b202a425ac9a08ed0cf736bfa398dbd964bb99953a7d3f4554b2165f312db7e"
+    },
+    {
+      "path": "assumption_diagnostics.json",
+      "bytes": 9504,
+      "sha256": "e3fd564985b622ecbbe1963a32cd4399ebdde017e0b06a718a75423d7b95b013"
+    },
+    {
+      "path": "author_bcs_execution.json",
+      "bytes": 281,
+      "sha256": "ca28bb0b2c42dff042b1596d85c844dbfb5d1c15a698d633c40be4e86b4ddb82"
+    },
+    {
+      "path": "author_bcs_fixture.csv",
+      "bytes": 3375,
+      "sha256": "15a1abcb45216def1266656e0e3c04d3a47297d261d11bd57596768110e72e3a"
+    },
+    {
+      "path": "cell_number_rank_stability.csv",
+      "bytes": 12330,
+      "sha256": "31d19efc2af52dadbdec766588695c11515827f88f85d12338ee2aa079b28e9b"
+    },
+    {
+      "path": "cell_number_sensitivity_scores.csv",
+      "bytes": 83919,
+      "sha256": "f26146af0ce81a4e5f795f98a7d056af974fe3a2138b208c22f296f3c3a5da7e"
+    },
+    {
+      "path": "check_author_bcs.R",
+      "bytes": 1474,
+      "sha256": "ce149c7cd9863942122431fca1ad7fd6de38011e86592bffdb096144522fc1cf"
+    },
+    {
+      "path": "check_scores.py",
+      "bytes": 2180,
+      "sha256": "e31f263a31acce2ca7ad3557fa1542c820b1398df6792f8c8b09a21c454e01eb"
+    },
+    {
+      "path": "check_statistics.py",
+      "bytes": 1910,
+      "sha256": "f7240abbd65b04beb705c1571b667b9564e130fc69d13655fdf933ab3bb44d8a"
+    },
+    {
+      "path": "correlations_all_sources.csv",
+      "bytes": 6493,
+      "sha256": "dff741951e67a8f71438268efa01295448ad437d0254721b9ad53387d6daf29a"
+    },
+    {
+      "path": "correlations_primary_signatures.csv",
+      "bytes": 3688,
+      "sha256": "9873155300fa008ce3729f6ae3e63a95195c523aaa0ecdbff99bf2e0bdd3401d"
+    },
+    {
+      "path": "decision.json",
+      "bytes": 1302,
+      "sha256": "3343d2468115d3e9f7df7ee6bb19bf6b97e6954ca9200425dbc8a1426430d46b"
+    },
+    {
+      "path": "delivery_validation.json",
+      "bytes": 541,
+      "sha256": "befc9bcf53cd49116fd59a6c6c618f16df851025aeb2df90f46b188228106ffc"
+    },
+    {
+      "path": "execution_repairs.json",
+      "bytes": 761,
+      "sha256": "c77427cda85ef2857526a9165cd6f0a2e9bd94ade3d419ae73a8e406428f0c03"
+    },
+    {
+      "path": "figure_review.json",
+      "bytes": 654,
+      "sha256": "c7286d46fc68bd3624a36898a3825805cb69761d5d787f959058bed3fc31a8fc"
+    },
+    {
+      "path": "figure_source_72_pairs.csv",
+      "bytes": 14933,
+      "sha256": "109a14ec760911a5bae54cca6371cb7ff8aa90f6636868bcda3abdfa71fc6f14"
+    },
+    {
+      "path": "figures\\drug_correlations.pdf",
+      "bytes": 5480,
+      "sha256": "742595f8e3f1a6120e8864d7a90a1c09cb9e31b359c8360429adc8193de59b1e"
+    },
+    {
+      "path": "figures\\drug_correlations.png",
+      "bytes": 47993,
+      "sha256": "b498356d642933f01bf32afad657c6124697b133bfc23f4db7811f403ee0e432"
+    },
+    {
+      "path": "figures\\figure_notes.txt",
+      "bytes": 667,
+      "sha256": "37559f40599519ff8983bad2a6e4cccc4a96e4f194387edf17152d5618a0568e"
+    },
+    {
+      "path": "figures\\primary_scatter.pdf",
+      "bytes": 12018,
+      "sha256": "ddd356b93f5183acc51e0761a6eb751c8f10519b3b12b45fe2ac229c355eafec"
+    },
+    {
+      "path": "figures\\primary_scatter.png",
+      "bytes": 126369,
+      "sha256": "2e11dd4aac302560dc5717ca9926a5c2b49f2d82923a74f8083ceb1d50e1f374"
+    },
+    {
+      "path": "finalize_delivery.py",
+      "bytes": 2989,
+      "sha256": "c36e58ca35f8144300d08b409fa0c82608e0c8f4a1861e4aa6246e5fe37c62db"
+    },
+    {
+      "path": "freeze_protocol.py",
+      "bytes": 6578,
+      "sha256": "3c4b9f9ce47c1a1bb9355ffccaa1bb9de8c3e6e9c83a4b2106d91a3510faf68f"
+    },
+    {
+      "path": "global_validation.csv",
+      "bytes": 552,
+      "sha256": "3628c35a36d061e754f50225aa8c979b8f33120c6849ecd8888b909e608d5fcd"
+    },
+    {
+      "path": "inputs\\pdac03\\cell_metadata.csv",
+      "bytes": 320110,
+      "sha256": "84b6fe683d19da629ed0c71def9bb3fc8b4166ac5c964d443fb5fb5dbea1a617"
+    },
+    {
+      "path": "inputs\\pdac03\\cell_scores.csv.gz",
+      "bytes": 2340966,
+      "sha256": "cab49a3b5621256604dd914c88c0fa631146fbc1dee78763866a3605a585a9f1"
+    },
+    {
+      "path": "inputs\\pdac03\\cells.txt",
+      "bytes": 65520,
+      "sha256": "08ba28d880d059d4dc6c5fb1cfd5a41d66abd76f6c1e324a2cb9ac8dbf36ae96"
+    },
+    {
+      "path": "inputs\\pdac03\\complete.json",
+      "bytes": 449,
+      "sha256": "f48b3557b7abc7f1e9cfe6a48946a6cc2e53357836fdb174af3c1b3052c185a2"
+    },
+    {
+      "path": "inputs\\pdac03\\fixture_counts.csv",
+      "bytes": 523978,
+      "sha256": "1a01629c75a2f612d47517ebe8a86628c28bf1b0d781830a27b2d8f2ff464d41"
+    },
+    {
+      "path": "inputs\\pdac03\\genes.txt",
+      "bytes": 326072,
+      "sha256": "f7da5397cc5c107680b50cbaff38bca9f20ac4d88f572545fbbd92988a7bfb0f"
+    },
+    {
+      "path": "inputs\\pdac03\\i.bin",
+      "bytes": 53398588,
+      "sha256": "1f0ab5c8952fcd604df6967791a92900f416ab40587ef4456658503f98681aba"
+    },
+    {
+      "path": "inputs\\pdac03\\matrix.json",
+      "bytes": 178,
+      "sha256": "c1c5e4fbdd2d04294ef1c91ff6fc8934f66136349eadd6778785a41fe271fbfa"
+    },
+    {
+      "path": "inputs\\pdac03\\p.bin",
+      "bytes": 14564,
+      "sha256": "988c5b23078db9090a7958dafd55d9f7de51715bdd2050a0ca74578764df9b49"
+    },
+    {
+      "path": "inputs\\pdac03\\PDO_scores.csv",
+      "bytes": 1517,
+      "sha256": "21f78a2f9b0574179e067fde0bb2248666a0018e933cb1312ad313370668d2cb"
+    },
+    {
+      "path": "inputs\\pdac03\\R_execution.log",
+      "bytes": 523,
+      "sha256": "c9a66612660b7c8fd8d7820b41b30d761a678578f0517785b8b851fc2c2f4eb9"
+    },
+    {
+      "path": "inputs\\pdac03\\R_receipt.json",
+      "bytes": 128,
+      "sha256": "4997ab6a5f54e94b253068fbca7adbd6450335d855939f641dc88c8f15172cec"
+    },
+    {
+      "path": "inputs\\pdac03\\R_session.txt",
+      "bytes": 1466,
+      "sha256": "b4165147b27596f1fa62561c03a75c8f2a229df8bfb3b9204d52680d01587877"
+    },
+    {
+      "path": "inputs\\pdac03\\ucell.csv",
+      "bytes": 1583224,
+      "sha256": "35da565aeae848af2b0c4d18e295d784384dac44ba84eb86097618d460589e0b"
+    },
+    {
+      "path": "inputs\\pdac03\\within_PDO_technical_correlations.csv",
+      "bytes": 2601,
+      "sha256": "2d726d3590177b1237ffe9b2d5d90211b93186732340c79366c66e9fbec7f8f2"
+    },
+    {
+      "path": "inputs\\pdac03\\x.bin",
+      "bytes": 106797176,
+      "sha256": "f3e0d52a2413195b6d7d2fb9aa7de511042761d65b292375312b705ecb5c7d80"
+    },
+    {
+      "path": "inputs\\pdac100\\cell_metadata.csv",
+      "bytes": 506211,
+      "sha256": "0439f23591f27b413676a8c41920e7c197da377e8f0f34dac0ad74ec5f6ed3b2"
+    },
+    {
+      "path": "inputs\\pdac100\\cell_scores.csv.gz",
+      "bytes": 3639206,
+      "sha256": "0e6f226972358565003142508c3328a52f0d3d2f1d9dc988783110e8b44f5804"
+    },
+    {
+      "path": "inputs\\pdac100\\cells.txt",
+      "bytes": 102042,
+      "sha256": "f8dc405a34ed8a6ba3d65fbf2182d6ee1599be918634abd98597b619fdc03306"
+    },
+    {
+      "path": "inputs\\pdac100\\complete.json",
+      "bytes": 449,
+      "sha256": "efaa13a17301f8745406fba78f84ea4ea1cb452b065215cf61c029c531676ae7"
+    },
+    {
+      "path": "inputs\\pdac100\\fixture_counts.csv",
+      "bytes": 523852,
+      "sha256": "7dd55efbe9083f34ca4496fcfef359d158c70f9255be453a9cb38b4f804a14f4"
+    },
+    {
+      "path": "inputs\\pdac100\\genes.txt",
+      "bytes": 326072,
+      "sha256": "f7da5397cc5c107680b50cbaff38bca9f20ac4d88f572545fbbd92988a7bfb0f"
+    },
+    {
+      "path": "inputs\\pdac100\\i.bin",
+      "bytes": 96770252,
+      "sha256": "ab26df313b4dea6386f7a898bf7dbba41fd894f8f62b9dd962f73b57e362bf97"
+    },
+    {
+      "path": "inputs\\pdac100\\matrix.json",
+      "bytes": 179,
+      "sha256": "a461295ddb7216402dcba9edf11ed0fd0b969bcd10cc149f7b6ceb0fc832d44b"
+    },
+    {
+      "path": "inputs\\pdac100\\p.bin",
+      "bytes": 22680,
+      "sha256": "337f91c56a3502117a9b5cddf7ad634ad161e13bf0855b2d97b9d5f7dc3b6dc3"
+    },
+    {
+      "path": "inputs\\pdac100\\PDO_scores.csv",
+      "bytes": 1554,
+      "sha256": "53e436ed1f3161cda542cd8c12b6dbce8953959ebfe0b8839f104a70ae994822"
+    },
+    {
+      "path": "inputs\\pdac100\\R_execution.log",
+      "bytes": 521,
+      "sha256": "8c4a09e1558799be28d2c97076d885e3b2bf0fe522d372159401bfcda415efde"
+    },
+    {
+      "path": "inputs\\pdac100\\R_receipt.json",
+      "bytes": 129,
+      "sha256": "fdf8cad003e3549b033efaf710f04488609ba71790683814dfe652fcc2c8cf41"
+    },
+    {
+      "path": "inputs\\pdac100\\R_session.txt",
+      "bytes": 1466,
+      "sha256": "b4165147b27596f1fa62561c03a75c8f2a229df8bfb3b9204d52680d01587877"
+    },
+    {
+      "path": "inputs\\pdac100\\ucell.csv",
+      "bytes": 2470130,
+      "sha256": "68f8ea8e1395f22a961a02387757424bf198d7b781d9235bbb5cdcf129b2ff08"
+    },
+    {
+      "path": "inputs\\pdac100\\within_PDO_technical_correlations.csv",
+      "bytes": 2606,
+      "sha256": "1581b1ee46cbd7d511b1a05cfd7d3269f083249ff7e1d05f0d2d768487422aa6"
+    },
+    {
+      "path": "inputs\\pdac100\\x.bin",
+      "bytes": 193540504,
+      "sha256": "9233140026dcfe03443a6778636f9a1db1fc06786288c9abfa4b318805e9362f"
+    },
+    {
+      "path": "inputs\\pdac18\\cell_metadata.csv",
+      "bytes": 395361,
+      "sha256": "d8a507aa01239aa5724501a2d54b36f0dc5e72b9cce881ceadb31697af26477d"
+    },
+    {
+      "path": "inputs\\pdac18\\cell_scores.csv.gz",
+      "bytes": 2890714,
+      "sha256": "5d223f0fc7016242b48459a89ce987b8f433d7458440162e045413e84bcd60f7"
+    },
+    {
+      "path": "inputs\\pdac18\\cells.txt",
+      "bytes": 80964,
+      "sha256": "c1da90e9805b3e60e410306b374a7a8b8ab7036b955b4321a0adacfa8c5123b3"
+    },
+    {
+      "path": "inputs\\pdac18\\complete.json",
+      "bytes": 449,
+      "sha256": "467915f763bc1ef38d8da9bb456162546927c04f9b69d4475337713b9df98f55"
+    },
+    {
+      "path": "inputs\\pdac18\\fixture_counts.csv",
+      "bytes": 523672,
+      "sha256": "7b129ca7f44f64f48efa598f162775310549b5f6434daba6d8992fc4efd6d3c9"
+    },
+    {
+      "path": "inputs\\pdac18\\genes.txt",
+      "bytes": 326072,
+      "sha256": "f7da5397cc5c107680b50cbaff38bca9f20ac4d88f572545fbbd92988a7bfb0f"
+    },
+    {
+      "path": "inputs\\pdac18\\i.bin",
+      "bytes": 74918288,
+      "sha256": "2b6316158efa5860aa03040f636284c425bb3c0e1c9b759a5c1964c2d99e55d0"
+    },
+    {
+      "path": "inputs\\pdac18\\matrix.json",
+      "bytes": 179,
+      "sha256": "8f28854169557b0147264d4ef842c9d228b24f3f723d2150f4dacb158f0f4108"
+    },
+    {
+      "path": "inputs\\pdac18\\p.bin",
+      "bytes": 17996,
+      "sha256": "4943685e9ab5d0044d08a1a4fe1e776809ac7abbc0c0f2c363e61a52959f1bfe"
+    },
+    {
+      "path": "inputs\\pdac18\\PDO_scores.csv",
+      "bytes": 1479,
+      "sha256": "9bdb950e447a969cceb37ef6800ffbf19f3f44d2e27d5123020276a1a5da455f"
+    },
+    {
+      "path": "inputs\\pdac18\\R_execution.log",
+      "bytes": 523,
+      "sha256": "40fb6f61d9df825a6de5ce0903bf711c7303f6a327451702cc4bcefb2bf5b0ab"
+    },
+    {
+      "path": "inputs\\pdac18\\R_receipt.json",
+      "bytes": 129,
+      "sha256": "b66c322c04e46f6167c09d3a41633cef9ba6b8dd9a6c884b5d710fa7d42b85f1"
+    },
+    {
+      "path": "inputs\\pdac18\\R_session.txt",
+      "bytes": 1466,
+      "sha256": "b4165147b27596f1fa62561c03a75c8f2a229df8bfb3b9204d52680d01587877"
+    },
+    {
+      "path": "inputs\\pdac18\\ucell.csv",
+      "bytes": 1957733,
+      "sha256": "4b78c2147642412e4fd20529e79f8cdd4fb3902f54b4c53c98a9c6439a82bbe1"
+    },
+    {
+      "path": "inputs\\pdac18\\within_PDO_technical_correlations.csv",
+      "bytes": 2626,
+      "sha256": "6072f50aa43a7630c68b3dee7773518433f7dc2b57b759cdbf392596d8ae5c00"
+    },
+    {
+      "path": "inputs\\pdac18\\x.bin",
+      "bytes": 149836576,
+      "sha256": "99d2af02458c43b7be4794636496def77e9c197983faf509388a71b25b2365d9"
+    },
+    {
+      "path": "inputs\\pdac19\\cell_metadata.csv",
+      "bytes": 364854,
+      "sha256": "2e48840f18a8d699ef5b4b22e02e4faf5ac9499d3e2881852477f61207842499"
+    },
+    {
+      "path": "inputs\\pdac19\\cell_scores.csv.gz",
+      "bytes": 2668006,
+      "sha256": "b94967cb47537367355170fe2471e335118e167d828419cbd0c4a3ad75ef78a9"
+    },
+    {
+      "path": "inputs\\pdac19\\cells.txt",
+      "bytes": 74304,
+      "sha256": "bebdcb3b5caec4925c771c871f9234c6900155b8009811c01df88521aa975bb1"
+    },
+    {
+      "path": "inputs\\pdac19\\complete.json",
+      "bytes": 449,
+      "sha256": "d75b5da24f96da99a57333dad4549534ac058a1f6a1c2b7a5acec1d8b0a12b7d"
+    },
+    {
+      "path": "inputs\\pdac19\\fixture_counts.csv",
+      "bytes": 524233,
+      "sha256": "c7f7c6ee79aee7d22dc14ff0d9ebf7d2854b454e5741b003813e11d7105f64d7"
+    },
+    {
+      "path": "inputs\\pdac19\\genes.txt",
+      "bytes": 326072,
+      "sha256": "f7da5397cc5c107680b50cbaff38bca9f20ac4d88f572545fbbd92988a7bfb0f"
+    },
+    {
+      "path": "inputs\\pdac19\\i.bin",
+      "bytes": 72187092,
+      "sha256": "234827850f8eaccc2a1e98e04f9c1329e037e9b3fe2d0171ae6267545079a83c"
+    },
+    {
+      "path": "inputs\\pdac19\\matrix.json",
+      "bytes": 178,
+      "sha256": "389740441c8f25457fcfe972c58d10f1af64f78e63a30871ce45869720017648"
+    },
+    {
+      "path": "inputs\\pdac19\\p.bin",
+      "bytes": 16516,
+      "sha256": "e3299910710d4cbca0f83f303d9dbec31913a3b7c7256b7bddc1563098ed3f9b"
+    },
+    {
+      "path": "inputs\\pdac19\\PDO_scores.csv",
+      "bytes": 1472,
+      "sha256": "99468aae7595bf0e642fe7fa574cd14a8aca1b71acb1ff7005b00ea49e402abf"
+    },
+    {
+      "path": "inputs\\pdac19\\R_execution.log",
+      "bytes": 523,
+      "sha256": "236f399c0073673333764ec0f66cc574b9a67ca5f75650175b72c94a09f6ff43"
+    },
+    {
+      "path": "inputs\\pdac19\\R_receipt.json",
+      "bytes": 128,
+      "sha256": "0b6f5e10d352c27df0b5453790c83110f1bef9d5d03821123badc6913311e7dd"
+    },
+    {
+      "path": "inputs\\pdac19\\R_session.txt",
+      "bytes": 1466,
+      "sha256": "b4165147b27596f1fa62561c03a75c8f2a229df8bfb3b9204d52680d01587877"
+    },
+    {
+      "path": "inputs\\pdac19\\ucell.csv",
+      "bytes": 1795942,
+      "sha256": "2e8699b3b8b4e9d0eedbdcc976919af6969eb4719957da9f06bf4941611a4a0a"
+    },
+    {
+      "path": "inputs\\pdac19\\within_PDO_technical_correlations.csv",
+      "bytes": 2592,
+      "sha256": "4ea5f97d416f829e27deeac6dd7ca50cacd85c5bc56ba08bf5b04fc6b93e3d20"
+    },
+    {
+      "path": "inputs\\pdac19\\x.bin",
+      "bytes": 144374184,
+      "sha256": "184f67abde5dab91550eba1dfd568c6de3ec5c6e882b13303ec6faa81ba7d1dc"
+    },
+    {
+      "path": "inputs\\pdac22\\cell_metadata.csv",
+      "bytes": 407931,
+      "sha256": "71756cff5f59712ad86cb8267c43d77162beec3d287afc415cdecdc21c9754c9"
+    },
+    {
+      "path": "inputs\\pdac22\\cell_scores.csv.gz",
+      "bytes": 2973431,
+      "sha256": "d9cc0741c29952df01aa0995f3d5bad7a530d9f2c4f9be186461ce9747ee1001"
+    },
+    {
+      "path": "inputs\\pdac22\\cells.txt",
+      "bytes": 83070,
+      "sha256": "7866cfc1cadd6385b28c823351e6eb554d85ae9700b9ba48490282ca8945d3e1"
+    },
+    {
+      "path": "inputs\\pdac22\\complete.json",
+      "bytes": 449,
+      "sha256": "e19a917ce09dcfa1827076afe0aa2c8497c8fb7e1523d2a23d88d731db7f6ac5"
+    },
+    {
+      "path": "inputs\\pdac22\\fixture_counts.csv",
+      "bytes": 524371,
+      "sha256": "fc9e80c43837e537616cc5c8366f73edaf3df764b77ac0043b144bd1144da842"
+    },
+    {
+      "path": "inputs\\pdac22\\genes.txt",
+      "bytes": 326072,
+      "sha256": "f7da5397cc5c107680b50cbaff38bca9f20ac4d88f572545fbbd92988a7bfb0f"
+    },
+    {
+      "path": "inputs\\pdac22\\i.bin",
+      "bytes": 87880112,
+      "sha256": "2113c6fb1d0d57d1afb3c1718a21549996a910ac720f07b6215fafa7cbb3d16f"
+    },
+    {
+      "path": "inputs\\pdac22\\matrix.json",
+      "bytes": 179,
+      "sha256": "541b3e33cbc861571f6fedfd81363d8e00a7ab4e85f8b21e31a49857aed0f4ad"
+    },
+    {
+      "path": "inputs\\pdac22\\p.bin",
+      "bytes": 18464,
+      "sha256": "0a01aa4f6dd2cdf812eeea566606b28f489cb4952c13dd2e0ba1b1f2e2b9edaa"
+    },
+    {
+      "path": "inputs\\pdac22\\PDO_scores.csv",
+      "bytes": 1545,
+      "sha256": "716a1110a49567ef0c89d5aa5245d93b536a074df2608dbf23f7a60387ef223f"
+    },
+    {
+      "path": "inputs\\pdac22\\R_execution.log",
+      "bytes": 523,
+      "sha256": "9a689788733288eaca9d1d137acab257fa4675ed76828301687496b14b3ae62a"
+    },
+    {
+      "path": "inputs\\pdac22\\R_receipt.json",
+      "bytes": 129,
+      "sha256": "4e97a5f39ecb85d6254fe1e27e71920cb20e1262f24ef2502db5f0821cedba4e"
+    },
+    {
+      "path": "inputs\\pdac22\\R_session.txt",
+      "bytes": 1466,
+      "sha256": "b4165147b27596f1fa62561c03a75c8f2a229df8bfb3b9204d52680d01587877"
+    },
+    {
+      "path": "inputs\\pdac22\\ucell.csv",
+      "bytes": 2010795,
+      "sha256": "c08fa10dd6ff863ce3e9cc4d8232d91b647aec0b1ae85c75528419549f588867"
+    },
+    {
+      "path": "inputs\\pdac22\\within_PDO_technical_correlations.csv",
+      "bytes": 2611,
+      "sha256": "09d47755aa5bba40fe667ba9514bf35dbdaf506bada515bb36dad30551edfeba"
+    },
+    {
+      "path": "inputs\\pdac22\\x.bin",
+      "bytes": 175760224,
+      "sha256": "71fd9484da1ea828bb97905eacd9deb36e2a96afbe3087fb32e243bd045b172c"
+    },
+    {
+      "path": "inputs\\pdac26\\cell_metadata.csv",
+      "bytes": 213461,
+      "sha256": "c9c60dc7d0650b2672d40c6c5d013e6c52881578ef244fcc97effee776ea669e"
+    },
+    {
+      "path": "inputs\\pdac26\\cell_scores.csv.gz",
+      "bytes": 1561839,
+      "sha256": "30039509968bed0f2738fc3ed353722f7d81cb81be85416e976c2d294e61da01"
+    },
+    {
+      "path": "inputs\\pdac26\\cells.txt",
+      "bytes": 43866,
+      "sha256": "2c082ffb856be540c77666195fd4d1e1d2a2ffa3fa698adabbd909a158f1c53c"
+    },
+    {
+      "path": "inputs\\pdac26\\complete.json",
+      "bytes": 449,
+      "sha256": "fd3e481a799d6342ddad8cd022f8c37790f6ae4200ed4f4d45462d4fe36f6a09"
+    },
+    {
+      "path": "inputs\\pdac26\\fixture_counts.csv",
+      "bytes": 523481,
+      "sha256": "46542e0602997ccc713d50fe1da49a1b497fe60468f62759755a09c9ac70fb33"
+    },
+    {
+      "path": "inputs\\pdac26\\genes.txt",
+      "bytes": 326072,
+      "sha256": "f7da5397cc5c107680b50cbaff38bca9f20ac4d88f572545fbbd92988a7bfb0f"
+    },
+    {
+      "path": "inputs\\pdac26\\i.bin",
+      "bytes": 31361364,
+      "sha256": "a4c46cdfe37632f9e75d5af363d1ee15bfed61f9f8c1fa943169910542d030ff"
+    },
+    {
+      "path": "inputs\\pdac26\\matrix.json",
+      "bytes": 177,
+      "sha256": "bc6ecafaff9be852c88c18bd3731dc9967c8567378c8999a4776233c39b4309b"
+    },
+    {
+      "path": "inputs\\pdac26\\p.bin",
+      "bytes": 9752,
+      "sha256": "ca2108ebc8ab683b8a178e3827d96e5044b6390487232e16a2024675bcaf3a02"
+    },
+    {
+      "path": "inputs\\pdac26\\PDO_scores.csv",
+      "bytes": 1513,
+      "sha256": "a2566e8e6686030c89ee69037f20869c58990341d5d211a6de01513c06e7dcbf"
+    },
+    {
+      "path": "inputs\\pdac26\\R_execution.log",
+      "bytes": 523,
+      "sha256": "438a6adfd954750a2e7e9c96d11f2c9909fdd7725fdccbd453f800d17a2d8468"
+    },
+    {
+      "path": "inputs\\pdac26\\R_receipt.json",
+      "bytes": 128,
+      "sha256": "b926450e0f03d3901280926a5337389399625613ac8b8f8884081e5a782de0ac"
+    },
+    {
+      "path": "inputs\\pdac26\\R_session.txt",
+      "bytes": 1466,
+      "sha256": "b4165147b27596f1fa62561c03a75c8f2a229df8bfb3b9204d52680d01587877"
+    },
+    {
+      "path": "inputs\\pdac26\\ucell.csv",
+      "bytes": 1060176,
+      "sha256": "a1470d5eca2efa6f67e6c147444c877a7d42ff8bdb4835737f3bb0801e3e86c7"
+    },
+    {
+      "path": "inputs\\pdac26\\within_PDO_technical_correlations.csv",
+      "bytes": 2629,
+      "sha256": "9c21c3cd6b08b1fef521b584b1c40b6d06cb4741afd2678bf536a9e943ef30f6"
+    },
+    {
+      "path": "inputs\\pdac26\\x.bin",
+      "bytes": 62722728,
+      "sha256": "f44f7812b5fb895c801b371231ff770bb3a05b1dbd918c4c1df49b1e76089f16"
+    },
+    {
+      "path": "inputs\\pdac27\\cell_metadata.csv",
+      "bytes": 289774,
+      "sha256": "30a0d49721a0efa55eb9e502441d63d78b7ca36bb620ba725d5ccebb3e6db415"
+    },
+    {
+      "path": "inputs\\pdac27\\cell_scores.csv.gz",
+      "bytes": 2140881,
+      "sha256": "3ec488f8ddd292401f7932e985b87e55add6d46747131cca31c866199fdf2d19"
+    },
+    {
+      "path": "inputs\\pdac27\\cells.txt",
+      "bytes": 59328,
+      "sha256": "0c2a813bffc74a12f9482ad0bb7d4ddfaa57a696e2ba44f3b6ca912fa231888a"
+    },
+    {
+      "path": "inputs\\pdac27\\complete.json",
+      "bytes": 449,
+      "sha256": "eaf0dfd1bfce44a52d20160dcd198ebbe5a636fc61161db3cf20032b25192fff"
+    },
+    {
+      "path": "inputs\\pdac27\\fixture_counts.csv",
+      "bytes": 523649,
+      "sha256": "16548be10372b44465b2cc15400c802f879a6da4f38b7ed3eda1fc7addd22e83"
+    },
+    {
+      "path": "inputs\\pdac27\\genes.txt",
+      "bytes": 326072,
+      "sha256": "f7da5397cc5c107680b50cbaff38bca9f20ac4d88f572545fbbd92988a7bfb0f"
+    },
+    {
+      "path": "inputs\\pdac27\\i.bin",
+      "bytes": 63318640,
+      "sha256": "4f825717ea29206959cef4b2a17456729385817e3c96fe1ff9e1919f435bca7c"
+    },
+    {
+      "path": "inputs\\pdac27\\matrix.json",
+      "bytes": 179,
+      "sha256": "88ece781feb6388e19f3f14b14e5fbec2b79ef26cceb8a85dc6746d129f502a3"
+    },
+    {
+      "path": "inputs\\pdac27\\p.bin",
+      "bytes": 13188,
+      "sha256": "1228b32258cb5dd6ea0d615ea18a145a1673b67a7704f504d70ba4ddcbfbcc09"
+    },
+    {
+      "path": "inputs\\pdac27\\PDO_scores.csv",
+      "bytes": 1431,
+      "sha256": "6735f7fe4bbc22cbe6a9dcc957ed96eec2f3fe2e28a3f531a8afbd69bea81ed0"
+    },
+    {
+      "path": "inputs\\pdac27\\R_execution.log",
+      "bytes": 520,
+      "sha256": "49dd61fe5e5f7d8c5b85bf89d6988ee32211bdf139bcdf2113fe0582cd4e6b44"
+    },
+    {
+      "path": "inputs\\pdac27\\R_receipt.json",
+      "bytes": 129,
+      "sha256": "012a8efe2e402735ae540fb67fe3c9d31b7c657aa83506b74f0470019d438fdb"
+    },
+    {
+      "path": "inputs\\pdac27\\R_session.txt",
+      "bytes": 1466,
+      "sha256": "b4165147b27596f1fa62561c03a75c8f2a229df8bfb3b9204d52680d01587877"
+    },
+    {
+      "path": "inputs\\pdac27\\ucell.csv",
+      "bytes": 1432922,
+      "sha256": "377eec0d48be09b25692dd3b23ceb9d7388e8d253e446d43535366500a7f9656"
+    },
+    {
+      "path": "inputs\\pdac27\\within_PDO_technical_correlations.csv",
+      "bytes": 2607,
+      "sha256": "ee5265da9d7df271a06fdc692fa17f8daa0ce30c58ecc1633d39e33da55aae2a"
+    },
+    {
+      "path": "inputs\\pdac27\\x.bin",
+      "bytes": 126637280,
+      "sha256": "8cb7bf9c203cfaa7c81072678380e3b29727fa9867a065dde0e6beb415fa2456"
+    },
+    {
+      "path": "inputs\\pdac32\\cell_metadata.csv",
+      "bytes": 309948,
+      "sha256": "1e0fdc683b10f8bcb5201eed251d66912a69bfe49b538bfe4125057d37c134ca"
+    },
+    {
+      "path": "inputs\\pdac32\\cell_scores.csv.gz",
+      "bytes": 2269344,
+      "sha256": "b4919c4c302a0b18bfead6b51cc845783e63a259a0af2c9aef58b1b750ea69a8"
+    },
+    {
+      "path": "inputs\\pdac32\\cells.txt",
+      "bytes": 63252,
+      "sha256": "7954fc1e8112cb6667847d0751a2ac9e135206ce0bea8a4383ff80e6d218795b"
+    },
+    {
+      "path": "inputs\\pdac32\\complete.json",
+      "bytes": 449,
+      "sha256": "4ed736b9bee9b140980859c31a7d30ddb7f1f1475ed733b38ae6c1ce61ae4a2f"
+    },
+    {
+      "path": "inputs\\pdac32\\fixture_counts.csv",
+      "bytes": 523926,
+      "sha256": "5f796a20066e98feaa820bec1a24defd193e47d085c50e764d120a164f7feed9"
+    },
+    {
+      "path": "inputs\\pdac32\\genes.txt",
+      "bytes": 326072,
+      "sha256": "f7da5397cc5c107680b50cbaff38bca9f20ac4d88f572545fbbd92988a7bfb0f"
+    },
+    {
+      "path": "inputs\\pdac32\\i.bin",
+      "bytes": 69252656,
+      "sha256": "7ddfb631e32182545b309f065aab41661f27a92bedf0a3e12acbcafaef43750c"
+    },
+    {
+      "path": "inputs\\pdac32\\matrix.json",
+      "bytes": 179,
+      "sha256": "32e439aa7f230c4a24773318fa32a520986e4bfb4ac7922910ade3f83830d148"
+    },
+    {
+      "path": "inputs\\pdac32\\p.bin",
+      "bytes": 14060,
+      "sha256": "f91ed290a8af098764966303586132f2bf13e0de00719eada7849d460bb6765e"
+    },
+    {
+      "path": "inputs\\pdac32\\PDO_scores.csv",
+      "bytes": 1428,
+      "sha256": "329fbc3c1914b7cde048f9e770e5b0b209fdfb8c7056ab5435288585c9954d78"
+    },
+    {
+      "path": "inputs\\pdac32\\R_execution.log",
+      "bytes": 523,
+      "sha256": "a1467d9fb35a0768f863ca02a86a750fde3007a667f59a08a0fba07ff08450b7"
+    },
+    {
+      "path": "inputs\\pdac32\\R_receipt.json",
+      "bytes": 129,
+      "sha256": "a3f79a421300821c398defa4c964d655146c087df5e7c45eec4a8a496043e5de"
+    },
+    {
+      "path": "inputs\\pdac32\\R_session.txt",
+      "bytes": 1466,
+      "sha256": "b4165147b27596f1fa62561c03a75c8f2a229df8bfb3b9204d52680d01587877"
+    },
+    {
+      "path": "inputs\\pdac32\\ucell.csv",
+      "bytes": 1528853,
+      "sha256": "e179bbb18707e583fe2886220829835498970105d86e290153549fb03485c6e9"
+    },
+    {
+      "path": "inputs\\pdac32\\within_PDO_technical_correlations.csv",
+      "bytes": 2623,
+      "sha256": "6c73fc67c5193fb0a83a0ac4cfd37953948ee3410bfeae7ed3abd6207eafe522"
+    },
+    {
+      "path": "inputs\\pdac32\\x.bin",
+      "bytes": 138505312,
+      "sha256": "a9c36ba1c4e5d7e4d5d2db45014c36dd4993f4748423e4608cb75b122cdc8d1f"
+    },
+    {
+      "path": "inputs\\pdac39\\cell_metadata.csv",
+      "bytes": 307360,
+      "sha256": "960bfeb2d8dbf83e203500351ec1cd03d1653f639a020e5bd9f18022e235fb5e"
+    },
+    {
+      "path": "inputs\\pdac39\\cell_scores.csv.gz",
+      "bytes": 2257070,
+      "sha256": "89323ec574abd4b6aebe656b9ff9aae83e704f2a35a7f0328181984cf039885c"
+    },
+    {
+      "path": "inputs\\pdac39\\cells.txt",
+      "bytes": 62802,
+      "sha256": "0141de809c106f2ee82527a03af4d5c722081fd99436d842a8ed17660e529d6d"
+    },
+    {
+      "path": "inputs\\pdac39\\complete.json",
+      "bytes": 449,
+      "sha256": "fea9e3d42e601bd9cdbc3fd0b7ada85ac670d04c797163d1e9764d208075540b"
+    },
+    {
+      "path": "inputs\\pdac39\\fixture_counts.csv",
+      "bytes": 523639,
+      "sha256": "67f4a36c16144776a2c820b71638a9cee25e3d2cdcd213a6677ed11d8e768cca"
+    },
+    {
+      "path": "inputs\\pdac39\\genes.txt",
+      "bytes": 326072,
+      "sha256": "f7da5397cc5c107680b50cbaff38bca9f20ac4d88f572545fbbd92988a7bfb0f"
+    },
+    {
+      "path": "inputs\\pdac39\\i.bin",
+      "bytes": 56698644,
+      "sha256": "32fddd79adeab8236f75859851840230cfc2b0e865085bed0f5a1a1677d63645"
+    },
+    {
+      "path": "inputs\\pdac39\\matrix.json",
+      "bytes": 178,
+      "sha256": "11e384642da0564708fb7c32f4523337f78a95e67f53cdf365bf128884747b71"
+    },
+    {
+      "path": "inputs\\pdac39\\p.bin",
+      "bytes": 13960,
+      "sha256": "0da07373b2ab78ee46ebe29118e248b5465569bb85967c43671770716116edb4"
+    },
+    {
+      "path": "inputs\\pdac39\\PDO_scores.csv",
+      "bytes": 1481,
+      "sha256": "d779052e0778968464a244300dac29e9f7c604c0c9db1135766515b4dfe9c97e"
+    },
+    {
+      "path": "inputs\\pdac39\\R_execution.log",
+      "bytes": 523,
+      "sha256": "6d427bc595573d7350195c0fcb77218546fce860b0800681d9ff946606ae41a0"
+    },
+    {
+      "path": "inputs\\pdac39\\R_receipt.json",
+      "bytes": 128,
+      "sha256": "f8ef08622d15ed3f3c504bb7f3d0b2436f28d133b10ab98fda9c6247ffc3fb41"
+    },
+    {
+      "path": "inputs\\pdac39\\R_session.txt",
+      "bytes": 1466,
+      "sha256": "b4165147b27596f1fa62561c03a75c8f2a229df8bfb3b9204d52680d01587877"
+    },
+    {
+      "path": "inputs\\pdac39\\ucell.csv",
+      "bytes": 1519565,
+      "sha256": "525c1620b2a4d53b6f28e93cf2a7abdec8f6082e2dbd7a13cdb7452291a5ee85"
+    },
+    {
+      "path": "inputs\\pdac39\\within_PDO_technical_correlations.csv",
+      "bytes": 2607,
+      "sha256": "176fd9763f38cb25d8a61b84f5df05b98df0ef3b3e7717eeec31d39eb978c94b"
+    },
+    {
+      "path": "inputs\\pdac39\\x.bin",
+      "bytes": 113397288,
+      "sha256": "c3b8c4635679038b55aeecc5e87b08fa2d38ee084210f585c4767e30f106f838"
+    },
+    {
+      "path": "inputs\\pdac47\\cell_metadata.csv",
+      "bytes": 345983,
+      "sha256": "82e06eb7e0751bba39cbf73bbf6dcde8767a21d404a500fa13239c4338c80e09"
+    },
+    {
+      "path": "inputs\\pdac47\\cell_scores.csv.gz",
+      "bytes": 2531336,
+      "sha256": "abc934dd19b16a79f344d9add23b522cf638727034c240b60d5ec0c24bf08d2e"
+    },
+    {
+      "path": "inputs\\pdac47\\cells.txt",
+      "bytes": 70344,
+      "sha256": "54965f476abef416eca89c4ea6b87080c7333b95f9fe9e6a6334558d81d966ba"
+    },
+    {
+      "path": "inputs\\pdac47\\complete.json",
+      "bytes": 449,
+      "sha256": "3b3e4eaba4fae7c086978f0daf18726f97de3e12a0c899f5520c0fd3fbf5651e"
+    },
+    {
+      "path": "inputs\\pdac47\\fixture_counts.csv",
+      "bytes": 524014,
+      "sha256": "0935600f179ca06af7082c51438ebabd1371daaadd7b7a71f0523c14275e83d7"
+    },
+    {
+      "path": "inputs\\pdac47\\genes.txt",
+      "bytes": 326072,
+      "sha256": "f7da5397cc5c107680b50cbaff38bca9f20ac4d88f572545fbbd92988a7bfb0f"
+    },
+    {
+      "path": "inputs\\pdac47\\i.bin",
+      "bytes": 68737344,
+      "sha256": "05baad31b3c62c813fb01064a338ee4f4997d497a3834d20d6a205b230469c67"
+    },
+    {
+      "path": "inputs\\pdac47\\matrix.json",
+      "bytes": 178,
+      "sha256": "6971ad6fabb6ec4b5d683074e06c767d6a4ebe125e74edeaf60475d96dffec5e"
+    },
+    {
+      "path": "inputs\\pdac47\\p.bin",
+      "bytes": 15636,
+      "sha256": "f913addb38c36f56ba6ebff0dd22489fad503d7e044fdfd207ec894cb6b9c43a"
+    },
+    {
+      "path": "inputs\\pdac47\\PDO_scores.csv",
+      "bytes": 1446,
+      "sha256": "6bf2452339187101ed6772b40e85b77e9a41c7cc4dc15a2cf855ed38e6902b7c"
+    },
+    {
+      "path": "inputs\\pdac47\\R_execution.log",
+      "bytes": 523,
+      "sha256": "156c785d586c8fa00be2b4904cd00416c4710b8acd4573b8b496bc35a075dffe"
+    },
+    {
+      "path": "inputs\\pdac47\\R_receipt.json",
+      "bytes": 128,
+      "sha256": "ae3047865cf394f8d00c8a4c88bacf6181cc784703980ee507de0e24f3a5e304"
+    },
+    {
+      "path": "inputs\\pdac47\\R_session.txt",
+      "bytes": 1466,
+      "sha256": "b4165147b27596f1fa62561c03a75c8f2a229df8bfb3b9204d52680d01587877"
+    },
+    {
+      "path": "inputs\\pdac47\\ucell.csv",
+      "bytes": 1698692,
+      "sha256": "f14e1ca1aa055e24bcfd3a14c416a1584a1e01172fa40ef073b0aa0beff88c46"
+    },
+    {
+      "path": "inputs\\pdac47\\within_PDO_technical_correlations.csv",
+      "bytes": 2600,
+      "sha256": "4409f5c66de1dc341d839152ba820e9434930e93c129ab59bb253de38233b5ad"
+    },
+    {
+      "path": "inputs\\pdac47\\x.bin",
+      "bytes": 137474688,
+      "sha256": "9b24cbd1a710f89ef55388071c1e6956a796f643507085affbe3dcd39ba05b00"
+    },
+    {
+      "path": "inputs\\pdac48\\cell_metadata.csv",
+      "bytes": 322036,
+      "sha256": "489989a606bc2f8081a6231f973b31036b6890f09c53e7534a1a38eab9e79cb4"
+    },
+    {
+      "path": "inputs\\pdac48\\cell_scores.csv.gz",
+      "bytes": 2346191,
+      "sha256": "fb857c5f4159e88eaf4512242bbdd17865be8e017921f9f382ff23e4718a3c2a"
+    },
+    {
+      "path": "inputs\\pdac48\\cells.txt",
+      "bytes": 65772,
+      "sha256": "d7fb9505c8dad7866cf17f26107cfa63661b3b854010224b9d63027825f7837a"
+    },
+    {
+      "path": "inputs\\pdac48\\complete.json",
+      "bytes": 449,
+      "sha256": "46e03c7958d02545db1b5c782ab8dcf67657c11199d4b91c447a19e1e6182a8d"
+    },
+    {
+      "path": "inputs\\pdac48\\fixture_counts.csv",
+      "bytes": 524410,
+      "sha256": "5b32a83d08d6b441a48331eaba5ed4163e7e01a7944825cfa3769f14fb1526ea"
+    },
+    {
+      "path": "inputs\\pdac48\\genes.txt",
+      "bytes": 326072,
+      "sha256": "f7da5397cc5c107680b50cbaff38bca9f20ac4d88f572545fbbd92988a7bfb0f"
+    },
+    {
+      "path": "inputs\\pdac48\\i.bin",
+      "bytes": 55606968,
+      "sha256": "5bd22007197f8addff7bec3ad98424c8a6e8a86233aecdd3a542cf7e693843be"
+    },
+    {
+      "path": "inputs\\pdac48\\matrix.json",
+      "bytes": 178,
+      "sha256": "691ada9d647ea6b0778e8cafc0bd6c472d07f5861f4d36e50142e8436af774f3"
+    },
+    {
+      "path": "inputs\\pdac48\\p.bin",
+      "bytes": 14620,
+      "sha256": "15e9b7403cb25d49c4f7c9fcdc2e3ab955f3c9c99c11d644cc19d09b5fa139b1"
+    },
+    {
+      "path": "inputs\\pdac48\\PDO_scores.csv",
+      "bytes": 1550,
+      "sha256": "74d4157ccc1f4a1cdcf89f913c5745a3618f3e43d9d42bd9ac17085ef982f8e8"
+    },
+    {
+      "path": "inputs\\pdac48\\R_execution.log",
+      "bytes": 523,
+      "sha256": "5877cacd1388d446c89af65a2f5c8125d12e8ec99fd5dbe742ea7b80368e9740"
+    },
+    {
+      "path": "inputs\\pdac48\\R_receipt.json",
+      "bytes": 128,
+      "sha256": "138830211210ae0f72298d2f855214d0ad90acc3b7b869ffa1558c8f433eb6b0"
+    },
+    {
+      "path": "inputs\\pdac48\\R_session.txt",
+      "bytes": 1466,
+      "sha256": "b4165147b27596f1fa62561c03a75c8f2a229df8bfb3b9204d52680d01587877"
+    },
+    {
+      "path": "inputs\\pdac48\\ucell.csv",
+      "bytes": 1589335,
+      "sha256": "b0ee6240073e594858d4753bc0dac86755b0cf0883a8e685c8eae8acc3a8cdd8"
+    },
+    {
+      "path": "inputs\\pdac48\\within_PDO_technical_correlations.csv",
+      "bytes": 2618,
+      "sha256": "e54c21c092fbd82e16ac4e8246f0764e9d6664b3ea081366fd054f67c03776c6"
+    },
+    {
+      "path": "inputs\\pdac48\\x.bin",
+      "bytes": 111213936,
+      "sha256": "ff508d500c53b2b913aa45cf70494ffe3a55be52292e36965391a9f41ca5aedc"
+    },
+    {
+      "path": "inputs\\pdac89\\cell_metadata.csv",
+      "bytes": 338777,
+      "sha256": "05e3818087dce3834cd57f35eb45fd416928c75c90e3b8e8ee2273aababfb938"
+    },
+    {
+      "path": "inputs\\pdac89\\cell_scores.csv.gz",
+      "bytes": 2485353,
+      "sha256": "510da8a48beab9b4064b4ec6f18b824eba7e962306a785a620c358e240c579b8"
+    },
+    {
+      "path": "inputs\\pdac89\\cells.txt",
+      "bytes": 69210,
+      "sha256": "809880649a2b857ae516206abde8975fedbb87989fcb37ec567b01538d85783f"
+    },
+    {
+      "path": "inputs\\pdac89\\complete.json",
+      "bytes": 449,
+      "sha256": "b19620a3c10b1e153d1c97a52892beb83ef7cff5434104fc4c85b82559ca0ee4"
+    },
+    {
+      "path": "inputs\\pdac89\\fixture_counts.csv",
+      "bytes": 526284,
+      "sha256": "bc2a6b971ccdcb81b507e5c4bbc818b16b0d0da330f29e17f26b440f147bd146"
+    },
+    {
+      "path": "inputs\\pdac89\\genes.txt",
+      "bytes": 326072,
+      "sha256": "f7da5397cc5c107680b50cbaff38bca9f20ac4d88f572545fbbd92988a7bfb0f"
+    },
+    {
+      "path": "inputs\\pdac89\\i.bin",
+      "bytes": 72200468,
+      "sha256": "964c7d625d0796ffbe5020c9c0d6579c84b4c37c9d5af737e3b750d5f6647a11"
+    },
+    {
+      "path": "inputs\\pdac89\\matrix.json",
+      "bytes": 179,
+      "sha256": "c2593c8082dff6aac35e3b286a732c2cd478548696ee67fcab0a4746ad42dccd"
+    },
+    {
+      "path": "inputs\\pdac89\\p.bin",
+      "bytes": 15384,
+      "sha256": "1a6fd42634c3f1a6ba3d233dcc0aa72853180c347fb39eb9af9d1e51abc03346"
+    },
+    {
+      "path": "inputs\\pdac89\\PDO_scores.csv",
+      "bytes": 1442,
+      "sha256": "be7631c963d9e5de09e0d0483d0988d1f6104c6c2f4529140359277ad617c628"
+    },
+    {
+      "path": "inputs\\pdac89\\R_execution.log",
+      "bytes": 520,
+      "sha256": "c71b322c598a7370ca2550db5177cf71adc18276435339748abe9966daf8997f"
+    },
+    {
+      "path": "inputs\\pdac89\\R_receipt.json",
+      "bytes": 129,
+      "sha256": "a2ab2784a1bb5d0e94f7b9694d7fbb2fe543f475af72e98edf2d162be69be0cc"
+    },
+    {
+      "path": "inputs\\pdac89\\R_session.txt",
+      "bytes": 1466,
+      "sha256": "b4165147b27596f1fa62561c03a75c8f2a229df8bfb3b9204d52680d01587877"
+    },
+    {
+      "path": "inputs\\pdac89\\ucell.csv",
+      "bytes": 1671998,
+      "sha256": "98c133ae9e16b704375fa487ebff5cb9d09919d8956654f4b9991592180c3d23"
+    },
+    {
+      "path": "inputs\\pdac89\\within_PDO_technical_correlations.csv",
+      "bytes": 2595,
+      "sha256": "14b2d66fea26400ec660969024ac12000a780c46c95968120905ee0383a5cc86"
+    },
+    {
+      "path": "inputs\\pdac89\\x.bin",
+      "bytes": 144400936,
+      "sha256": "932588ca0caca3cf7f21ab3674a6b4d002521dd782e2055706965803fb762870"
+    },
+    {
+      "path": "leave_one_PDO_out.csv",
+      "bytes": 2747,
+      "sha256": "9caba4379d8a0473b0ec4895a4511e0e19afba1f31594aea393ccc8b88b33503"
+    },
+    {
+      "path": "PDO_signature_scores.csv",
+      "bytes": 15823,
+      "sha256": "1ea36880956998c5f43b06fc26856e0fbcc7930b26589225bc1be9626ee96ea2"
+    },
+    {
+      "path": "plot_validation.R",
+      "bytes": 3884,
+      "sha256": "24ff1a0a98406f46cab5ae57e13f3953e8bb8cafb46479b2c44dcbbf350c446f"
+    },
+    {
+      "path": "protocol.json",
+      "bytes": 5121,
+      "sha256": "bd6dbe87f93df5343ae38eb57a1c45f51491f31b6a30fdf9b8b05aba7b989f3a"
+    },
+    {
+      "path": "protocol_freeze.json",
+      "bytes": 1340,
+      "sha256": "9ad481494f3d827f1fb99d32125e4bde4f114c8d5e4ffedd056cf05bc7c1252d"
+    },
+    {
+      "path": "references.json",
+      "bytes": 1198,
+      "sha256": "278f3d8fcbc3367adb05bd5edc52b021562f241c88f0b78431229f4cc28b6b94"
+    },
+    {
+      "path": "response_descriptives.csv",
+      "bytes": 1383,
+      "sha256": "66d3fc1413d5a8d3a114e4e31f9e531e14f98c3fa0f0fbc35daa8e0d1b5c061f"
+    },
+    {
+      "path": "run_scoring.py",
+      "bytes": 8674,
+      "sha256": "137935f8ee454a6a16f0e73a4046841034cb2f55e2e1869a9e60c0189fab1baf"
+    },
+    {
+      "path": "score_ucell.R",
+      "bytes": 1766,
+      "sha256": "e1b8d57227c2b7dae7fb1123fc231d489cec338bdb59496edd9f5babab9d2601"
+    },
+    {
+      "path": "scoring_complete.json",
+      "bytes": 316,
+      "sha256": "89338f07c3a181eb6cfa267704f809fe7095fddd5523093d8836ee59aaad491f"
+    },
+    {
+      "path": "signatures.json",
+      "bytes": 93291,
+      "sha256": "d933afba67d76cff71cedd5d171c4242bf285b5d8031ce3854e9be652391add5"
+    },
+    {
+      "path": "statistical_implementation_checks.json",
+      "bytes": 448,
+      "sha256": "ceac8d81276ae66c30ae15b3c3543a499f9fca151386cccbc98cda30fbf8af84"
+    },
+    {
+      "path": "technical_partial_correlations.csv",
+      "bytes": 9670,
+      "sha256": "451435f98d7a6b5669c043e5febae681b2ecb306e95707e01ede6c6c9ef9804d"
+    },
+    {
+      "path": "within_PDO_technical_correlations.csv",
+      "bytes": 30666,
+      "sha256": "8a27be81d9cb5925c249d6f9f1eebcf869f0fef5fa58d3c38392409cabcccb17"
+    },
+    {
+      "path": "write_report.py",
+      "bytes": 13256,
+      "sha256": "bc9d328cd90b58e4b1a8880c9675c072c142d943e8fefe6694bc87e9d9fa5cac"
+    },
+    {
+      "path": "验证报告.md",
+      "bytes": 11077,
+      "sha256": "443b7cde10d5ab1da45f672ae95f8b6113cfc2456e928b963a403333f33c25d3"
+    }
+  ]
+}

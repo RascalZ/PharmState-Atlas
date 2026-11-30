@@ -1,0 +1,5 @@
+{
+  "status": "PASS",
+  "ties_never_split": true,
+  "degenerate_and_small_samples_not_grouped": true
+}

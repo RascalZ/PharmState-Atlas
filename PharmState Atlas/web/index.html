@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#f6f2e9">
+    <meta name="description" content="Explore drug signatures, cell states and measured in vitro drug responses in patient-derived tumor organoids and explants.">
+    <link rel="icon" type="image/png" sizes="64x64" media="(prefers-color-scheme: light)" href="/pharmstate-favicon.png">
+    <link rel="icon" type="image/png" sizes="64x64" media="(prefers-color-scheme: dark)" href="/pharmstate-favicon-dark.png">
+    <title>PharmState Atlas</title>
+    <script>
+      const preferred = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      let initialTheme = preferred;
+      try {
+        const saved = localStorage.getItem("pharmstate-theme");
+        if (saved === "dark" || saved === "light") initialTheme = saved;
+      } catch {}
+      document.documentElement.dataset.theme = initialTheme;
+      document.documentElement.style.colorScheme = initialTheme;
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

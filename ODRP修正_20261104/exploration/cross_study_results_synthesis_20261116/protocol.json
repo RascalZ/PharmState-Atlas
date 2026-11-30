@@ -1,0 +1,90 @@
+{
+  "version": "1.0",
+  "frozen_utc": "2026-11-16T03:16:19.523016+00:00",
+  "phase": "after stage1 evidence/outline and before event reconstruction, separation checks or binary model fitting",
+  "analysis_type": "post-discovery exploratory robustness check; not prospective or confirmatory",
+  "scope": {
+    "studies": {
+      "Krieger2021_PDAC": 12,
+      "GSE297148": 4
+    },
+    "methods": [
+      "ucell_signed",
+      "bcs"
+    ],
+    "variants": [
+      "fixed_full",
+      "exclusive3_remove_all11"
+    ],
+    "outcome": "joint_low",
+    "planned_rows": 64,
+    "units": "donor, two studies kept separate",
+    "signature": "CTRP sig-21426 oxaliplatin"
+  },
+  "stage1_evidence_sha256": "9a511ea6cc4cd5d0b031beaf57a4a0f18d5051ac68ba7ec7b0f4d002d109ebcd",
+  "stage1_outline_sha256": "a75c254753feef326630576dde48fd68c29c516fd6cf8eab6ddf42dac4f3e3f0",
+  "frozen_inputs_sha256": {
+    "manifest": "2574a5021d8dfcbef0d4913044de33dabdd4d4d1e280f784641cd796e19b809e",
+    "previous_events": "2f2e49e3e8ee6cf2e61e2b00550f0e9ebad1c5af8b9aab0e267e4a9a7f6af5b5",
+    "previous_thresholds": "9b4424417b11c14394fd1343066526b31a6848695d9a2bd4922bddd81e71f567",
+    "units": "e793cca51c0a4dd5209b4010232b42f672d42467377be208090f685894038671",
+    "derived_gene_sets": "be3151d53843f55f08e15a26c23298999e430fe39539a8af1ff576b50523a6f3",
+    "gene_axis": "73e91afd8b4eeab53002f11b5fedb63e73b4afc4d2f52902c70c93c3b170c097",
+    "ref_support_code": "1460a2029c2f23dffd06ec2f32263a2037f73b7a6d33d1e13891a356ff18c17a",
+    "ind_support_code": "c0b465512694fcfc33b969ac452a28b5f9777e58a590830c3a2b26ef8dd28175"
+  },
+  "event_and_support": "Use only final per_unit_validated results; retain original all-cell common_raw4 sig-21426 M2 support indices, original S/R labels and stored full-cycle/depth spline knots. Reconstruct the existing joint_low indicator from the same normalized gene matrix and each version-specific previously recorded q25; strictly less-than for all three. Existing cell axes, original group counts, each marginal low count/tie count and joint event counts must agree. No new quantile selection.",
+  "rounded_threshold_recovery": "If the 15-digit CSV q25 creates an event/tie mismatch, reconstruct the exact original R type-7 value on the identical prior support scores solely to recover serialization precision, require |recovered−saved|<=1e-12 and exact agreement with every stored q25 tie, three marginal S/R low counts and joint counts; record both. If not all match, HOLD affected location; never search or adjust thresholds for significance.",
+  "prior_eligibility": "Carry forward previous joint support and zero-event group rule unchanged. HOLD if original event status HOLD or HOLD_conditional, preserving actual S/R event counts, fractions and reasons. Observed zero is not missing, and zero-event exclusion is a conservative frozen reporting rule, not a mathematical impossibility claim.",
+  "missing_and_rank": "No imputation or row dropping. For each eligible case require exactly the old cell IDs and support, all finite X/y, both groups and groups >=100 as in old support; require y in {0,1}, same stored spline basis/knots and matrix full QR rank at R tol=1e-7. Any discrepancy HOLD with diagnostic.",
+  "separation_diagnosis": {
+    "implementation": "SciPy linprog(method=highs), two linear programs on column-scaled M=diag(2y−1)X; not a call to detectseparation package",
+    "complete": "feasibility of M b >= 1 with unbounded b; verify minimum returned margin >=1−1e-7",
+    "weak": "if complete infeasible, maximize mean(M b), subject to M b>=0 and -1<=b_j<=1; verify minimum margin>=−1e-8",
+    "classify": "weak optimum >1e-7: quasi separation; <=1e-9: no separation within tolerance; between: numerical ambiguity HOLD; any non-optimal/timeout/invalid residual HOLD",
+    "solver": "HiGHS; primal and dual tolerance 1e-9; 30s per LP; column max-absolute scaling",
+    "fixtures": "Before empirical cases verify deterministic complete, quasi and overlapping no-separation fixtures; failed fixtures mean all binary models HOLD for diagnostics."
+  },
+  "model": {
+    "implementation": "R stats::glm.fit with family=binomial(link=logit), original 8-column X, response 0/1, no interactions, no penalty",
+    "control": "glm.control(epsilon=1e-8,maxit=50,trace=FALSE)",
+    "run": "one attempt per previously eligible non-separated position, no model search or changed covariates"
+  },
+  "diagnostics_and_HOLD": {
+    "prior": "original HOLD and original zero-event rule retained",
+    "separation": "complete/quasi/ambiguous or diagnostic failure HOLD",
+    "glm": "HOLD on warning, nonconvergence, boundary flag, rank<8, nonfinite coefficient/prediction, observed fitted p<=1e-8 or >=1−1e-8, exact counterfactual p=0/1, column-normalized weighted-design kappa>1e8, or normalized maximum score >1e-6",
+    "report": "retain all warnings, solver statuses, tolerances, group and event counts, iteration, probabilities and reasons; fitted p inside 0–1 is not model calibration or scientific validation"
+  },
+  "estimand": "For each eligible donor, use the same original support X, set G=1 and then G=0 for every cell, apply fitted logit, average pS−pR across that donor’s original support covariate distribution. This is a standardized model association, not causal or validated probability.",
+  "comparison": "Full 64 planned positions include old observed fractions/difference and old linear M2. Paired summary uses only donors with both old linear coefficient and new logit estimate for the same study, method and version; donor-equal mean/range and positive/negative/zero counts, studies never pooled. All HOLD retained separately.",
+  "inference": "No new p, q, confidence intervals, resampling, cell-level significance, significance-based selection or biological success threshold. Exact zero means zero estimated effect; HOLD means unavailable.",
+  "resources": {
+    "workers": 1,
+    "native_threads": 1,
+    "wall_budget_hours": 4,
+    "solver_limit_seconds_each": 30,
+    "task_disk_budget_GiB": 4,
+    "checkpoint": "per case; no mutation of old results"
+  },
+  "runtime": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.14.1",
+    "Rscript": "Rscript (R) version 4.4.0 (2024-04-24)",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "previous_event_status_counts": {
+    "eligible": 54,
+    "HOLD_conditional": 8,
+    "HOLD": 2
+  },
+  "documentation": [
+    "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/glm.html",
+    "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/family.html",
+    "https://docs.scipy.org/doc/scipy/reference/optimize.linprog-highs.html",
+    "https://cran.r-project.org/web/packages/detectseparation/refman/detectseparation.html"
+  ],
+  "stop": "Complete 64 accounted positions and report all failures, Results R1-R4 and figures. No new cohorts, drugs, signatures, pathways, DE/GSEA, training, production, Feishu or other-chat contact."
+}

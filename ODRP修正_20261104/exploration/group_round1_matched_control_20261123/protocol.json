@@ -1,0 +1,312 @@
+{
+  "frozen_at_beijing": "2026-11-23T18:14:17+08:00",
+  "question": "CRC matching availability and repeatability under the unchanged frozen sampler.",
+  "scope": {
+    "dataset_id": "GSE294559",
+    "registered_units": [
+      "GSE294559_P001",
+      "GSE294559_P002",
+      "GSE294559_P003",
+      "GSE294559_P004",
+      "GSE294559_P005",
+      "GSE294559_P006",
+      "GSE294559_P007",
+      "GSE294559_P008",
+      "GSE294559_P009"
+    ],
+    "independent_donors": 9,
+    "other_banks": "Archived list identity comparisons only."
+  },
+  "random_stream": {
+    "generator": "PCG64",
+    "old_bank_seeds": {
+      "study_GSE294559": 20898262132,
+      "shared_primary": 20898261123,
+      "study_Krieger2021_PDAC": 20898263141
+    },
+    "derivation": "First 8 SHA256 bytes of label, unsigned little-endian.",
+    "label": "20898262132|group_round1_matched_control_20261123|CRC|blind_feasibility_v1",
+    "fresh_bank_name": "crc_blind_seed_v1",
+    "seed": 16316416826324330761,
+    "new_draws": 199,
+    "replacements_or_additional_trials": 0
+  },
+  "matching": {
+    "same_implementation": {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/scripts/match.py",
+      "bytes": 10477,
+      "sha256": "467b7cf455ad2279fb563e6e9cd6c3dc57db1259dd9071b48dd0d4e079f02c58"
+    },
+    "same_feature_pool": true,
+    "arm_slots": 250,
+    "same_measured_mask_per_slot": true,
+    "genes_unique_within_list_across_arms": true,
+    "k_unused": 24,
+    "limits": {
+      "abs_SMD": 0.1,
+      "KS": 0.12,
+      "culture_abs_gap_p95": {
+        "mean_logCP10k": 0.05,
+        "detection": 0.03
+      }
+    },
+    "preexisting_minimum_match_pass_per_199": 190
+  },
+  "checks": [
+    "Reproduce all archived CRC balance decisions, rejection reasons and accepted memberships.",
+    "Report signed culture gaps, empirical p95, maxima and runner-up gaps for both arms.",
+    "Compute full-mask supply, initial top-24 / stored-neighbor overlap and max simultaneous disjoint assignments. This graph produces no scored or replacement signatures.",
+    "Record exact signed membership repeats in and across archives and in the new stream.",
+    "Run all fixed attempts, retain failures, separate mapped coverage from unassessed model coverage."
+  ],
+  "blindness": {
+    "allowed_features": [
+      "mean_logCP10k",
+      "detection",
+      "measured mask"
+    ],
+    "excluded_gene_names_only": "Original fixed 164 cycle outcome genes.",
+    "prohibited": [
+      "cycle outcomes",
+      "real or control effects/ranks",
+      "raw or scored cells",
+      "new biological inference or changes to original gates"
+    ],
+    "ordering": "Freeze, generate all fresh lists, then audit archive and fresh balance."
+  },
+  "resources": "Nine frozen profiles; one 199-draw stream; optional same-seed verification replay.",
+  "incoming_release_and_old_inputs": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 7017,
+      "sha256": "a534e1408bb4d502d9eb12db37f6ed8e0b16e2f141079439dd9726449fca2e27"
+    },
+    {
+      "path": "ODRP修正_20261104/README.md",
+      "bytes": 2631,
+      "sha256": "e28e5ed6a7177ded88e82458617f73e82fee06b2b003dacaa8d8d822179fa544"
+    },
+    {
+      "path": "ODRP修正_20261104/current_repair_release.json",
+      "bytes": 1491,
+      "sha256": "db450df47f3435e31f17a63ededf6b810caa5815cc0ff28ea101fcc2be048944"
+    },
+    {
+      "path": "ODRP修正_20261104/cohort/eligibility_errata_20261104.json",
+      "bytes": 1324,
+      "sha256": "b89d030d54075d1f1293db5ffd76a71e27ab46f4a6dba1661e267d713a865036"
+    },
+    {
+      "path": ".agents/skills/statistical-analysis/SKILL.md",
+      "bytes": 23585,
+      "sha256": "e112848726b3713267cac65e4e2c15491a0a26ee1ed628db01195f7e43f97997"
+    },
+    {
+      "path": ".agents/skills/statistical-analysis/references/assumptions_and_diagnostics.md",
+      "bytes": 14654,
+      "sha256": "6e1ebc110c092845b93e5c6d28f38c8a990780105ba1865f0bd47c007620b073"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/scripts/match.py",
+      "bytes": 10477,
+      "sha256": "467b7cf455ad2279fb563e6e9cd6c3dc57db1259dd9071b48dd0d4e079f02c58"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_irinotecan_celltypes_20261123/scripts/common.py",
+      "bytes": 3816,
+      "sha256": "295c90f86323c0dfcbb087153288a4989cde33678fdb5a5703d27916f227a727"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/cross_cancer_independent_validation_20261110/assets/drug_signatures.json",
+      "bytes": 25338,
+      "sha256": "e187d80e2bdf3b8b01c83b49ab973bddc92d24b2070b0a92eac593fc7f666df3"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/cross_cancer_state_refinement_20261110/metadata/fixed_program_gene_sets.json",
+      "bytes": 36810,
+      "sha256": "73a53f9b2932945b125a6050f9a96451dc77cb0e7e28ff558f13e4b733ca1fec"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/inputs/gencode_v44_gene_names.txt",
+      "bytes": 704364,
+      "sha256": "4cbaf2ed50af409ee345b5904591d12642f6a2e8d765e223312daa5fa7412bb8"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/protocol.json",
+      "bytes": 4404,
+      "sha256": "95b93bc29f542702056001137ae1f8e314aa80d1c4b32f1f61c8f60f85da6786"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/checks/plan.json",
+      "bytes": 5355,
+      "sha256": "12a6b83a53a924316e3a1b24a8d7b07f0eab1156aa90a798698e9bd5e8b72d19"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/checks/primary_pre_effect_seal.json",
+      "bytes": 9233,
+      "sha256": "ceb6bd0578998265f1c88294a1385e10388b87f7207bd96344b3f52e7d976d38"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/tables/selected_bank_rejections.csv",
+      "bytes": 572,
+      "sha256": "fff136745eb1f0bf6ab305ac282309e9c5eb83f21c73ad96634635c983766e23"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/inputs/GSE294559_accepted_sets.json",
+      "bytes": 1507928,
+      "sha256": "00dfebce65fcaedab4a22ba3334fb6c6488d8e644d5ae3fc806b782a53e48259"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/controls/study_GSE294559/attempts.csv",
+      "bytes": 9779,
+      "sha256": "da0992260f1da16bf66595b9702b7ce38cc7c462a85ce446c8416bc822089dd0"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/controls/study_GSE294559/arm_quality.csv",
+      "bytes": 149519,
+      "sha256": "86d37846dcfc7a4bcbf087802c2260cad50be03327338de1bd95c9b23180ec7a"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/controls/study_GSE294559/mask_unit_order.csv",
+      "bytes": 428,
+      "sha256": "a9b1f3994c2b7fcd3b2915d469c3c43c205e808c9a11530d791b08d5f62c5a46"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/controls/study_GSE294559/mask_supply.csv",
+      "bytes": 112,
+      "sha256": "eac9373910fe480fb44fa044f336988d2ff960033a4581906d953c1364b32472"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/controls/study_GSE294559/all_sets.json",
+      "bytes": 1765284,
+      "sha256": "e4692d174a49ff632009ef730e79385207c5d96207ec74b1aa634887bc77b829"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/controls/study_GSE294559/bank_receipt.json",
+      "bytes": 1868,
+      "sha256": "7aebee159d239c05792ba79e431fa202c670c70d96c34ae23422cbd7fbe9a25a"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/controls/shared_primary/all_sets.json",
+      "bytes": 1693578,
+      "sha256": "bca23185918f672cb500b14a35ad7f91b9a8c9c020315a6bd0f626da34fe9737"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/controls/shared_primary/bank_receipt.json",
+      "bytes": 1889,
+      "sha256": "847b10c51cf891dae6a90c3b64909fa68bc66d536e35b3f3c5cbef073c9b61bb"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/controls/study_Krieger2021_PDAC/all_sets.json",
+      "bytes": 1786756,
+      "sha256": "1ef54260cdce510ad545d68b4470704899cb3a5b3517064422808752fcb5feaa"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/controls/study_Krieger2021_PDAC/bank_receipt.json",
+      "bytes": 1918,
+      "sha256": "ed0f83e961a8fb3fa789beb1f810e07ff8d95be54be646ebfe0912c90039c100"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P001/feature_profiles.csv.gz",
+      "bytes": 637036,
+      "sha256": "c7ae7506d8c5b5684266d5602c8c5a227091c7525623500791af1761b49d854a"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P001/profile.json",
+      "bytes": 2532,
+      "sha256": "c8403379df2ddd70c86ef777bd42e12412e6992758f13f824c4bdf854f295aae"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P002/feature_profiles.csv.gz",
+      "bytes": 581883,
+      "sha256": "63254ce3a4557e43675dd70a619f34d7e3b22dbca9c2dcdb71cb53cf79bba0b3"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P002/profile.json",
+      "bytes": 2530,
+      "sha256": "75eff9b85777ecd99f47870b118dd6d61ae2cacd25901d76a0f60b0cf88e9fd4"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P003/feature_profiles.csv.gz",
+      "bytes": 576923,
+      "sha256": "53835a366efc57c7a6ee2a31b7770a2f9cc15b57af1f89e4be66a6f424d4e992"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P003/profile.json",
+      "bytes": 2529,
+      "sha256": "e299cf650cef55099ece543fdc17ea154129b9d9e08dac27d7feb5f040be4741"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P004/feature_profiles.csv.gz",
+      "bytes": 606603,
+      "sha256": "552e184de7c0bb1170702bd82ab3496d06cf2fd968886e6bc9fcd9e58309677d"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P004/profile.json",
+      "bytes": 2532,
+      "sha256": "4bb25952a713af04241e199efeff04a0af09300af90764d589d3f3c90be6eec2"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P005/feature_profiles.csv.gz",
+      "bytes": 661093,
+      "sha256": "84a7e86e8025abf142f75c26aa5720e4cde026a67d64012451a9a864ffffd3c9"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P005/profile.json",
+      "bytes": 2534,
+      "sha256": "8787730717db259c87edbb464ef7fa8faef46d51003b5eb710cb073560cbc9a1"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P006/feature_profiles.csv.gz",
+      "bytes": 630348,
+      "sha256": "898a1d4431616f4e52ea47ad1f93fb1e0bb82d9ff4f3bfad75e40a3a5c6c01fb"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P006/profile.json",
+      "bytes": 2531,
+      "sha256": "622bae8043216f86e2e2e081e920720340c5a16d9a658864d7ce0d8d86eaf7cd"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P007/feature_profiles.csv.gz",
+      "bytes": 644852,
+      "sha256": "61ac2010ee0a73dc84107605608569b717d2e3f8d3c4477e1e05b2b77af47853"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P007/profile.json",
+      "bytes": 2532,
+      "sha256": "e0d9d4902f754941b93c1f65691c3253182afca2e27bc081be967ac37f47e7f7"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P008/feature_profiles.csv.gz",
+      "bytes": 649773,
+      "sha256": "f32338892a9e0c6eb9a71c48a2c3065ecd01aeac2ffa8e0d564ced1fedac972b"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P008/profile.json",
+      "bytes": 2533,
+      "sha256": "d9ea91f0c658a089f7752fe0ad18eabd2f50044132d37c5cbcb2ac7cb7ebb7e3"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P009/feature_profiles.csv.gz",
+      "bytes": 691621,
+      "sha256": "4dbcd933d8140667cc8304ffd2400477cdcc9f570eea7324dbfbf1677349d930"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P009/profile.json",
+      "bytes": 2535,
+      "sha256": "a4d3624525e3eb11d6ec86b9294d1d4f8db30bed016a69b518cd31101ffe274f"
+    }
+  ],
+  "frozen_code": [
+    {
+      "path": "ODRP修正_20261104/exploration/group_round1_matched_control_20261123/scripts/diagnose.py",
+      "bytes": 31919,
+      "sha256": "504d6410d7c8a7e98ce1b51a209f0f9118e9f2dc5426d7404051135cf40d90a6"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round1_matched_control_20261123/run.ps1",
+      "bytes": 514,
+      "sha256": "f939cf05ef31f6731452b2be3c5f619261533249678e97d37fad392149b477de"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+﻿gsm,native_title,geo_source,geo_tissue,geo_individual,donor,pdo,n_parent_records,status
+GSM1570172,p5n,colon healthy tissue organoids,tissue: colon healthy/normal,individual: patient 5,P5,,0,normal_organoid_excluded
+GSM1570173,p5t,colon carcinoma organoids,tissue: colon tumor,individual: patient 5,P5,P5,0,tumor_RNA_without_parent_assay
+GSM1570174,p6n,colon healthy tissue organoids,tissue: colon healthy/normal,individual: patient 6,P6,,0,normal_organoid_excluded
+GSM1570175,p6t,colon carcinoma organoids,tissue: colon tumor,individual: patient 6,P6,P6,2,matched_tumor_PDO
+GSM1570176,p7n,colon healthy tissue organoids,tissue: colon healthy/normal,individual: patient 7,P7,,0,normal_organoid_excluded
+GSM1570177,p7t,colon carcinoma organoids,tissue: colon tumor,individual: patient 7,P7,P7,3,matched_tumor_PDO
+GSM1570178,p8n,colon healthy tissue organoids,tissue: colon healthy/normal,individual: patient 8,P8,,0,normal_organoid_excluded
+GSM1570179,p8t,colon carcinoma organoids,tissue: colon tumor,individual: patient 8,P8,P8,6,matched_tumor_PDO
+GSM1570180,p9n,colon healthy tissue organoids,tissue: colon healthy/normal,individual: patient 9,P9,,0,normal_organoid_excluded
+GSM1570181,p10n,colon healthy tissue organoids,tissue: colon healthy/normal,individual: patient 10,P10,,0,normal_organoid_excluded
+GSM1570182,p10t,colon carcinoma organoids,tissue: colon tumor,individual: patient 10,P10,P10,3,matched_tumor_PDO
+GSM1570183,p11n,colon healthy tissue organoids,tissue: colon healthy/normal,individual: patient 11,P11,,0,normal_organoid_excluded
+GSM1570184,p11t,colon carcinoma organoids,tissue: colon tumor,individual: patient 11,P11,P11,2,matched_tumor_PDO
+GSM1570185,p16n,colon healthy tissue organoids,tissue: colon healthy/normal,individual: patient 16,P16,,0,normal_organoid_excluded
+GSM1570186,p16t,colon carcinoma organoids,tissue: colon tumor,individual: patient 16,P16,P16,3,matched_tumor_PDO
+GSM1570187,p17t,colon carcinoma organoids,tissue: colon tumor,individual: patient 17,P17,P17,4,matched_tumor_PDO
+GSM1570188,p18n,colon healthy tissue organoids,tissue: colon healthy/normal,individual: patient 18,P18,,0,normal_organoid_excluded
+GSM1570189,p18t,colon carcinoma organoids,tissue: colon tumor,individual: patient 18,P18,P18,3,matched_tumor_PDO
+GSM1570190,p19ta,colon carcinoma organoids,tissue: colon tumor,individual: patient 19,P19,P19a,3,matched_tumor_PDO
+GSM1570191,p19tb,colon carcinoma organoids,tissue: colon tumor,individual: patient 19,P19,P19b,3,matched_tumor_PDO
+GSM1570192,p20n,colon healthy tissue organoids,tissue: colon healthy/normal,individual: patient 20,P20,,0,normal_organoid_excluded
+GSM1570193,p20t,colon carcinoma organoids,tissue: colon tumor,individual: patient 20,P20,P20,3,matched_tumor_PDO
+GSM1570194,p23n,colon healthy tissue organoids,tissue: colon healthy/normal,individual: patient 23,P23,,0,normal_organoid_excluded
+GSM1570195,p24n,colon healthy tissue organoids,tissue: colon healthy/normal,individual: patient 24,P24,,0,normal_organoid_excluded
+GSM1570196,p24ta,colon carcinoma organoids,tissue: colon tumor,individual: patient 24,P24,P24a,2,matched_tumor_PDO
+GSM1570197,p24tb,colon carcinoma organoids,tissue: colon tumor,individual: patient 24,P24,P24b,0,tumor_RNA_without_parent_assay
+GSM1570198,p25t,colon carcinoma organoids,tissue: colon tumor,individual: patient 25,P25,P25,2,matched_tumor_PDO
+GSM1570199,p26n,colon healthy tissue organoids,tissue: colon healthy/normal,individual: patient 26,P26,,0,normal_organoid_excluded
+GSM1570200,p26t,colon carcinoma organoids,tissue: colon tumor,individual: patient 26,P26,P26,3,matched_tumor_PDO
+GSM1570201,p27n,colon healthy tissue organoids,tissue: colon healthy/normal,individual: patient 27,P27,,0,normal_organoid_excluded
+GSM1570202,p27t,colon carcinoma organoids,tissue: colon tumor,individual: patient 27,P27,P27,0,tumor_RNA_without_parent_assay
+GSM1570203,p28n,colon healthy tissue organoids,tissue: colon healthy/normal,individual: patient 28,P28,,0,normal_organoid_excluded
+GSM1570204,p9t,colon carcinoma organoids,tissue: colon tumor,individual: patient 9,P9,P9,6,matched_tumor_PDO
+GSM1570205,p14t,colon carcinoma organoids,tissue: colon tumor,individual: patient 14,P14,P14,5,matched_tumor_PDO
+GSM1570206,p23t,colon carcinoma organoids,tissue: colon tumor,individual: patient 23,P23,P23,2,matched_tumor_PDO
+GSM1570207,p28t,colon carcinoma organoids,tissue: colon tumor,individual: patient 28,P28,P28,3,matched_tumor_PDO
+GSM1570208,p31t,colon carcinoma organoids,tissue: colon tumor,individual: patient 31,P31,P31,2,matched_tumor_PDO

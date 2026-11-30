@@ -1,0 +1,64 @@
+{
+  "protocol": "GSE294559 CRC paired PDO irinotecan within-epithelial-type RNA analysis",
+  "protocol_date_asia_shanghai": "2026-11-23",
+  "design": "Exploratory follow-up formulated after the pooled RNA and tumour RNA–ATAC results. Nine fixed donor pairs P001–P009; N-PDO and T-PDO separate. No efficacy or release analysis.",
+  "known_before_new_effects": {
+    "parent": "r3_irinotecan_crc_multiome_20261120, branch B",
+    "normal_164_positive": "9/9 each",
+    "tumor_164_positive": "8/9 each",
+    "exception": "P005 tumour nearly zero; prior A with ATAC QC is descriptive context only."
+  },
+  "versions": {
+    "main": "common_raw4_remove_all11 (164 genes after removing all 11 signatures)",
+    "sensitivity": "common_raw4 (312 genes) only on the existing B nuclei",
+    "unit": "mean gene log1p(CP10k)"
+  },
+  "grouping": {
+    "signature_id": "sig-20898",
+    "source": "GDSC irinotecan",
+    "methods": [
+      "ucell_signed",
+      "bcs"
+    ],
+    "rule": "Archived per-culture strict >Q75 and <Q25. Keep middle, boundary/ties and unscored. Type comparisons never rescore or re-quantile. The original finite/detected and >=400 finite, >=4 distinct and >=100 tails requirements apply once to the full culture."
+  },
+  "parent_replay": {
+    "support": "T uses exact original_164 and paired/full support rows from the previous CRC cycle release; N uses B_Pxxx version/method support. Require every B group count, depth interval, GEX H5 barcode and matrix UMI, saved row index and cell ID to agree. Match coefficients to absolute tolerance 1e-10 and record signed errors. Reuse only previous B RNA supports. 312 sensitivity on its archived B support, checking equivalence with the 164 arm position."
+  },
+  "authority": {
+    "search_order": [
+      "local paper and supplements, author code tree and known counts",
+      "author-linked public manifests, supplements and repositories",
+      "exact author-annotation regeneration if all decisive metadata/mapping and validation object exist",
+      "at most one pre-specified independently validated source-appropriate reference rule for each affected origin"
+    ],
+    "exact_key": "donor, tissue, GEX GSM/library, native 10x barcode. Reject duplicate/conflicting/foreign keys. Preserve missing, author unclassified, cycle-defined and reference rejects separately.",
+    "eligibility": "Culture epithelial differentiation/lineages with biological definition independent of cycle/drug input; isolate cycling or TA labels whose definition depends on phase. Origin-specific tumour differentiation labels and reference mapping kept separate.",
+    "reference": "Lock source accession, label map, calibration and reject gates in a separate dated protocol before annotating GSE294559. Exclude all eleven signature inputs, full 312-cycle genes and explicit cell-cycle markers from reference features. Validate on reference donors not used for fitting, or genuine independent labels; list held origins. Reference-derived exploratory labels are always separate from author labels.",
+    "selection": "Refine roster of strata using documented lineage grouping and blinded support counts. Allow one deterministic merging step within valid lineage family; never merge distinct lineages only to meet a threshold."
+  },
+  "order": "Before any new type effect, emit 36-position and by-type support/coverage tables, reconcile all excluded counts and snapshot accepted provenance, mapping, fixed support cell keys and numerical checks. Raw GSE164 outcome already known only at original pooled level.",
+  "within_type": {
+    "starting_pool": "Archived B 164 M1 support only. Determine each stratum's joint range without replacing original group labels.",
+    "depth": "RNA D=log1p(total native GEX UMI). Within type, take each tail's type-7 5th/95th percentiles and inclusive intersection. Apply existing numeric M1 thresholds within shared support (>=100 per tail before/after overlap; >=4 unique depths; mixed pooled depth quintile bins >=100 per tail and >=50% each; rank 5, scaled condition <=1e8, residual G fraction >=0.05, per-arm outcome variance >1e-12 evaluated only after support lock).",
+    "model": "OLS: outcome ~ G + splines::ns(D, df=3). G=1 high; G=0 low. No drug or composition inputs in outcome.",
+    "replay_on_same_nuclei": "Fit pooled M1 to exact union of the accepted type-specific supports; keep diagnostics and no second trimming."
+  },
+  "standardization": {
+    "mu": "Use the observed pooled D distribution of final S and R support within that type, common for both counterfactual group predictions. Predict both groups with the same fitted basis and no new extrapolation.",
+    "weights": "p_S and p_R are within-group frequency of each viable type on exactly that pooled collection; w=(p_S+p_R)/2. Observed-composition contrast=sum(p_S*mu_S-p_R*mu_R). Common-composition contrast=sum(w*(mu_S-mu_R)). Their difference equals sum((p_S-p_R)*(mu_S+mu_R)/2). Save the full set of weights and terms.",
+    "decomposition": "Show the exact pooled M1 change on identical nuclei (same-pool M1 minus original), estimand change holding nuclei (own-proportion standardization minus same-pool M1), and pure composition reweighting (common minus own-proportion standardized). If just one type qualifies, show that type result and matching one-type standardized contrast, but mark composition contribution not estimable.",
+    "near_zero": "abs(nonzero effect)<0.01 as previously; zeros retained separately."
+  },
+  "aggregation": {
+    "equal": "Equal donor weights, separate methods and explicit intersection of supported donor rosters. Compare tissues on donors with qualified position and same biologically comparable type/target (restandardize on comparable types only if applicable). Do not infer cross-organ validity.",
+    "bootstrap": {
+      "seed": 208982026,
+      "replicates": 20000,
+      "minimum_donors": 6,
+      "interval": "descriptive 95% percentile resample donor blocks; preserve tissue pairs",
+      "loo_minimum_donors": 3
+    },
+    "scope": "Reference-inferred exploratory estimates describe expression strata, without clinical drug sensitivity or causal composition claims."
+  }
+}

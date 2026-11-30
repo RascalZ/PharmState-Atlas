@@ -1,0 +1,10 @@
+﻿source_file,source_line,donor,unit_id,comparison,same_RNA_M2,same_ATAC_Z_M2,S,R
+exploration/r3_irinotecan_method_agreement_20261123/figures/CRC_ATAC_source.csv,2,P001,GSE294559_P001,both,0.024522213451259,0.160616707813292,508,607
+exploration/r3_irinotecan_method_agreement_20261123/figures/CRC_ATAC_source.csv,5,P002,GSE294559_P002,both,0.0701046687935092,0.220719492143971,352,435
+exploration/r3_irinotecan_method_agreement_20261123/figures/CRC_ATAC_source.csv,8,P003,GSE294559_P003,both,0.138938678643353,0.517921178239597,252,210
+exploration/r3_irinotecan_method_agreement_20261123/figures/CRC_ATAC_source.csv,11,P004,GSE294559_P004,both,0.0564082684720589,0.193930728271635,588,655
+exploration/r3_irinotecan_method_agreement_20261123/figures/CRC_ATAC_source.csv,14,P005,GSE294559_P005,both,-0.00442585137391278,0.139703505028865,783,632
+exploration/r3_irinotecan_method_agreement_20261123/figures/CRC_ATAC_source.csv,17,P006,GSE294559_P006,both,0.184715837365974,0.407852395940772,412,429
+exploration/r3_irinotecan_method_agreement_20261123/figures/CRC_ATAC_source.csv,20,P007,GSE294559_P007,both,0.0708523672132377,0.446007266306262,717,624
+exploration/r3_irinotecan_method_agreement_20261123/figures/CRC_ATAC_source.csv,23,P008,GSE294559_P008,both,0.0774697698099427,-0.0419256708233885,592,571
+exploration/r3_irinotecan_method_agreement_20261123/figures/CRC_ATAC_source.csv,26,P009,GSE294559_P009,both,0.174620140530676,0.42056390769103,1242,1307

@@ -1,0 +1,7 @@
+donor,method,version,old_RNA_M1,same_RNA_M2,same_ATAC_Z_M2,status,reason,branch,delta_tumor,delta_normal,delta_tumor_minus_normal,pair_is_estimable,pair_HOLD_reason
+P005,ucell_signed,common_raw4_remove_all11,-0.00212897618708405,-0.00131807383531219,0.146169743953718,eligible_support,,A,,,,,
+P005,bcs,common_raw4_remove_all11,-0.00403119321832929,-0.00337995981643125,0.13185429494613,eligible_support,,A,,,,,
+P005,ucell_signed,common_raw4,,,,,,B,0.00253157830017353,0.195783245446651,-0.19325166714647746,True,
+P005,bcs,common_raw4,,,,,,B,0.00179758500808745,0.196595805246437,-0.19479822023834956,True,
+P005,ucell_signed,common_raw4_remove_all11,,,,,,B,-0.00212897618708405,0.165195452077182,-0.16732442826426605,True,
+P005,bcs,common_raw4_remove_all11,,,,,,B,-0.00403119321832929,0.165427898017774,-0.16945909123610328,True,

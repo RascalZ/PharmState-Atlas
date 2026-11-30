@@ -1,0 +1,18 @@
+.culture-matrix h3 small {font:500 .7em var(--sans);color:var(--muted);}
+.matrix-legend,.matrix-key-bound,.matrix-detail-head {display:flex;align-items:center;gap:7px;}
+.matrix-legend {flex-wrap:wrap;margin:0 0 10px;color:var(--muted);font-size:12px;}
+.matrix-legend i {width:52px;height:9px;border:1px solid var(--rule-strong);background:linear-gradient(90deg,color-mix(in srgb,var(--accent) 8%,var(--sheet)),color-mix(in srgb,var(--accent) 46%,var(--sheet)));}
+.matrix-key-bound {margin-inline-start:8px;}.matrix-key-bound b {border:1px dashed var(--muted);border-radius:2px;padding:0 4px;}
+.culture-matrix .matrix-table {width:max-content;min-width:100%;}
+.culture-matrix .matrix-table thead th {text-align:center;}
+.culture-matrix .matrix-table th:first-child {position:sticky;left:0;text-align:left;white-space:nowrap;background:var(--sheet);z-index:1;}
+.culture-matrix .matrix-table thead th:first-child {background:var(--soft);z-index:2;}
+.culture-matrix .matrix-table td {padding:3px;text-align:center;}
+.matrix-cell {display:block;width:100%;min-width:68px;min-height:31px;padding:4px 7px;border:1px solid transparent;border-radius:3px;background:color-mix(in srgb,var(--accent) var(--cell-ink),var(--sheet));color:var(--ink);font:inherit;font-variant-numeric:tabular-nums;}
+.matrix-bound {background:var(--soft);border:1px dashed var(--rule-strong);color:var(--muted);}
+.matrix-cell:hover,.matrix-cell[aria-expanded="true"] {border-color:var(--ink);}
+.matrix-cell:focus-visible {outline:2px solid var(--accent);outline-offset:0;}
+.culture-matrix .matrix-detail-row td {padding:0;text-align:left;}
+.matrix-detail-row .eb-detail {position:sticky;left:0;width:min(100%,calc(100vw - 64px));box-sizing:border-box;margin:4px 0;white-space:normal;overflow-wrap:anywhere;}
+.matrix-detail-head {justify-content:space-between;}.matrix-detail-row .eb-detail p {margin:3px 0;font-size:13px;}
+@media (max-width:640px) {.matrix-cell {min-height:42px;}.culture-matrix .matrix-table th {padding:6px 8px;}.matrix-key-bound {margin-inline-start:0;}}

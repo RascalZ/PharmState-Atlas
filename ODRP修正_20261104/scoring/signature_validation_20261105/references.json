@@ -1,0 +1,34 @@
+{
+  "methods": [
+    {
+      "title": "Beyondcell: targeting cancer therapeutic heterogeneity in single-cell RNA-seq data",
+      "doi": "10.1186/s13073-021-01001-x",
+      "code_commit": "30d986a3353bc8c9d7c57d25d820ef683f1656a9"
+    },
+    {
+      "title": "UCell: Robust and scalable single-cell gene signature scoring",
+      "doi": "10.1016/j.csbj.2021.06.043",
+      "executed_package": "UCell 2.8.0, existing R library"
+    },
+    {
+      "title": "Single-cell analysis of patient-derived PDAC organoids",
+      "doi": "10.1038/s41467-021-26059-4",
+      "data": "Zenodo5552404; pre-existing audited Table6 derived response data"
+    }
+  ],
+  "skill_reference": {
+    "authors": [
+      "Timothy Kassis",
+      "Vinayak Agarwal",
+      "Yuhuan He",
+      "Darshil Patel",
+      "Aubrey M. Brueckner"
+    ],
+    "year": 2026,
+    "title": "Scientific Agent Skills: A Library of Procedural Knowledge for Research Agents",
+    "doi": "10.48550/arXiv.2609.00065",
+    "verified_at": "2026-11-05",
+    "verified_version": "v2 (2026-09-02)",
+    "role": "Procedural skills for statistics and figure integrity; not biological evidence for prediction efficacy"
+  }
+}

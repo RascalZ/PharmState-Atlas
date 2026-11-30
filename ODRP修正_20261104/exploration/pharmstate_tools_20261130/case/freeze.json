@@ -1,0 +1,18 @@
+{
+  "time": "2026-11-30T04:41:35.245804+00:00",
+  "inputs": {
+    "ODRP修正_20261104/exploration/pdac_predicted_sr_20261105/assets/h.all.v2025.1.Hs.symbols.gmt": "f22066af72e215ccb7b89d88e492c07e1eef17534c2ca7b0f9902cfecbbdd8e9",
+    "LumenAtlas/evidence/sources/measured_responses_pilot12.csv": "99b6df0e05e45453ab3a90502c6d5cabdc25c91b50065d9e3cda2a0a72e1788d",
+    "ODRP修正_20261104/exploration/cross_cancer_state_refinement_20261110/support_lib.R": "1460a2029c2f23dffd06ec2f32263a2037f73b7a6d33d1e13891a356ff18c17a",
+    "ODRP修正_20261104/exploration/cross_cancer_independent_validation_20261110/assets/drug_signatures.json": "e187d80e2bdf3b8b01c83b49ab973bddc92d24b2070b0a92eac593fc7f666df3",
+    "ODRP修正_20261104/exploration/cross_cancer_state_refinement_20261110/metadata/fixed_program_gene_sets.json": "73a53f9b2932945b125a6050f9a96451dc77cb0e7e28ff558f13e4b733ca1fec",
+    "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/inputs/roster.csv": "d623c33399127baebaf9ad17b27a84be0a27b8c85d7e92a36b5e2fda9d845635",
+    "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/checks/primary_real_replay.json": "b82ec6bb88c6241c5906cca703deb95c44cd5ab8fbc6afa1f7ee53189e805507",
+    "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/checks/plan.json": "12a6b83a53a924316e3a1b24a8d7b07f0eab1156aa90a798698e9bd5e8b72d19",
+    "ODRP修正_20261104/current_repair_release.json": "db450df47f3435e31f17a63ededf6b810caa5815cc0ff28ea101fcc2be048944",
+    "ODRP修正_20261104/cohort/eligibility_errata_20261104.json": "b89d030d54075d1f1293db5ffd76a71e27ab46f4a6dba1661e267d713a865036",
+    "ODRP修正_20261104/reports/20261130_PharmState_网站工具与通路分析方案.md": "d718243fb6c9777d7b92a98ab36ba5878ddb98d40e617a7f7d9c3325356eef44",
+    "ODRP修正_20261104/exploration/pharmstate_tools_20261130/case/protocol.json": "089f75597b805581ade00226466f9ece9bc30c91697f502f04f1f50b8c37b892"
+  },
+  "stage": "before new endpoint computation"
+}

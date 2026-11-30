@@ -1,0 +1,310 @@
+{
+  "captured": "2026-11-30T14:06:22+08:00",
+  "browser": "Chrome 158.0.8127.37",
+  "theme": "light",
+  "viewport_css_px": [
+    1024,
+    1600
+  ],
+  "device_scale_factor": 2.5,
+  "entrypoint": "/assets/index-DHpV1ndv.js",
+  "palette": {
+    "paper": "#f6f2e9",
+    "sheet": "#fcfaf5",
+    "ink": "#20191d",
+    "muted": "#554f4c",
+    "accent": "#713365",
+    "plot-axis": "#93897f",
+    "plot-grid": "#dcd5cb",
+    "plot-blue": "#45769d",
+    "plot-sage": "#52836e",
+    "plot-copper": "#a55537"
+  },
+  "captures": [
+    {
+      "filename": "home.png",
+      "url": "http://127.0.0.1:4177/",
+      "clip_css_px": {
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 530
+      },
+      "sha256": "6792734f23eb325a9c155a25d017fb5a5d50fd9cb172e7cd7e488f39c8700e0f",
+      "selection": "Irinotecan, 535 records",
+      "drug_profile": "DRUG PROFILE\n\nIrinotecan \nStudies\n7\nStudy-specific donors\n60\nSignatures\n1\nExplore 535 records"
+    },
+    {
+      "filename": "repair.png",
+      "url": "http://127.0.0.1:4177/tools/pathways?view=case&study=gse294559&geneset=primary&model=compare",
+      "clip_css_px": {
+        "x": 30,
+        "y": 530,
+        "width": 964,
+        "height": 422
+      },
+      "sha256": "9519cae70a0d85999daad3801af40631221b1dec4ae3bd67715fbc23d930ac9b",
+      "summary_capture": {
+        "filename": "repair_summary.png",
+        "url": "http://127.0.0.1:4177/tools/pathways?view=case&study=gse294559&geneset=primary&model=compare",
+        "clip_css_px": {
+          "x": 30,
+          "y": 530,
+          "width": 964,
+          "height": 123
+        },
+        "sha256": "0af718ced8d9327ac891ea7dfcef78c9c9c600226118d32574a20c1c4f77b5e4"
+      },
+      "controls": [
+        "GSE294559",
+        "Overlap removed",
+        "Compare models",
+        "All donors"
+      ],
+      "metric_values": [
+        "7 / 9",
+        "0",
+        "7",
+        "0"
+      ],
+      "shown_donors": [
+        "P001",
+        "P002",
+        "P004",
+        "P005",
+        "P007",
+        "P008",
+        "P009"
+      ],
+      "pairs": [
+        {
+          "donor": "P001",
+          "unit": "GSE294559_P001",
+          "depth": 0.00622471374068022,
+          "depth_cycle": 0.00533758554262819,
+          "cells_high": 466.0,
+          "cells_low": 577.0,
+          "genes": 142.0,
+          "depth_row": 74,
+          "depth_cycle_row": 75
+        },
+        {
+          "donor": "P002",
+          "unit": "GSE294559_P002",
+          "depth": 0.0059750392142581,
+          "depth_cycle": 0.00508166349588263,
+          "cells_high": 251.0,
+          "cells_low": 393.0,
+          "genes": 142.0,
+          "depth_row": 80,
+          "depth_cycle_row": 81
+        },
+        {
+          "donor": "P004",
+          "unit": "GSE294559_P004",
+          "depth": 0.00929042226685325,
+          "depth_cycle": 0.00767812957970067,
+          "cells_high": 543.0,
+          "cells_low": 609.0,
+          "genes": 142.0,
+          "depth_row": 92,
+          "depth_cycle_row": 93
+        },
+        {
+          "donor": "P005",
+          "unit": "GSE294559_P005",
+          "depth": -0.00687367250546993,
+          "depth_cycle": -0.00698751054487101,
+          "cells_high": 796.0,
+          "cells_low": 642.0,
+          "genes": 142.0,
+          "depth_row": 98,
+          "depth_cycle_row": 99
+        },
+        {
+          "donor": "P007",
+          "unit": "GSE294559_P007",
+          "depth": 0.0137400968594911,
+          "depth_cycle": 0.0114641579310826,
+          "cells_high": 585.0,
+          "cells_low": 690.0,
+          "genes": 142.0,
+          "depth_row": 110,
+          "depth_cycle_row": 111
+        },
+        {
+          "donor": "P008",
+          "unit": "GSE294559_P008",
+          "depth": 0.00758821974553841,
+          "depth_cycle": 0.00555604836312318,
+          "cells_high": 480.0,
+          "cells_low": 605.0,
+          "genes": 142.0,
+          "depth_row": 116,
+          "depth_cycle_row": 117
+        },
+        {
+          "donor": "P009",
+          "unit": "GSE294559_P009",
+          "depth": 0.0188406820228998,
+          "depth_cycle": 0.0143171802492092,
+          "cells_high": 158.0,
+          "cells_low": 553.0,
+          "genes": 142.0,
+          "depth_row": 122,
+          "depth_cycle_row": 123
+        }
+      ]
+    }
+  ],
+  "catalog_release": "r1-table1-20261124-s6",
+  "analysis_release": "pharmstate-tools-20261130",
+  "record_total": 747,
+  "record_types": {
+    "matched-control": 398,
+    "drug-response": 132,
+    "signature-score": 132,
+    "cycle-rna": 42,
+    "joint-low": 32,
+    "rna-atac": 9,
+    "signature-reference": 2
+  },
+  "record_groups": {
+    "Comparison and control records": 483,
+    "Culture-level signature scores": 132,
+    "Drug response measurements": 132
+  },
+  "case_counts": [
+    7,
+    9,
+    0,
+    7,
+    0
+  ],
+  "assay": {
+    "registered": 12,
+    "points": [
+      {
+        "line": "p018",
+        "donor": "p018",
+        "x": 0.007326126713851,
+        "y": 0.28995562,
+        "censored": false,
+        "scoreSource": "donor_effects.csv",
+        "scoreSourceKey": "case-donor-effects",
+        "scoreRow": 9,
+        "source": "measured_responses_pilot12.csv",
+        "sourceKey": "krieger-response",
+        "sourceRow": 11,
+        "authorRows": "Supplementary Table 6 · PDF page 12 · p018 / Irinotecan"
+      },
+      {
+        "line": "p022",
+        "donor": "p022",
+        "x": 0.0088359881767353,
+        "y": 0.1198497,
+        "censored": false,
+        "scoreSource": "donor_effects.csv",
+        "scoreSourceKey": "case-donor-effects",
+        "scoreRow": 21,
+        "source": "measured_responses_pilot12.csv",
+        "sourceKey": "krieger-response",
+        "sourceRow": 23,
+        "authorRows": "Supplementary Table 6 · PDF page 12 · p022 / Irinotecan"
+      },
+      {
+        "line": "p032",
+        "donor": "p032",
+        "x": -0.0064823205107849,
+        "y": 0.13570944,
+        "censored": false,
+        "scoreSource": "donor_effects.csv",
+        "scoreSourceKey": "case-donor-effects",
+        "scoreRow": 39,
+        "source": "measured_responses_pilot12.csv",
+        "sourceKey": "krieger-response",
+        "sourceRow": 41,
+        "authorRows": "Supplementary Table 6 · PDF page 13 · p032 / Irinotecan"
+      },
+      {
+        "line": "p039",
+        "donor": "p039",
+        "x": -0.0065440410731491,
+        "y": 0.34198607,
+        "censored": false,
+        "scoreSource": "donor_effects.csv",
+        "scoreSourceKey": "case-donor-effects",
+        "scoreRow": 45,
+        "source": "measured_responses_pilot12.csv",
+        "sourceKey": "krieger-response",
+        "sourceRow": 47,
+        "authorRows": "Supplementary Table 6 · PDF page 13 · p039 / Irinotecan"
+      },
+      {
+        "line": "p100",
+        "donor": "p100",
+        "x": 0.0134666738094732,
+        "y": 0.16417696,
+        "censored": false,
+        "scoreSource": "donor_effects.csv",
+        "scoreSourceKey": "case-donor-effects",
+        "scoreRow": 69,
+        "source": "measured_responses_pilot12.csv",
+        "sourceKey": "krieger-response",
+        "sourceRow": 71,
+        "authorRows": "Supplementary Table 6 · PDF page 15 · p100 / Irinotecan"
+      }
+    ],
+    "excluded": [
+      {
+        "line": "p003",
+        "donor": "p003",
+        "reason": "supported_tail_lt100;joint_bin_overlap_insufficient",
+        "sourceRow": 2
+      },
+      {
+        "line": "p019",
+        "donor": "p019",
+        "reason": "C_empty_common_interval;supported_tail_lt100",
+        "sourceRow": 4
+      },
+      {
+        "line": "p026",
+        "donor": "p026",
+        "reason": "supported_tail_lt100;joint_bin_overlap_insufficient",
+        "sourceRow": 6
+      },
+      {
+        "line": "p027",
+        "donor": "p027",
+        "reason": "supported_tail_lt100;joint_bin_overlap_insufficient",
+        "sourceRow": 7
+      },
+      {
+        "line": "p047",
+        "donor": "p047",
+        "reason": "supported_tail_lt100;joint_bin_overlap_insufficient",
+        "sourceRow": 10
+      },
+      {
+        "line": "p048",
+        "donor": "p048",
+        "reason": "supported_tail_lt100;joint_bin_overlap_insufficient",
+        "sourceRow": 11
+      },
+      {
+        "line": "p089",
+        "donor": "p089",
+        "reason": "C_empty_common_interval;supported_tail_lt100",
+        "sourceRow": 12
+      }
+    ],
+    "rho": -0.5,
+    "ci": [
+      -1.0,
+      1.0
+    ],
+    "predictor": "DNA repair expression difference (overlap removed, depth- and cycle-adjusted)",
+    "exposure": "72 hours"
+  }
+}

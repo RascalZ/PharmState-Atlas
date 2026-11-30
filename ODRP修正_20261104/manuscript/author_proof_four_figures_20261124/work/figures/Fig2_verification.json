@@ -1,0 +1,79 @@
+{
+  "figure": 2,
+  "comparison": "exported PDF geometry against unrounded reviewed source rows",
+  "read_back": {
+    "A Krieger2021_PDAC": {
+      "points": 12,
+      "max_abs_error": 2.1431664128102046e-06
+    },
+    "A GSE173278": {
+      "points": 5,
+      "max_abs_error": 1.533390115132649e-06
+    },
+    "A GSE297148": {
+      "points": 4,
+      "max_abs_error": 7.285117712141354e-07
+    },
+    "A GSE185214": {
+      "points": 2,
+      "max_abs_error": 1.820968781374166e-06
+    },
+    "A GSE214295": {
+      "points": 3,
+      "max_abs_error": 1.3291105558921323e-06
+    },
+    "A GSE294559": {
+      "points": 9,
+      "max_abs_error": 1.1283952214558024e-06
+    },
+    "B GSE294559 control": {
+      "points": 170,
+      "max_abs_error": 2.301053343445672e-06
+    },
+    "B GSE294559 real": {
+      "points": 1,
+      "max_abs_error": 2.2010920913695387e-06
+    },
+    "B Krieger2021_PDAC control": {
+      "points": 191,
+      "max_abs_error": 2.3404127168502598e-06
+    },
+    "B Krieger2021_PDAC real": {
+      "points": 1,
+      "max_abs_error": 3.289950890883464e-07
+    },
+    "C same_RNA_M2": {
+      "points": 9,
+      "max_abs_error": 1.8637587106545839e-06
+    },
+    "C same_ATAC_Z_M2": {
+      "points": 9,
+      "max_abs_error": 6.645272446759165e-06
+    }
+  },
+  "verified_data_points": 416,
+  "size_mm": [
+    165,
+    192
+  ],
+  "png_pixels": [
+    2338,
+    2721
+  ],
+  "png_dpi": [
+    359.9942,
+    359.9942
+  ],
+  "editable_svg_text_nodes": 74,
+  "source_and_delivered_pdf_raster_images": 0,
+  "inputs": {
+    "Fig2A_source.csv": "ab2cb85581a4fbf7be001e1957bcab101abb429a14592e5e03888f362fca0a6d",
+    "Fig2B_source.csv": "27ae6460b44f14f59bf43d1d122788774d9632de08590d92e99a428c3e083a06",
+    "Fig2C_source.csv": "e3154b19f6cb0179160fe7e5db267770cbc1b492855e6a6e69e75db87302959f"
+  },
+  "outputs": {
+    "pdf": "c687add2e5652e4f752e620ee1d2285b7d9fc8fe32723ece8e10cca98d3be5da",
+    "png": "29546c899cc1f0b1e212b76dfc115754df9d85fa7902c77f8cdc844d7fafe637",
+    "svg": "996fb1bc3e38c1d807f41c2549aba4020d8ebaec5637bb776fcd2f5dfdca1b14"
+  }
+}

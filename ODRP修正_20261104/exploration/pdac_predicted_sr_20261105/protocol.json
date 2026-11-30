@@ -1,0 +1,79 @@
+{
+  "frozen_utc": "2026-11-05T11:26:46.221435+00:00",
+  "authorization": "User-authorized handoff in progress/feishu_predicted_sr_mainline_20261105/execution_handoff.md; targeted PDAC exploratory predicted S/R grouping and biology. No cross-study full analysis, training, transfer, production import or Feishu editing.",
+  "research_role": "Relative predicted S/R is an expression-derived grouping tool; not measured response, clinical efficacy or causal mechanism. Previous retrospective response-validation conclusion retained.",
+  "input_release": "scoring/signature_validation_20261105",
+  "n_PDO": 12,
+  "n_QC_cells": 46693,
+  "n_drugs": 6,
+  "n_signatures": 11,
+  "original_QC_unchanged": true,
+  "main_score": "ucell_signed",
+  "comparison_score": "bcs",
+  "sources": "Use previous six primary signatures unchanged; all five alternative signatures at25% as source sensitivity. No best-source selection.",
+  "grouping": {
+    "unit": "within PDO x drug x signature x method",
+    "primary_tail_fraction": 0.25,
+    "sensitivity_tail_fractions": [
+      0.2,
+      0.3
+    ],
+    "quantile": "numpy linear quantile/type7; finite previously eligible scores only",
+    "R": "score strictly below lower quantile",
+    "S": "score strictly above upper quantile",
+    "boundary_ties": "exactly equal to either boundary excluded from tails and labelled boundary_tie; never split equal scores",
+    "middle": "strictly between boundaries",
+    "missing": "not_scored; no zero imputation",
+    "minimum_finite_cells": 400,
+    "minimum_each_tail": 100,
+    "degenerate": "fewer than4 distinct values, q_low>=q_high, insufficient finite cells or either tail<100 => all finite cells unclassifiable with reason",
+    "consensus": "At25%, both methods S => consensus_S; both R => consensus_R; opposite tails => opposite_predictions; one tail => single_method_tail; middle/ties kept separate. Consensus DE requires>=100 cells/group.",
+    "patient_burden": "Do not compare fixed-tail fractions as resistance burden; PDO score rankings only"
+  },
+  "annotation": {
+    "malignancy": "not assessed for all cells; no malignant or clone labels",
+    "lineage": "Marker-supported broad categories only: enough detected genes plus at least one anchor; exactly one supported category assigned; multiple supports=ambiguous_marker_mix; none=unresolved. No cells excluded.",
+    "lineage_evidence": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7523332/",
+      "https://www.nature.com/articles/s41392-025-02265-0"
+    ],
+    "program_score": "Mean log1p(CP10k) over exact native matched genes in frozen Hallmark program. Descriptive expression score, not pathway activity or Seurat phase.",
+    "relative_program_state": "Within each PDO, strict above75th percentile of cycle and EMT program scores -> four joint states. Boundary values treated non-high; ties never split. Epithelial-only same-state contrasts additionally require epithelial_marker_supported. Other lineage/mixed/unresolved retained in main culture analyses.",
+    "cell_cycle": "cycle_program is an expression enrichment proxy; no true G0/G1/S/G2M labels"
+  },
+  "pseudobulk": {
+    "count_values": "sum original raw UMI per PDO x predicted group, no normalized values substituted",
+    "main": "All culture cells UCell25, six primary signatures",
+    "comparators": "BCS25, UCell20/30, BCS20/30, consensus25, five source alternatives x two methods25",
+    "within_state": "Main UCell25 in epithelial-supported cells for each of four cycle/EMT states; min50 cells in each tail per PDO; labels remain from original full-PDO grouping, never rerank within state",
+    "minimum_complete_PDO_pairs": 6,
+    "no_threshold_relaxation": true
+  },
+  "DE": {
+    "software": "existing edgeR4.2.2, R4.4.0",
+    "method": "paired quasi-likelihood NB GLM, robust dispersion and QL fit",
+    "design": "~PDO + group; levels pred_R then pred_S; positive logFC means predicted S enriched",
+    "filter": "edgeR filterByExpr with full design, before fitting and not based on contrast outcome",
+    "normalization": "TMM on retained gene-count pseudobulk libraries",
+    "gene_inference": "Exploratory conditional association after expression-based selection; FDR not independent evidence of drug efficacy or mechanism",
+    "uncertainty": "Report edgeR logFC/P and separately paired TMM-logCPM mean S-R, approximate paired-t95% interval, positive PDO count and leave-one-PDO mean range; interval is not an edgeR coefficient interval",
+    "technical_sensitivity": "For six main UCell25 contrasts, separately add centered mean log1p(UMI), detected gene count or cycle_program; full-rank designs required, otherwise not_tested. These are diagnostics not causal deconfounding.",
+    "multiplicity": "BH per contrast; pooled BH across all tested genes of six main UCell25 full-culture contrasts. Separate pooled families for each comparator/threshold/source/within-state/technical set; no winner selection.",
+    "candidate_rule": "For summaries: main pooled BH<0.05, abs(edgeR logFC)>=0.5; keep full results and score-input overlap flags; strongest new-association candidates require outside union of all11 drug signature inputs and direction retained in BCS25/UCell20/UCell30, plus patient direction/leave-one-out reported."
+  },
+  "pathways": {
+    "skill": "pathway-enrichment",
+    "library": "existing local h.all.v2025.1.Hs.symbols.gmt,50 human Hallmark sets, frozen hash; no current-download equivalence claimed",
+    "method": "fgsea1.30.0 preranked on sign(logFC)*sqrt(QLF), all tested genes; minSize15,maxSize500,nPermSimple10000,eps0,seed20261105",
+    "families": "BH per contrast and pooled six-main-drug x pathways separately by full vs removed-input universe; comparators/sources/thresholds reported completely",
+    "input_overlap": "Report each pathway and leading-edge overlap with own signature and all11 signature union; additionally rerun enrichment after removing all11 signature input genes from rank universe. This reduces direct definitional overlap, not expression-selection circularity."
+  },
+  "stability": {
+    "within_PDO": "Spearman across methods on common eligible cells; full label contingency and tail Jaccards; thresholds and sources compared without optimizing",
+    "cross_drug": "within each PDO on pairwise common score-eligible cells; S/S,R/R,S/R Jaccard for six drug pairs, separately by method; retain all12 donor values",
+    "patients": "paired state/program/composition differences, raw donor dots, bootstrap95%CI and exact sign-flip test across PDOs; no cell-level significance claims"
+  },
+  "completion": "All12 PDO/six drugs covered or explicit not_tested; labels, stability/overlap figures, patient effects, gene/pathway tables with overlap, Results draft, negative/uncertain findings, audit. Stop before GBM phase.",
+  "legacy_release_changed": false,
+  "seed": 20261105
+}

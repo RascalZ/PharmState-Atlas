@@ -1,0 +1,5 @@
+﻿donor,n_common_positions,n_both_negative,n_reverse_both_methods,n_mixed_or_zero,n_HOLD,region1,region2,donor_coverage_class,tissue_ucell_signed_mean_over_paired_regions,explant_ucell_signed_mean_over_paired_regions,tissue_bcs_mean_over_paired_regions,explant_bcs_mean_over_paired_regions
+JK125,2,2,0,0,0,both_materials_both_methods_negative,both_materials_both_methods_negative,two_regions_evaluable,-0.312214659631075,-0.18821819187766248,-0.3127410334882475,-0.20413798519897003
+JK152,2,2,0,0,0,both_materials_both_methods_negative,both_materials_both_methods_negative,two_regions_evaluable,-0.161444005858285,-0.2204752905671155,-0.18457765509965052,-0.23777256306743824
+JK153,1,1,0,0,1,both_materials_both_methods_negative,HOLD,only_one_region_evaluable,-0.335616189095433,-0.252302132797767,-0.333530481321711,-0.253633978077757
+JK156,1,1,0,0,1,both_materials_both_methods_negative,HOLD,only_one_region_evaluable,-0.320296087082601,-0.17666463784900566,-0.312483276778905,-0.185718738349257

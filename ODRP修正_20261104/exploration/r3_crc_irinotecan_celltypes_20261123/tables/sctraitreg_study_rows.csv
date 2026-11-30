@@ -1,0 +1,5 @@
+SC ID,Original ID,SC Disease State,Tissue,Species,Cell Count,Cell Types,Significant eRegulons,Paired GWAS Summaries
+SC0016,GSE294559_Tumor_primary,colorectal cancer,colorectum,Human,21176,10,879,13
+SC0021,GSE294559_Normal_primary,Normal,colorectum,Human,15211,10,801,13
+SC0039,GSE294559_Normal_organoid,Normal,colorectum organoid,Human,27166,7,209,13
+SC0060,GSE294559_Tumor_organoid,colorectal cancer,colorectum organoid,Human,10821,6,123,13

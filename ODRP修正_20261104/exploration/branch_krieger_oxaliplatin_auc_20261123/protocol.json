@@ -1,0 +1,44 @@
+{
+  "title": "Krieger PDAC same-PDO oxaliplatin comparison",
+  "scope": "Exploratory archived donor-level analysis of actual 72-hour single-drug response, separate study from GSE296813 ICM",
+  "source_study": "Krieger et al., 2021. DOI 10.1038/s41467-021-26059-4. Supplementary Table 6, archived PDF pages 12–15.",
+  "unit": "One published PDO line per source donor. Same line provides scoring and assay data; exact passage and aliquot correspondence unknown. p039b is a technical replicate outside this roster.",
+  "predictor": "Within-PDO and method, the original R4 share of triple-low cells in the CTRP oxaliplatin sig-21426 high group minus the share in its low group (percentage points). Three scores: EMT 194, hypoxia 190, apoptosis 158 without GPX1. Original groups, RNA depth and 312-gene cycle support, and strict-below within-PDO Type 7 q25s remain fixed.",
+  "primary_roster": [
+    "p018",
+    "p019",
+    "p022",
+    "p026",
+    "p027",
+    "p032",
+    "p039",
+    "p047",
+    "p048",
+    "p089",
+    "p100"
+  ],
+  "methods": [
+    "ucell_signed",
+    "bcs"
+  ],
+  "endpoints": [
+    "proliferation_inhibition_AUC",
+    "death_AUC"
+  ],
+  "estimand": "Spearman rank correlation (average ranks for ties), independently for each method × endpoint on the same 11 source donors. Each donor has equal weight. Both source AUCs treated continuously retaining reported negative values.",
+  "uncertainty": "20,000 percentile bootstrap replicates of whole donors with seed 20261123, reranking each draw. Same draws for four primary comparisons. Report descriptive 95% intervals and valid replicate counts. No significance calls.",
+  "sensitivity": "Leave out each primary PDO in turn per method and endpoint. The originally Beyondcell-only p003 is outside every primary comparison; add only in a separately labeled Beyondcell n=12 sensitivity and retain the original UCell HOLD reason and denominators.",
+  "known_before_analysis": [
+    "12 exact same-line candidate records, 11 common expression-eligible, one Beyondcell-only p003",
+    "No outcome correlation was examined before this protocol."
+  ],
+  "deliverables": [
+    "paired scatter figure",
+    "per-donor primary numeric table",
+    "single-method and passage/aliquot coverage tables",
+    "statistics with donor influence",
+    "ready-to-paste supplementary result",
+    "replay script and source audit"
+  ],
+  "frozen_at": "2026-11-23T12:25:47.4544639+08:00"
+}

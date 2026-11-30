@@ -1,0 +1,125 @@
+{
+  "version": "1.2",
+  "frozen_utc": "2026-11-06T08:10:54.053920+00:00",
+  "status": "EXPLORATORY_DIAGNOSTIC_FIXED_BEFORE_RANDOM_CONTROL_OUTCOMES",
+  "question": "Does the paclitaxel cross-source cycle association exceed matched expression-defined groups, including cycle-correlated groups?",
+  "scope": "Krieger2021 PDAC 12 independent mapped donors/PDOs, 46693 existing QC cells; no GBM, response optimization, new drug/pathway search, original/release/production writes.",
+  "signatures": [
+    "sig-20980_CTRP",
+    "sig-21250_PRISM"
+  ],
+  "methods": [
+    "ucell_signed",
+    "bcs"
+  ],
+  "targets": [
+    "HALLMARK_E2F_TARGETS",
+    "HALLMARK_G2M_CHECKPOINT"
+  ],
+  "expected_direction": "positive S-R; chosen after old observation, not confirmatory",
+  "randomization": {
+    "families": [
+      {
+        "family": "expression_matched",
+        "quantile_bins_per_feature": 5,
+        "features": [
+          "mean_logCP10k",
+          "detection_fraction"
+        ],
+        "n_strata_used": 29,
+        "coverage_categories": "0 / 1-5 / 6-11 / 12 PDO with any counts",
+        "exclude_real_paclitaxel_genes": true,
+        "other9_signature_input_membership_exact": true,
+        "within_stratum": "Randomized slot order; choose uniformly among20 nearest unused candidates by squared standardized expression and detection differences plus mean squared per-PDO detection differences. No cycle-correlation feature in this family."
+      },
+      {
+        "family": "cycle_matched",
+        "quantile_bins_per_feature": 5,
+        "features": [
+          "mean_logCP10k",
+          "detection_fraction",
+          "cycle_correlation"
+        ],
+        "n_strata_used": 29,
+        "coverage_categories": "0 / 1-5 / 6-11 / 12 PDO with any counts",
+        "exclude_real_paclitaxel_genes": true,
+        "other9_signature_input_membership_exact": true,
+        "within_stratum": "Same nearest20 procedure as expression_matched, with an additional squared standardized cycle-correlation difference."
+      }
+    ],
+    "B_per_family": 199,
+    "seed": 2026110601,
+    "draws": "independent across replicate pairs; without replacement within each pair. One random gene maps to each native union-gene slot and is shared across sources/arms exactly as the original slot. Preserve all joint sign patterns, native arm sizes, source overlap and membership in other9 signature union. Original missing features remain unavailable, not imputed. Stratum and slot iteration ordering explicitly sorted for seed reproducibility. Stratum and slot iteration ordering explicitly sorted for seed reproducibility.",
+    "matching_metrics": "Equal-PDO means of mean log1p(CP10k), detection fraction; second family additionally equal-PDO mean within-PDO Pearson correlation of each gene with the pre-existing cycle program. Preserve n_PDO_detected category. Covariates computed before random scores.",
+    "not_matched": "Full gene-gene covariance, all technical/cell states, causal roles or drug-specific biology. Cycle matching is a stronger conditional diagnostic, not causal adjustment.",
+    "no_adaptive_resampling": "All 199 draws kept including matching/processing failures; no replacing unlucky or nonsignificant draws."
+  },
+  "score_and_group": {
+    "UCell": "Installed official UCell 2.8.0 maxRank1500 average ties; algebraically identical sparse matrix multiplication using official StoreRankings_UCell. Verify every PDO against official scores for real and first two controls of each family before inference.",
+    "Beyondcell": "Existing sum/mean/sample-SD arm formula on log1p(CP10k), signed up-minus-down rounded to 2 decimals, original NaN handling.",
+    "eligibility": "at least50 detected signature genes per cell; no zero-imputation for missing scores",
+    "tails": ".25 and .75 linear quantiles within PDO x signature x method, strict < and >; ties excluded; >=400 finite, >=4 distinct values, >=100 each tail",
+    "complete_pair_gate": "Keep original >=6 PDO model eligibility, but empirical primary requires all12 PDOs to be comparable. Any missing primary comparison is unknown, not passed."
+  },
+  "expression_comparison": {
+    "input": "raw UMI summed within PDO x group",
+    "method": "unchanged edgeR4.2.2 paired QL NB GLM ~PDO+group, TMM, filterByExpr(full design), robust dispersion/QL",
+    "negative_F": "existing numerical boundary: if F in [-1e-4,0) and P>=.999999 clip F to0 for ranks only; material negatives stop",
+    "effect": "edgeR logFC S-R; separate per-PDO TMM logCPM differences, paired-t95% interval, equal-PDO mean and leave-one means; do not label paired-t interval an edgeR coefficient CI"
+  },
+  "pathways": {
+    "method": "unchanged fgsea1.30.0 Multilevel; sign(logFC)*sqrt(max(F,0)); all tested genes, tie order by symbol; local frozen Hallmark2025.1; min15,max500,nPermSimple10000,eps0,nproc1,seed20261105",
+    "universes": [
+      "full",
+      "remove_input_union"
+    ],
+    "removal": "For real: original all11 union. For random: fixed other9 union plus that random pair union. Exact native union size and other9 overlap retained, so own scoring inputs are removed comparably; do not leave random scoring genes in ranks or additionally remove real paclitaxel-specific genes only from controls.",
+    "all_results": "All50 Hallmark outputs and all gene results retained for every run. No pathway winner selection. BH within each pair x universe over four views x all tested pathways; this new family is not the old six-drug pooled BH."
+  },
+  "primary_endpoint": {
+    "name": "minimum_positive_NES",
+    "definition": "minimum signed NES across both sources x both methods x E2F/G2M x both rank universes (16 values). Negative or weak single view reduces the endpoint; no best-source or best-pathway selection.",
+    "comparison": "For each control family, k=sum(T_random>=T_real), empirical tail=(k+1)/(B+1); report k/B and exact binomial95% Monte Carlo interval. This is a conditional matched-reference diagnostic, not a randomized drug experiment or exchangeability-guaranteed causal P.",
+    "multiplicity": "Two empirical comparisons form one family; report Holm adjustment and use conservative per-comparison .025 gate plus MC upper<.025 for GO.",
+    "precision": "B199 min empirical tail .005; at k=0 exact95% upper approximately .0184. If interval straddles decision region, label uncertain; no expanding B because near significance."
+  },
+  "secondary_metrics": [
+    "all16 direction-positive frequency",
+    "all16 existing/new-family-BH05 frequency separately",
+    "source/method score Spearman and tail Jaccard per PDO",
+    "gene-effect pattern correlation across sources",
+    "leading-edge gene identity, input overlap and PDO sign/count support",
+    "fixed full E2F/G2M gene-set mean paired logCPM per PDO in all four views and both universes; bootstrap95%CI equal PDO (10000 draws, seed2026110602); these are not per-PDO NES"
+  ],
+  "PDO_sensitivity": {
+    "new_actual_LOO": "For real four views only: 12 leave-one-PDO fits each using unchanged edgeR+all50Hallmark/both universes (48 fits); not the previous leave-one-mean substitute.",
+    "stability_gate": "Every real view/target/universe: at least9/12 PDO gene-set mean differences positive, mean remains positive when each PDO omitted; all48 LOO fits retain positive E2F/G2M NES. These are prospective diagnostic heuristics, not proof of replication or fixed-effect equality."
+  },
+  "matching_acceptance": {
+    "structural": "exact native arm sizes, all joint source-arm overlap patterns, n_PDO-detection-category histogram and other9 membership preserved; no duplicate mapped gene within pair",
+    "balance": "Per family and feature across draw x source x arm, median absolute mean difference/global gene SD <=.10 and95th percentile<=.25; additionally cycle_matched must meet that criterion for cycle correlation. Per-PDO arm mean detection difference median<=.03 and95th percentile<=.08.",
+    "failures": "No replacements. Failed primary outcomes count as exceedances for conservative upper-tail estimate; >5% incomplete draws, scoring identity failure, or inadequate matching => UNCERTAIN regardless of apparent significance."
+  },
+  "decision": {
+    "GO": "Adequate matching/numerics; both primary empirical tails<=.025, both MC95% uppers<.025; real PDO/LOO gate passes. Supports independently replicating a locked expression association, not drug specificity or efficacy proof.",
+    "NO_GO": "With adequate matching and completed controls, cycle_matched exceedance MC95% lower>.05 (signal commonly at least this strong), OR clear real association direction reversals under LOO/most PDOs. Merge into state association/method boundary; no gene-story chase.",
+    "UNCERTAIN": "All other cases, including insufficient precision/matching/qualification. No binary failure inferred solely from nonsignificance.",
+    "independent_PD琚桟": "Only GO: freeze signatures/direction/targets and original pipeline, then assess independent patient/study/traceable raw counts and signature-training nonoverlap before running. No GBM substitution."
+  },
+  "resources": {
+    "CPU_processes": "Scoring/preparation sequential; inferential R workers max2, one native thread each. Use1 if memory insufficient.",
+    "working_memory": "target <=1.2GiB sequential prep, <=650MiB each R worker; current host free ~1.9GiB, keep >=512MiB free, suspend launching additional workers if lower.",
+    "disk_limit_GiB": 20,
+    "wall_clock_budget_hours": 4,
+    "budget_start": "first full scoring invocation",
+    "calibration_batch": "first2 controls in each family plus real outputs; verify numerical equivalence and estimate full runtime independent of effect/P. If projected budget exceeded, keep results and report computationally incomplete/uncertain, do not silently reduce B.",
+    "resume": "existing receipts only if protocol/code/input hashes match; never duplicate running workers",
+    "stop": "Stop after frozen runs/decision; resources or invalid numerical assumptions cause explicit incomplete status, never success."
+  },
+  "reference_urls": [
+    "https://gksmyth.github.io/pubs/PermPValuesPreprint.pdf",
+    "https://bioconductor.org/packages/release/bioc/html/UCell.html",
+    "https://doi.org/10.48550/arXiv.2609.00065"
+  ],
+  "amendment": "v1.2 before any randomized score: v1.1 basic-stratum controls failed the frozen expression and some per-PDO detection balance checks. Use nearest20 within strata for BOTH families, including per-PDO detection profiles; add cycle correlation only in cycle_matched. No acceptance thresholds changed. Archive v1.1; no group/DE/pathway outcome inspected."
+}

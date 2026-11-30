@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-05T10:17:47.208518+00:00",
+  "beyondcell_commit": "30d986a3353bc8c9d7c57d25d820ef683f1656a9",
+  "beyondcell_inverse_score": false,
+  "beyondcell_signature_count": 581,
+  "beyondcell_studies": {
+    "CTRP": 274,
+    "GDSC": 82,
+    "PRISM": 225
+  },
+  "beyondcell_distinct_preferred_names": 499,
+  "beyondcell_distinct_nonempty_cid_strings": 418,
+  "RNAactDrug_local_signature_columns": 1731,
+  "RNAactDrug_zip_sha256": "af5e529b0e8630bb1548740a99245af12f9783151bd98eb0d41b5aa0e7048286",
+  "thresholds": "80/90/95% are descriptive diagnostic bins, not validated scientific acceptance criteria",
+  "coverage": "Case-sensitive exact native unique symbols. HGNC approved-axis exact counts separately reported, not silently combined. Feature-axis presence is NOT cell-level detection. Duplicate source symbols excluded. No matrices changed.",
+  "predictions_computed": false,
+  "drug_identity": "Generic-name matches annotated with author-supplied CIDs. Expected CID lookup is transcribed from the author metadata, NOT an independent PubChem verification. Verify formulation/assay provenance before pooling endpoints. Combinations and active metabolites excluded."
+}

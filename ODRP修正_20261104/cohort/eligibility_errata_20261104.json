@@ -1,0 +1,26 @@
+{
+  "status": "active_reviewed_override_of_historical_candidate_role",
+  "original_registries_preserved": true,
+  "pilot_datasets_affected": [],
+  "overrides": {
+    "GSE131640": {
+      "scope": "all 24 registered bulk sample records",
+      "old_model_type": "tumor_tissue",
+      "source_design": "benign mammary organoids; normal and BRCA1 carrier comparison",
+      "current_role": "HOLD_MODEL_CLASSIFICATION_REVIEW",
+      "target_PDO_or_tumor_tissue_candidate": false,
+      "reason": "cancer:N/A or cancer:No does not establish malignant tissue; donor cancer history and BRCA1 status do not establish specimen malignancy.",
+      "source_path": "identity/studies/sources/GSE131640.metadata.soft.txt",
+      "source_lines": [2, 5, 6],
+      "cancer_characteristic_counts": {"N/A": 14, "No_or_NO": 8, "L_DCIS": 2},
+      "technical_cause": "Our generic classifier matches characteristic field names cancer and tissue without handling negation or missingness.",
+      "sample_and_patient_keys_changed": false,
+      "expression_scientifically_released": false
+    }
+  },
+  "corrected_target_candidate_studies": 11,
+  "corrected_target_bulk_sample_records": 226,
+  "corrected_target_sc_sample_groups": 154,
+  "tumor_organoid_candidate_studies_unchanged": 10,
+  "remaining_tumor_organoid_candidate_units_reviewed": 277
+}

@@ -1,0 +1,3 @@
+"unit_id","donor","tissue","method","lineage","S_type","R_type","S_union","R_union","p_S","p_R","common_weight","mu_S","mu_R","within_type_delta","own_component","common_component","arithmetic_own_minus_common_component","composition_reportable","composition_component"
+"GSE294559_P006_normal","P006","normal","ucell_signed","absorptive",154,543,154,543,1,1,1,0.246205649835,0.211800691615097,0.0344049582199027,0.0344049582199027,0.0344049582199027,0,FALSE,
+"GSE294559_P006_normal","P006","normal","bcs","absorptive",119,596,119,596,1,1,1,0.253824228563119,0.213547134032196,0.0402770945309225,0.0402770945309225,0.0402770945309225,0,FALSE,

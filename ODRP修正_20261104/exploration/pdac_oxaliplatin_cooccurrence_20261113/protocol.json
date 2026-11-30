@@ -1,0 +1,87 @@
+{
+  "version": "1.0",
+  "stage": "frozen before calculating any new same-cell cooccurrence or gene effects",
+  "frozen_utc": "2026-11-13T07:55:20.096951+00:00",
+  "analysis_type": "post-discovery exploratory descriptive follow-up, not prospective preregistration or independent confirmation",
+  "question": "Within already studied PDAC PDOs, do three fixed non-cycle program scores occur low or high in the same cell under the existing oxaliplatin prediction groups, and what shared genes and fixed gene contributions support the contrasts?",
+  "studies": {
+    "Krieger2021_PDAC": {
+      "planned_donors": 12,
+      "planned_units": 12,
+      "assay": "scRNA UMI; prior PDAC organoids",
+      "role": "prior cohort"
+    },
+    "GSE297148": {
+      "planned_donors": 4,
+      "planned_units": 4,
+      "assay": "snRNA UMI; new PDAC organoids",
+      "role": "independent-direction cohort"
+    }
+  },
+  "identity": "Previously established IDs and mapping only; no genomic identity assay; no approved malignant-only PDAC annotation; no new cohort or units; studies remain separate.",
+  "drug": {
+    "name": "oxaliplatin",
+    "signature_id": "sig-21426",
+    "source": "CTRP",
+    "methods": [
+      "ucell_signed",
+      "bcs"
+    ],
+    "primary_method": "ucell_signed"
+  },
+  "grouping": "Reuse existing frozen q25/q75 strict-tail pred_S/pred_R labels and scores; do not rescore or relabel. Groups mean relative prediction, not measured treatment response.",
+  "programs": [
+    "EMT_program",
+    "hypoxia_program",
+    "apoptosis_program"
+  ],
+  "full_program_gene_counts": {
+    "EMT_program": 194,
+    "hypoxia_program": 190,
+    "apoptosis_program": 159
+  },
+  "primary_population": "For each unit and method reuse stored common_raw4, all-cell, sig-21426 M2 supports. The three original program records must each be eligible and have identical support indices; if not, retain reasons and mark the joint comparison HOLD. Never enlarge or reselect support to rescue a result.",
+  "support_inheritance": "Original finite score >=400, distinct scores >=4, original tail >=100 each, depth/cycle 5–95% overlap, retained tail >=100 each, original mixed-bin, rank, kappa and group residual variance rules remain as recorded in prior support; use the same indices and stored spline bases. Eligibility is not a clinical or biological validity claim.",
+  "outcome_score": "Per-cell arithmetic mean of log1p(raw UMI / per-cell total UMI * 10000) over each fixed uniquely matched program list. Reconstruct from existing sparse inputs and require matching old program columns within 1e-8; cell order and total UMI must match exactly. If fail, affected unit HOLD.",
+  "cooccurrence": {
+    "primary": "joint low: all three scores strictly below pooled-within-supported-unit 25th percentiles, same thresholds for S and R",
+    "secondary": "joint high: all three scores strictly above pooled-within-supported-unit 75th percentiles; all eight low/not-low patterns; pairwise within-group Spearman rho",
+    "quantile": "R type 7; pooled S+R supported cells per unit and method, separately for each program version",
+    "ties": "equal cutoff is not low/high; report ties and achieved marginal rates; full supported S/R denominators unchanged",
+    "zero": "record observed zero event counts; if binary event lacks variation in either group report raw counts and HOLD conditional coefficient",
+    "independence_reference": "Within each group descriptively report product of three marginal event fractions and observed minus product; this is an accounting reference, not a test or evidence of causal independence.",
+    "covariate_comparison": "On identical retained cells report raw group prevalence difference M0 and linear conditional G coefficient M2 using the inherited ns(log1p UMI,3)+ns(cycle,3) design and stored knots. Linear probability coefficient is a descriptive conditional contrast, not a causal risk difference; record percentage of predictions outside [0,1].",
+    "all_patterns": "Report all 8 binary low/not-low combinations per group and counts including zero; ties counted as not-low and separately recorded."
+  },
+  "sensitivity_program_versions": {
+    "fixed_full": "all common_raw4 genes",
+    "remove_all11": "existing user-approved common_raw4_remove_all11 list",
+    "exclusive3": "fixed full list excluding every gene present in either of the other two full noncycle lists",
+    "exclusive3_remove_all11": "intersection of exclusive3 with existing remove_all11 list"
+  },
+  "sensitivity_rules": "All reduced lists are deterministic predeclared diagnostic subsets of the original, not newly named programs. Reuse identical original M2 cells, original scores/labels and original full-cycle covariate. Recompute each version's pooled thresholds on those same cells; report list sizes and changed cutoffs. Empty/degenerate subsets are HOLD and do not imply a biological null.",
+  "gene_contributions": "Only full fixed EMT/hypoxia/apoptosis genes. For the same support and existing M2 design, estimate each gene log-normalized G coefficient by OLS without p-values. Contribution to program G coefficient is gene coefficient / fixed list size; sum must reproduce prior M2 program coefficient within 1e-8. Report every gene/donor/method, signed sums by shared-program and input-gene membership, positive/negative counts and absolute contribution concentration. No gene selection for mechanistic claims.",
+  "gene_overlap": "Output all fixed genes with their three-program memberships, membership in oxaliplatin up/down and any of the fixed 11 drug signatures, complete pairwise/triple intersections and pairwise Jaccard, including exact gene lists.",
+  "inference": "No cell-level inference; unit estimates then donor-equal summaries within each study separately. Report all donors, mean, range, positive/negative/zero, HOLD reason and actual group counts; no new P/q, confidence intervals, pooled donor sample size or confirmatory success. A near-zero sign change is descriptive instability, not a mechanism.",
+  "interpretation": "Co-low is relative to each donor/method common-support distribution, not an absolute low state or a molecular subtype. Gene overlap, shared RNA inputs, detection depth and cycle adjustments limit specificity; co-occurrence is not causal or drug specific.",
+  "input_manifest_sha256": "58ecaa591f821f3ecbe59b442b66bbc9f598caadd498ab0b2b1907bcd1461ea0",
+  "unit_manifest_sha256": "ebe1825f2ea87ae3c9a6a58b9560473674a1ef0593bcd79aaaaf934b8fd248be",
+  "source_protocol_sha256": {
+    "refinement": "e19d0418ef21d7d2b057c845d9777f32377a9254c1d74b2774311b6b2dc4c89d",
+    "independent_validation": "2f3beff8cc0a8b4b24c1358ab68429323a56c0a1ceedb14f4938fa50b75e4933"
+  },
+  "assets_sha256": {
+    "proposed_program_gene_sets.json": "73a53f9b2932945b125a6050f9a96451dc77cb0e7e28ff558f13e4b733ca1fec",
+    "drug_signatures.json": "e187d80e2bdf3b8b01c83b49ab973bddc92d24b2070b0a92eac593fc7f666df3",
+    "all11_drug_signatures.json": "d933afba67d76cff71cedd5d171c4242bf285b5d8031ce3854e9be652391add5"
+  },
+  "budget": {
+    "wall_hours": 4,
+    "workers": 1,
+    "native_threads": 1,
+    "peak_working_RAM_target_GiB": 2,
+    "task_disk_limit_GiB": 4,
+    "checkpoint": "per unit; preserve prior inputs and failures"
+  },
+  "stop": "Complete this fixed two-study/one-signature panel and deliver all rows, gene overlap, figures and checks; no new cohorts, all-gene DE/GSEA, training, mechanism claims, release/production changes, Feishu or other-chat messaging."
+}

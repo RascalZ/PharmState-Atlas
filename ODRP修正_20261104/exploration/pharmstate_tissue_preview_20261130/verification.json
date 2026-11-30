@@ -1,0 +1,137 @@
+{
+  "time_utc": "2026-11-30T09:15:58.395684+00:00",
+  "release_id": "r1-table1-20261124-s6",
+  "url": "http://127.0.0.1:4177",
+  "browser": "Google Chrome 158.0.8127.37",
+  "home_js": "/assets/index-C9v3Ue3i.js",
+  "independent_reference": "Counts regrouped from the full unfiltered catalog and every page of /api/search.",
+  "coverage": {
+    "pancreas": {
+      "registeredStudies": 3,
+      "measuredStudies": 1,
+      "records": 452,
+      "measuredRecords": 72,
+      "studies": [
+        "gse296813",
+        "gse297148",
+        "krieger"
+      ]
+    },
+    "colorectum": {
+      "registeredStudies": 3,
+      "measuredStudies": 1,
+      "records": 278,
+      "measuredRecords": 60,
+      "studies": [
+        "gse120065",
+        "gse294559",
+        "gse64392"
+      ]
+    },
+    "brain": {
+      "registeredStudies": 3,
+      "measuredStudies": 0,
+      "records": 14,
+      "measuredRecords": 0,
+      "studies": [
+        "gse141946",
+        "gse173278",
+        "gse185214"
+      ]
+    },
+    "ovary": {
+      "registeredStudies": 1,
+      "measuredStudies": 0,
+      "records": 0,
+      "measuredRecords": 0,
+      "studies": [
+        "gse202263"
+      ]
+    },
+    "pancreatobiliary": {
+      "registeredStudies": 1,
+      "measuredStudies": 0,
+      "records": 3,
+      "measuredRecords": 0,
+      "studies": [
+        "gse214295"
+      ]
+    }
+  },
+  "desktop": "All five site selectors, anatomical hotspots and organ detail images, tissue search + full CSV identity, two measured subsets, empty study, Tab + Enter, previous drug and six tool links.",
+  "enlarged_organ_browser_screenshot_sha256": {
+    "pancreas": {
+      "asset_url": "http://127.0.0.1:4177/assets/pancreas-BvARAzD6.svg",
+      "sha256": "71309183e09205191951b99a94cef9864764ea5886dee6010455af730c0694cc"
+    },
+    "colorectum": {
+      "asset_url": "http://127.0.0.1:4177/assets/colorectum-CUNkuyqP.svg",
+      "sha256": "0d2f13ab89ee5467130e62bcbe245edc1cf04a910cb6299ff240c764e05a1be1"
+    },
+    "brain": {
+      "asset_url": "http://127.0.0.1:4177/assets/brain-Cj7ghVae.svg",
+      "sha256": "65d212c1933fd281d7c85dee690a869f2de317db9ae3384d9df3cc40965a622d"
+    },
+    "ovary": {
+      "asset_url": "http://127.0.0.1:4177/assets/ovary-CjZZ1ipR.svg",
+      "sha256": "477d68fc2caf1e5b7906e02eaea7d41537c3bfc4eefd4123f9e0c2ff40e29169"
+    },
+    "pancreatobiliary": {
+      "asset_url": "http://127.0.0.1:4177/assets/pancreatobiliary-BQX18pJS.svg",
+      "sha256": "df41f46180e8c6b6262d2e9fd752a710246969c742c4ca63ba3beee48fb0651c"
+    }
+  },
+  "mobile": "390 px, real touch emulation; first tap selects, separate action navigates.",
+  "theme_and_motion": "Dark and reduced motion; checked at 320, 600, 768, 1024 and 1440 CSS px.",
+  "screenshots": [
+    {
+      "file": "homepage-pancreas.png",
+      "css_crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 1063
+      },
+      "sha256": "de4d647762164874ea5b80291df9d8ebfb8f4f7136fd7a540d038e3241e1cd87"
+    },
+    {
+      "file": "pancreas-detail.png",
+      "css_crop": {
+        "x": 72,
+        "y": 334,
+        "width": 1136,
+        "height": 399
+      },
+      "sha256": "a70f0d0dfbde4bb358ce51075c08d1b5546d24c3dd5936cf099f1db4a8551ee7"
+    },
+    {
+      "file": "mobile-colorectum.png",
+      "css_crop": {
+        "x": 18,
+        "y": 311,
+        "width": 354,
+        "height": 696
+      },
+      "sha256": "31c072317abcc7be4070d6ceb68d24237dcac1d95f96f0550a1ac1c5a8d094ff"
+    }
+  ],
+  "recording": {
+    "file": "tissue-hover.gif",
+    "css_crop": {
+      "x": 39,
+      "y": 317,
+      "width": 1082,
+      "height": 393
+    },
+    "hover_sequence": [
+      "pancreas",
+      "colorectum",
+      "brain",
+      "pancreas"
+    ],
+    "duration_ms": 7080,
+    "capture": "Unmodified Chrome screenshot frames; mouse hover",
+    "sha256": "cf07b5160fc74999e6ff9dba41c467080cbdf3a82a23ae0cfee8cb631e790f97"
+  },
+  "runtime_errors": []
+}

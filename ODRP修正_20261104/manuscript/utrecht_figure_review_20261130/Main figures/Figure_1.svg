@@ -1,0 +1,267 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ns1="http://www.inkscape.org/namespaces/inkscape" xmlns:ns2="http://ns.adobe.com/AdobeIllustrator/10.0/" width="180mm" height="109.54mm" viewBox="0 0 1170 712" version="1.1" font-family="Arial, Helvetica, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <title>Study workflow for patient-derived cultures</title>
+  <desc>Eleven public studies were assessed. Two scoring algorithms were compared. Blue follows irinotecan cell-cycle scores to an independent drug response cohort. Vermilion follows the oxaliplatin triple-low state to measurements in the Krieger pilot.</desc>
+  <g id="paper" ns1:groupmode="layer" ns1:label="Paper and structure" ns2:layer="yes">
+    <title>Paper and structure</title>
+    <rect x="0" y="88" width="1170" height="584" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1" />
+    <text x="32" y="127" fill="#173248" font-size="24" font-weight="700" text-anchor="start">Cohorts and scoring</text>
+    <text x="373" y="127" fill="#173248" font-size="24" font-weight="700" text-anchor="start">Cell states within cultures</text>
+    <text x="775" y="127" fill="#173248" font-size="24" font-weight="700" text-anchor="start">Measured drug response</text>
+    <rect x="365" y="151" width="773" height="225" rx="4" fill="#EFF7FC" stroke="none" stroke-width="1" />
+    <rect x="365" y="394" width="773" height="225" rx="4" fill="#FFF5EB" stroke="none" stroke-width="1" />
+    <rect x="31" y="151" width="289" height="225" rx="4" fill="#F0F7F5" stroke="none" stroke-width="1" />
+    <rect x="31" y="394" width="289" height="225" rx="4" fill="#F2F6F6" stroke="none" stroke-width="1" />
+  </g>
+  <g id="workflow" ns1:groupmode="layer" ns1:label="Workflow arrows" ns2:layer="yes">
+    <title>Workflow arrows</title>
+    <path d="M175 376 V390" fill="none" stroke="#167C76" stroke-width="2" />
+    <path d="M171 385 L175 390 L179 385" fill="none" stroke="#167C76" stroke-width="2" />
+    <path d="M320 519 H341 V275 H359 M341 519 H359" fill="none" stroke="#67838B" stroke-width="2.3" />
+    <path d="M352 270 L359 275 L352 280" fill="none" stroke="#67838B" stroke-width="2.4" />
+    <path d="M352 514 L359 519 L352 524" fill="none" stroke="#67838B" stroke-width="2.4" />
+    <ellipse cx="341" cy="519" rx="3.2" ry="3.2" fill="#67838B" stroke="none" stroke-width="1" />
+    <ellipse cx="751" cy="275" rx="15" ry="15" fill="#D4EAF7" stroke="none" stroke-width="1" />
+    <path d="M744 275 h13 m-5 -5 l5 5 -5 5" fill="none" stroke="#0072B2" stroke-width="2.1" />
+    <ellipse cx="751" cy="518" rx="15" ry="15" fill="#F9E1CE" stroke="none" stroke-width="1" />
+    <path d="M744 518 h13 m-5 -5 l5 5 -5 5" fill="none" stroke="#943E09" stroke-width="2.1" />
+  </g>
+  <g id="studies" ns1:groupmode="layer" ns1:label="Public studies and molecular readouts" ns2:layer="yes">
+    <title>Public studies and molecular readouts</title>
+    <g id="cultured-organoids" transform="translate(51 175) scale(0.94)">
+      <path d="M1 42 C3 22 111 22 115 42 L114 54 C108 73 13 75 2 55 Z" fill="#C6E5E5" stroke="#548A92" stroke-width="1.8" />
+      <ellipse cx="58" cy="42" rx="56.5" ry="16.5" fill="#E8F6F4" stroke="#548A92" stroke-width="1.8" />
+      <path d="M5 48 Q53 67 110 48" fill="none" stroke="#8CB9B9" stroke-width="1.5" />
+      <g id="epithelial-organoid-1" transform="translate(50 28) scale(26)">
+        <path d="M1.0603 -0.2087 Q1.1937 0.0228 0.9804 0.2326 L0.4121 0.0978 Q0.4014 0.0077 0.3615 -0.0711 Z" fill="#BCE7D9" stroke="#167C76" stroke-width="0.028" />
+        <ellipse cx="0.7460732313531114" cy="0.014223616330311408" rx="0.066" ry="0.115" fill="#3E938B" stroke="none" stroke-width="1" transform="rotate(89.84615384615384 0.7460732313531114 0.014223616330311408)" />
+        <path d="M0.9804 0.2326 Q0.9642 0.4690 0.7164 0.5834 L0.3071 0.2501 Q0.3794 0.1846 0.4121 0.0978 Z" fill="#A4DFD3" stroke="#167C76" stroke-width="0.028" />
+        <ellipse cx="0.6026211339864737" cy="0.2931483216549571" rx="0.066" ry="0.115" fill="#3E938B" stroke="none" stroke-width="1" transform="rotate(117.53846153846155 0.6026211339864737 0.2931483216549571)" />
+        <path d="M0.7164 0.5834 Q0.5947 0.7944 0.3159 0.7837 L0.1204 0.2986 Q0.2140 0.2859 0.3071 0.2501 Z" fill="#8FCFC3" stroke="#167C76" stroke-width="0.028" />
+        <ellipse cx="0.37166411973928254" cy="0.4965036511659625" rx="0.066" ry="0.115" fill="#3E938B" stroke="none" stroke-width="1" transform="rotate(145.23076923076923 0.37166411973928254 0.4965036511659625)" />
+        <path d="M0.3159 0.7837 Q0.1052 0.9304 -0.1424 0.8733 L-0.0503 0.3087 Q0.0343 0.3032 0.1204 0.2986 Z" fill="#C8ECDF" stroke="#167C76" stroke-width="0.028" />
+        <ellipse cx="0.06574927363268966" cy="0.5815251076666411" rx="0.066" ry="0.115" fill="#3E938B" stroke="none" stroke-width="1" transform="rotate(172.9230769230769 0.06574927363268966 0.5815251076666411)" />
+        <path d="M-0.1424 0.8733 Q-0.4516 0.9832 -0.6453 0.7858 L-0.2410 0.2934 Q-0.1426 0.3104 -0.0503 0.3087 Z" fill="#A9DDD0" stroke="#167C76" stroke-width="0.028" />
+        <ellipse cx="-0.2822698996869077" cy="0.6144869442325902" rx="0.066" ry="0.115" fill="#3E938B" stroke="none" stroke-width="1" transform="rotate(200.6153846153846 -0.2822698996869077 0.6144869442325902)" />
+        <path d="M-0.6453 0.7858 Q-0.8959 0.6685 -0.8605 0.3768 L-0.3857 0.1689 Q-0.3291 0.2456 -0.2410 0.2934 Z" fill="#BCE7D9" stroke="#167C76" stroke-width="0.028" />
+        <ellipse cx="-0.5599208062118226" cy="0.41782694381032054" rx="0.066" ry="0.115" fill="#3E938B" stroke="none" stroke-width="1" transform="rotate(228.30769230769232 -0.5599208062118226 0.41782694381032054)" />
+        <path d="M-0.8605 0.3768 Q-0.9985 0.1965 -0.9337 -0.0178 L-0.3784 -0.0072 Q-0.3997 0.0786 -0.3857 0.1689 Z" fill="#A4DFD3" stroke="#167C76" stroke-width="0.028" />
+        <ellipse cx="-0.6240432845067084" cy="0.12280241448992849" rx="0.066" ry="0.115" fill="#3E938B" stroke="none" stroke-width="1" transform="rotate(256.0 -0.6240432845067084 0.12280241448992849)" />
+        <path d="M-0.9337 -0.0178 Q-1.0647 -0.2526 -0.8895 -0.4327 L-0.3032 -0.1475 Q-0.3410 -0.0809 -0.3784 -0.0072 Z" fill="#8FCFC3" stroke="#167C76" stroke-width="0.028" />
+        <ellipse cx="-0.6654660787967325" cy="-0.1578697991771137" rx="0.066" ry="0.115" fill="#3E938B" stroke="none" stroke-width="1" transform="rotate(283.6923076923077 -0.6654660787967325 -0.1578697991771137)" />
+        <path d="M-0.8895 -0.4327 Q-0.8417 -0.6854 -0.5693 -0.7605 L-0.2151 -0.2874 Q-0.2654 -0.2161 -0.3032 -0.1475 Z" fill="#C8ECDF" stroke="#167C76" stroke-width="0.028" />
+        <ellipse cx="-0.5260608778190351" cy="-0.42837428398260585" rx="0.066" ry="0.115" fill="#3E938B" stroke="none" stroke-width="1" transform="rotate(311.38461538461536 -0.5260608778190351 -0.42837428398260585)" />
+        <path d="M-0.5693 -0.7605 Q-0.3950 -0.9801 -0.1041 -0.9206 L-0.0429 -0.3799 Q-0.1404 -0.3483 -0.2151 -0.2874 Z" fill="#A9DDD0" stroke="#167C76" stroke-width="0.028" />
+        <ellipse cx="-0.24687822913705523" cy="-0.6125465565565599" rx="0.066" ry="0.115" fill="#3E938B" stroke="none" stroke-width="1" transform="rotate(339.0769230769231 -0.24687822913705523 -0.6125465565565599)" />
+        <path d="M-0.1041 -0.9206 Q0.1586 -0.9731 0.3463 -0.7539 L0.1497 -0.3260 Q0.0604 -0.3707 -0.0429 -0.3799 Z" fill="#BCE7D9" stroke="#167C76" stroke-width="0.028" />
+        <ellipse cx="0.0991549726834609" cy="-0.6082120937841994" rx="0.066" ry="0.115" fill="#3E938B" stroke="none" stroke-width="1" transform="rotate(366.7692307692308 0.0991549726834609 -0.6082120937841994)" />
+        <path d="M0.3463 -0.7539 Q0.5893 -0.7176 0.7255 -0.5414 L0.2658 -0.1984 Q0.2159 -0.2629 0.1497 -0.3260 Z" fill="#A4DFD3" stroke="#167C76" stroke-width="0.028" />
+        <ellipse cx="0.3683166063996797" cy="-0.44846928753938" rx="0.066" ry="0.115" fill="#3E938B" stroke="none" stroke-width="1" transform="rotate(394.46153846153845 0.3683166063996797 -0.44846928753938)" />
+        <path d="M0.7255 -0.5414 Q1.0417 -0.4561 1.0603 -0.2087 L0.3615 -0.0711 Q0.3127 -0.1369 0.2658 -0.1984 Z" fill="#8FCFC3" stroke="#167C76" stroke-width="0.028" />
+        <ellipse cx="0.6510598383635637" cy="-0.2850449783108511" rx="0.066" ry="0.115" fill="#3E938B" stroke="none" stroke-width="1" transform="rotate(422.15384615384613 0.6510598383635637 -0.2850449783108511)" />
+        <ellipse cx="-0.02" cy="0" rx="0.28" ry="0.23" fill="#F1FBF7" stroke="none" stroke-width="1" />
+      </g>
+      <g id="epithelial-organoid-2" transform="translate(85 37) scale(12)">
+        <path d="M1.0603 -0.2087 Q1.1593 0.1324 0.8751 0.3991 L0.3853 0.1757 Q0.4109 0.0469 0.3615 -0.0711 Z" fill="#BCE7D9" stroke="#167C76" stroke-width="0.028" />
+        <ellipse cx="0.7245597379612525" cy="0.08275402494525337" rx="0.066" ry="0.115" fill="#3E938B" stroke="none" stroke-width="1" transform="rotate(96.0 0.7245597379612525 0.08275402494525337)" />
+        <path d="M0.8751 0.3991 Q0.7385 0.7066 0.3647 0.7709 L0.1405 0.2970 Q0.2772 0.2653 0.3853 0.1757 Z" fill="#A4DFD3" stroke="#167C76" stroke-width="0.028" />
+        <ellipse cx="0.4615600528588707" cy="0.44163118940343016" rx="0.066" ry="0.115" fill="#3E938B" stroke="none" stroke-width="1" transform="rotate(136.0 0.4615600528588707 0.44163118940343016)" />
+        <path d="M0.3647 0.7709 Q0.0487 0.9416 -0.3149 0.8846 L-0.1108 0.3111 Q0.0157 0.3042 0.1405 0.2970 Z" fill="#8FCFC3" stroke="#167C76" stroke-width="0.028" />
+        <ellipse cx="0.030428238951235198" cy="0.5885224929495405" rx="0.066" ry="0.115" fill="#3E938B" stroke="none" stroke-width="1" transform="rotate(176.0 0.030428238951235198 0.5885224929495405)" />
+        <path d="M-0.3149 0.8846 Q-0.7479 0.8610 -0.8418 0.4739 L-0.3655 0.2058 Q-0.2517 0.2897 -0.1108 0.3111 Z" fill="#C8ECDF" stroke="#167C76" stroke-width="0.028" />
+        <ellipse cx="-0.46743775912203683" cy="0.5381159326137684" rx="0.066" ry="0.115" fill="#3E938B" stroke="none" stroke-width="1" transform="rotate(216.0 -0.46743775912203683 0.5381159326137684)" />
+        <path d="M-0.8418 0.4739 Q-0.9985 0.1965 -0.9483 -0.1083 L-0.3626 -0.0414 Q-0.3997 0.0786 -0.3655 0.2058 Z" fill="#A9DDD0" stroke="#167C76" stroke-width="0.028" />
+        <ellipse cx="-0.6240432845067082" cy="0.12280241448992872" rx="0.066" ry="0.115" fill="#3E938B" stroke="none" stroke-width="1" transform="rotate(256.0 -0.6240432845067082 0.12280241448992872)" />
+        <path d="M-0.9483 -0.1083 Q-1.0087 -0.4600 -0.6945 -0.6645 L-0.2508 -0.2400 Q-0.3073 -0.1401 -0.3626 -0.0414 Z" fill="#BCE7D9" stroke="#167C76" stroke-width="0.028" />
+        <ellipse cx="-0.6304257281189137" cy="-0.28750556325559606" rx="0.066" ry="0.115" fill="#3E938B" stroke="none" stroke-width="1" transform="rotate(296.0 -0.6304257281189137 -0.28750556325559606)" />
+        <path d="M-0.6945 -0.6645 Q-0.4525 -0.9564 -0.0474 -0.9174 L-0.0197 -0.3814 Q-0.1593 -0.3366 -0.2508 -0.2400 Z" fill="#A4DFD3" stroke="#167C76" stroke-width="0.028" />
+        <ellipse cx="-0.28282065833434183" cy="-0.5977518974276675" rx="0.066" ry="0.115" fill="#3E938B" stroke="none" stroke-width="1" transform="rotate(336.0 -0.28282065833434183 -0.5977518974276675)" />
+        <path d="M-0.0474 -0.9174 Q0.3169 -0.8903 0.5468 -0.6295 L0.2220 -0.2556 Q0.1224 -0.3439 -0.0197 -0.3814 Z" fill="#8FCFC3" stroke="#167C76" stroke-width="0.028" />
+        <ellipse cx="0.19808351157718365" cy="-0.556407609786921" rx="0.066" ry="0.115" fill="#3E938B" stroke="none" stroke-width="1" transform="rotate(376.0 0.19808351157718365 -0.556407609786921)" />
+        <path d="M0.5468 -0.6295 Q0.9442 -0.5315 1.0603 -0.2087 L0.3615 -0.0711 Q0.2915 -0.1641 0.2220 -0.2556 Z" fill="#C8ECDF" stroke="#167C76" stroke-width="0.028" />
+        <ellipse cx="0.5900958887334591" cy="-0.3321609839317358" rx="0.066" ry="0.115" fill="#3E938B" stroke="none" stroke-width="1" transform="rotate(416.0 0.5900958887334591 -0.3321609839317358)" />
+        <ellipse cx="-0.02" cy="0" rx="0.28" ry="0.23" fill="#F1FBF7" stroke="none" stroke-width="1" />
+      </g>
+      <path d="M12 57 q12 5 27 6" fill="none" stroke="#FFFFFF" stroke-width="1.8" />
+    </g>
+    <text x="175" y="211" fill="#167C76" font-size="48" font-weight="700" text-anchor="start">11</text>
+    <text x="177" y="238" fill="#173248" font-size="16.5" font-weight="700" text-anchor="start">public studies</text>
+    <text x="49" y="263" fill="#173248" font-size="15.4" font-weight="400" text-anchor="start">Pancreatobiliary, CRC, GBM, ovarian</text>
+    <text x="49" y="285" fill="#415C6A" font-size="13.6" font-weight="400" text-anchor="start">Paired tumor and adjacent normal cultures</text>
+    <g id="rna-strand-glyph" transform="translate(52 308) scale(1)">
+      <path d="M0 7 C6 -7 10 15 17 0 S27 15 34 0" fill="none" stroke="#167C76" stroke-width="2.8" />
+      <path d="M5 4 l-2 -5" fill="none" stroke="#167C76" stroke-width="1.5" />
+      <path d="M11 5 l-2 -5" fill="none" stroke="#167C76" stroke-width="1.5" />
+      <path d="M19 1 l-2 -5" fill="none" stroke="#167C76" stroke-width="1.5" />
+      <path d="M26 5 l-2 -5" fill="none" stroke="#167C76" stroke-width="1.5" />
+    </g>
+    <g id="multiome-nucleus-glyph" transform="translate(149 302) scale(1)">
+      <ellipse cx="16" cy="8" rx="15" ry="11" fill="#DDF4EF" stroke="#167C76" stroke-width="1.5" />
+      <path d="M5 10 q4 -9 8 -1 t8 -3 m-7 8 q4 -8 9 -5" fill="none" stroke="#167C76" stroke-width="1.6" />
+      <ellipse cx="8" cy="4" rx="1.4" ry="1.4" fill="#167C76" stroke="none" stroke-width="1" />
+      <ellipse cx="22" cy="4" rx="1.4" ry="1.4" fill="#167C76" stroke="none" stroke-width="1" />
+      <ellipse cx="24" cy="11" rx="1.4" ry="1.4" fill="#167C76" stroke="none" stroke-width="1" />
+    </g>
+    <g id="bulk-array-glyph" transform="translate(246 300) scale(1)">
+      <rect x="0" y="0" width="26" height="19" rx="2" fill="#E1F4EE" stroke="#167C76" stroke-width="1.5" />
+      <rect x="4" y="3.5" width="2.7" height="2.3" rx="0" fill="#167C76" stroke="none" stroke-width="1" />
+      <rect x="4" y="7.7" width="2.7" height="2.3" rx="0" fill="#499E92" stroke="none" stroke-width="1" />
+      <rect x="4" y="11.9" width="2.7" height="2.3" rx="0" fill="#83C4B8" stroke="none" stroke-width="1" />
+      <rect x="9" y="3.5" width="2.7" height="2.3" rx="0" fill="#83C4B8" stroke="none" stroke-width="1" />
+      <rect x="9" y="7.7" width="2.7" height="2.3" rx="0" fill="#167C76" stroke="none" stroke-width="1" />
+      <rect x="9" y="11.9" width="2.7" height="2.3" rx="0" fill="#499E92" stroke="none" stroke-width="1" />
+      <rect x="14" y="3.5" width="2.7" height="2.3" rx="0" fill="#499E92" stroke="none" stroke-width="1" />
+      <rect x="14" y="7.7" width="2.7" height="2.3" rx="0" fill="#83C4B8" stroke="none" stroke-width="1" />
+      <rect x="14" y="11.9" width="2.7" height="2.3" rx="0" fill="#167C76" stroke="none" stroke-width="1" />
+      <rect x="19" y="3.5" width="2.7" height="2.3" rx="0" fill="#167C76" stroke="none" stroke-width="1" />
+      <rect x="19" y="7.7" width="2.7" height="2.3" rx="0" fill="#499E92" stroke="none" stroke-width="1" />
+      <rect x="19" y="11.9" width="2.7" height="2.3" rx="0" fill="#83C4B8" stroke="none" stroke-width="1" />
+    </g>
+    <text x="72" y="342" fill="#173248" font-size="12.7" font-weight="700" text-anchor="middle">sc/snRNA-seq</text>
+    <text x="165" y="342" fill="#173248" font-size="12.7" font-weight="700" text-anchor="middle">RNA + ATAC</text>
+    <text x="260" y="342" fill="#173248" font-size="12.7" font-weight="700" text-anchor="middle">Microarray</text>
+  </g>
+  <g id="signatures" transform="translate(0 -23)" ns1:groupmode="layer" ns1:label="Signature sources and scoring methods" ns2:layer="yes">
+    <title>Signature sources and scoring methods</title>
+    <text x="49" y="451" fill="#173248" font-size="24" font-weight="700" text-anchor="start">Signature scoring</text>
+    <g id="source-signature-sheets" transform="translate(48 474) scale(0.87)">
+      <rect x="17" y="-4" width="54" height="55" rx="4" fill="#D4ECE8" stroke="#699B97" stroke-width="1.5" />
+      <rect x="9" y="2" width="54" height="55" rx="4" fill="#E2F3EF" stroke="#60958F" stroke-width="1.5" />
+      <rect x="1" y="9" width="54" height="55" rx="4" fill="#FFFFFF" stroke="#167C76" stroke-width="1.8" />
+      <path d="M8 17 H46" fill="none" stroke="#BAD5CF" stroke-width="2" />
+      <rect x="9" y="23" width="5" height="4" rx="1" fill="#167C76" stroke="none" stroke-width="1" />
+      <rect x="19" y="23" width="20" height="4" rx="1" fill="#448D86" stroke="none" stroke-width="1" />
+      <rect x="9" y="30" width="5" height="4" rx="1" fill="#167C76" stroke="none" stroke-width="1" />
+      <rect x="19" y="30" width="12" height="4" rx="1" fill="#448D86" stroke="none" stroke-width="1" />
+      <rect x="9" y="37" width="5" height="4" rx="1" fill="#167C76" stroke="none" stroke-width="1" />
+      <rect x="19" y="37" width="22" height="4" rx="1" fill="#448D86" stroke="none" stroke-width="1" />
+      <rect x="9" y="44" width="5" height="4" rx="1" fill="#91C9CA" stroke="none" stroke-width="1" />
+      <rect x="19" y="44" width="16" height="4" rx="1" fill="#9DC3BF" stroke="none" stroke-width="1" />
+      <rect x="9" y="51" width="5" height="4" rx="1" fill="#91C9CA" stroke="none" stroke-width="1" />
+      <rect x="19" y="51" width="9" height="4" rx="1" fill="#9DC3BF" stroke="none" stroke-width="1" />
+    </g>
+    <text x="127" y="490" fill="#173248" font-size="24" font-weight="700" text-anchor="start">6 drugs</text>
+    <text x="127" y="518" fill="#173248" font-size="23" font-weight="700" text-anchor="start">11 signatures</text>
+    <text x="49" y="562" fill="#415C6A" font-size="18.2" font-weight="400" text-anchor="start">CTRP · GDSC · PRISM</text>
+    <path d="M50 578 h251" fill="none" stroke="#C3D5D2" stroke-width="1" />
+    <text x="49" y="605" fill="#167C76" font-size="22" font-weight="700" text-anchor="start">UCell and Beyondcell</text>
+  </g>
+  <g id="irinotecan-state" ns1:groupmode="layer" ns1:label="Irinotecan cell state" ns2:layer="yes">
+    <title>Irinotecan cell state</title>
+    <text x="389" y="189" fill="#005987" font-size="27" font-weight="700" text-anchor="start">Irinotecan</text>
+    <g id="cell-division-and-cycle" transform="translate(431 257) scale(0.9)">
+      <path d="M-38 -3 A39 39 0 0 1 22 -33" fill="none" stroke="#0072B2" stroke-width="4.4" />
+      <path d="M17 -41 l9 11 -15 0" fill="none" stroke="#0072B2" stroke-width="3.8" />
+      <path d="M38 2 A39 39 0 0 1 -23 32" fill="none" stroke="#58A6CF" stroke-width="4.4" />
+      <path d="M-18 40 l-10 -10 15 -1" fill="none" stroke="#58A6CF" stroke-width="3.8" />
+      <path d="M-24 -8 C-20 -22 -5 -24 3 -14 C8 -9 13 -11 20 -5 C31 6 23 21 10 20 C2 20 -2 13 -7 12 C-21 15 -30 5 -24 -8 Z" fill="#D5EAF6" stroke="#005987" stroke-width="2.2" />
+      <ellipse cx="-11" cy="-5" rx="7.1" ry="8.6" fill="#71BADC" stroke="#0072B2" stroke-width="1.5" transform="rotate(-28 -11 -5)" />
+      <ellipse cx="12" cy="6" rx="7.2" ry="8.2" fill="#71BADC" stroke="#0072B2" stroke-width="1.5" transform="rotate(-28 12 6)" />
+      <path d="M4 -8 Q-1 -2 -3 8" fill="none" stroke="#539DC1" stroke-width="1.4" />
+    </g>
+    <text x="492" y="267" fill="#005987" font-size="47" font-weight="700" text-anchor="start">34/35</text>
+    <text x="494" y="291" fill="#415C6A" font-size="16.3" font-weight="400" text-anchor="start">within-study donor contrasts</text>
+    <text x="390" y="326" fill="#173248" font-size="17" font-weight="700" text-anchor="start">Higher cell-cycle gene expression</text>
+    <text x="390" y="353" fill="#415C6A" font-size="12.7" font-weight="400" text-anchor="start">Both RNA and E2F motif accessibility higher in 7/9 donors</text>
+  </g>
+  <g id="utrecht" ns1:groupmode="layer" ns1:label="Utrecht donor-held-out prediction" ns2:layer="yes">
+    <title>Utrecht donor-held-out prediction</title>
+    <text x="776" y="189" fill="#005987" font-size="26" font-weight="700" text-anchor="start">Utrecht</text>
+    <text x="776" y="214" fill="#415C6A" font-size="17" font-weight="400" text-anchor="start">Independent cohort · 18 donors</text>
+    <g id="microplate" transform="translate(1051 168) scale(0.81)">
+      <path d="M0 5 L7 0 H65 L69 5 V38 L64 43 H2 L0 41 Z" fill="#CCE3ED" stroke="#457B96" stroke-width="1.7" />
+      <path d="M0 5 L6 1 H64 L68 4 V34 L63 39 H1 Z" fill="#EFF7FB" stroke="#457B96" stroke-width="1.5" />
+      <ellipse cx="9" cy="9.0" rx="3.2" ry="2.45" fill="#BAD9E7" stroke="#6999AF" stroke-width="0.65" />
+      <ellipse cx="9" cy="16.3" rx="3.2" ry="2.45" fill="#74AAC4" stroke="#6999AF" stroke-width="0.65" />
+      <ellipse cx="9" cy="23.6" rx="3.2" ry="2.45" fill="#74AAC4" stroke="#6999AF" stroke-width="0.65" />
+      <ellipse cx="9" cy="30.9" rx="3.2" ry="2.45" fill="#BAD9E7" stroke="#6999AF" stroke-width="0.65" />
+      <ellipse cx="19" cy="9.0" rx="3.2" ry="2.45" fill="#74AAC4" stroke="#6999AF" stroke-width="0.65" />
+      <ellipse cx="19" cy="16.3" rx="3.2" ry="2.45" fill="#74AAC4" stroke="#6999AF" stroke-width="0.65" />
+      <ellipse cx="19" cy="23.6" rx="3.2" ry="2.45" fill="#BAD9E7" stroke="#6999AF" stroke-width="0.65" />
+      <ellipse cx="19" cy="30.9" rx="3.2" ry="2.45" fill="#74AAC4" stroke="#6999AF" stroke-width="0.65" />
+      <ellipse cx="29" cy="9.0" rx="3.2" ry="2.45" fill="#74AAC4" stroke="#6999AF" stroke-width="0.65" />
+      <ellipse cx="29" cy="16.3" rx="3.2" ry="2.45" fill="#BAD9E7" stroke="#6999AF" stroke-width="0.65" />
+      <ellipse cx="29" cy="23.6" rx="3.2" ry="2.45" fill="#74AAC4" stroke="#6999AF" stroke-width="0.65" />
+      <ellipse cx="29" cy="30.9" rx="3.2" ry="2.45" fill="#74AAC4" stroke="#6999AF" stroke-width="0.65" />
+      <ellipse cx="39" cy="9.0" rx="3.2" ry="2.45" fill="#BAD9E7" stroke="#6999AF" stroke-width="0.65" />
+      <ellipse cx="39" cy="16.3" rx="3.2" ry="2.45" fill="#74AAC4" stroke="#6999AF" stroke-width="0.65" />
+      <ellipse cx="39" cy="23.6" rx="3.2" ry="2.45" fill="#74AAC4" stroke="#6999AF" stroke-width="0.65" />
+      <ellipse cx="39" cy="30.9" rx="3.2" ry="2.45" fill="#BAD9E7" stroke="#6999AF" stroke-width="0.65" />
+      <ellipse cx="49" cy="9.0" rx="3.2" ry="2.45" fill="#74AAC4" stroke="#6999AF" stroke-width="0.65" />
+      <ellipse cx="49" cy="16.3" rx="3.2" ry="2.45" fill="#74AAC4" stroke="#6999AF" stroke-width="0.65" />
+      <ellipse cx="49" cy="23.6" rx="3.2" ry="2.45" fill="#BAD9E7" stroke="#6999AF" stroke-width="0.65" />
+      <ellipse cx="49" cy="30.9" rx="3.2" ry="2.45" fill="#74AAC4" stroke="#6999AF" stroke-width="0.65" />
+      <ellipse cx="59" cy="9.0" rx="3.2" ry="2.45" fill="#74AAC4" stroke="#6999AF" stroke-width="0.65" />
+      <ellipse cx="59" cy="16.3" rx="3.2" ry="2.45" fill="#BAD9E7" stroke="#6999AF" stroke-width="0.65" />
+      <ellipse cx="59" cy="23.6" rx="3.2" ry="2.45" fill="#74AAC4" stroke="#6999AF" stroke-width="0.65" />
+      <ellipse cx="59" cy="30.9" rx="3.2" ry="2.45" fill="#74AAC4" stroke="#6999AF" stroke-width="0.65" />
+    </g>
+    <text x="778" y="274" fill="#173248" font-size="39" font-weight="700" text-anchor="start">0.104</text>
+    <path d="M896 261 H924 M917 254 L924 261 L917 268" fill="none" stroke="#0072B2" stroke-width="2.4" />
+    <text x="944" y="274" fill="#005987" font-size="39" font-weight="700" text-anchor="start">0.113</text>
+    <text x="780" y="299" fill="#415C6A" font-size="16.6" font-weight="400" text-anchor="start">Cycle only</text>
+    <text x="945" y="299" fill="#415C6A" font-size="16.6" font-weight="400" text-anchor="start">Cycle + signature</text>
+    <text x="776" y="337" fill="#173248" font-size="18" font-weight="700" text-anchor="start">Held-out error for 6-day viability AUC</text>
+  </g>
+  <g id="oxaliplatin-state" transform="translate(0 -23)" ns1:groupmode="layer" ns1:label="Oxaliplatin cell state" ns2:layer="yes">
+    <title>Oxaliplatin cell state</title>
+    <text x="389" y="455" fill="#943E09" font-size="27" font-weight="700" text-anchor="start">Oxaliplatin</text>
+    <g id="mesenchymal-spindle" transform="translate(438 511) scale(1)">
+      <path d="M-31 16 Q-21 9 -17 -1 Q-11 -17 5 -10 Q12 -4 28 -13 Q18 -2 15 4 Q8 18 -6 10 Q-11 6 -31 16 Z" fill="#F5C7A2" stroke="#943E09" stroke-width="1.8" />
+      <ellipse cx="-1" cy="0" rx="8" ry="3.7" fill="#D57A43" stroke="none" stroke-width="1" transform="rotate(-18 -1 0)" />
+      <path d="M-19 6 Q-13 -4 -8 -4 M9 8 l6 -9" fill="none" stroke="#CF885B" stroke-width="1.3" />
+    </g>
+    <g id="oxygen-molecule" transform="translate(561 512) scale(1)">
+      <path d="M-10 5 L8 -5 M-8 10 L11 -1" fill="none" stroke="#943E09" stroke-width="2" />
+      <ellipse cx="-14" cy="9" rx="10" ry="10" fill="#FFDBB8" stroke="#943E09" stroke-width="1.8" />
+      <ellipse cx="13" cy="-7" rx="13" ry="13" fill="#F5B482" stroke="#943E09" stroke-width="1.8" />
+      <path d="M8 -12 q4 -4 8 -1 M-18 6 q2 -2 4 -2" fill="none" stroke="#FFFFFF" stroke-width="2" />
+    </g>
+    <g id="apoptotic-cell" transform="translate(671 512) scale(1)">
+      <path d="M-15 -13 C-6 -23 3 -14 6 -12 Q14 -12 15 0 Q22 8 10 15 Q3 14 -1 17 Q-12 21 -16 10 Q-25 2 -15 -6 Z" fill="#F9CAA8" stroke="#943E09" stroke-width="1.8" />
+      <path d="M-10 -3 q4 -6 8 -1 l-4 6 q-6 1 -4 -5Z M3 4 q5 -5 7 0 q0 6 -6 7Z" fill="#CC7445" stroke="none" stroke-width="2" />
+      <ellipse cx="20" cy="-12" rx="3.8" ry="3.8" fill="#E5A276" stroke="#943E09" stroke-width="1" />
+      <ellipse cx="-19" cy="17" rx="2.7" ry="2.7" fill="#E5A276" stroke="#943E09" stroke-width="1" />
+    </g>
+    <text x="439" y="556" fill="#415C6A" font-size="15.3" font-weight="400" text-anchor="middle">Mesenchymal-like</text>
+    <text x="557" y="556" fill="#415C6A" font-size="15.3" font-weight="400" text-anchor="middle">Hypoxia</text>
+    <text x="671" y="556" fill="#415C6A" font-size="15.3" font-weight="400" text-anchor="middle">Apoptosis</text>
+    <text x="390" y="594" fill="#173248" font-size="16.1" font-weight="700" text-anchor="start">More high-score cells below all 3 cutoffs</text>
+    <text x="390" y="619" fill="#415C6A" font-size="16" font-weight="400" text-anchor="start">Krieger and HCMI pancreatic cultures</text>
+  </g>
+  <g id="krieger" transform="translate(0 -23)" ns1:groupmode="layer" ns1:label="Krieger pilot drug response" ns2:layer="yes">
+    <title>Krieger pilot drug response</title>
+    <text x="776" y="455" fill="#943E09" font-size="26" font-weight="700" text-anchor="start">Krieger</text>
+    <text x="776" y="480" fill="#415C6A" font-size="17" font-weight="400" text-anchor="start">Pilot cohort, 11 matched lines</text>
+    <g id="observed-correlation-intervals" transform="translate(0 0) scale(1)">
+      <path d="M892.0 494 V561" fill="none" stroke="#C79270" stroke-width="1.3" stroke-dasharray="3 3" />
+      <path d="M852.667 505 H923.686 M852.667 502 v6 M923.686 502 v6" fill="none" stroke="#D55E00" stroke-width="2" />
+      <ellipse cx="884.4909090909091" cy="505" rx="3.9" ry="3.9" fill="#943E09" stroke="none" stroke-width="1" />
+      <path d="M855.056 520 H928.630 M855.056 517 v6 M928.630 517 v6" fill="none" stroke="#D55E00" stroke-width="2" />
+      <rect x="887.4272727272727" y="516.5" width="7" height="7" rx="0" fill="#FFFFFF" stroke="#943E09" stroke-width="1.7" />
+      <path d="M848.809 540 H920.550 M848.809 537 v6 M920.550 537 v6" fill="none" stroke="#D55E00" stroke-width="2" />
+      <ellipse cx="880.7363636363636" cy="540" rx="3.9" ry="3.9" fill="#943E09" stroke="none" stroke-width="1" />
+      <path d="M847.958 555 H925.275 M847.958 552 v6 M925.275 552 v6" fill="none" stroke="#D55E00" stroke-width="2" />
+      <rect x="886.8909090909091" y="551.5" width="7" height="7" rx="0" fill="#FFFFFF" stroke="#943E09" stroke-width="1.7" />
+      <path d="M833 567 H951" fill="none" stroke="#C7A593" stroke-width="1" />
+      <text x="833.0" y="582" fill="#415C6A" font-size="13" font-weight="400" text-anchor="middle">−1</text>
+      <text x="892.0" y="582" fill="#415C6A" font-size="13" font-weight="400" text-anchor="middle">0</text>
+      <text x="951.0" y="582" fill="#415C6A" font-size="13" font-weight="400" text-anchor="middle">+1</text>
+      <text x="892.0" y="599" fill="#415C6A" font-size="13" font-weight="400" text-anchor="middle">Spearman ρ</text>
+    </g>
+    <text x="775" y="518" fill="#415C6A" font-size="13.8" font-weight="400" text-anchor="start">Inhibition</text>
+    <text x="775" y="552" fill="#415C6A" font-size="13.8" font-weight="400" text-anchor="start">Death</text>
+    <text x="965" y="531" fill="#943E09" font-size="39" font-weight="700" text-anchor="start">4/4</text>
+    <text x="965" y="554" fill="#173248" font-size="16.5" font-weight="400" text-anchor="start">95% intervals</text>
+    <text x="965" y="576" fill="#173248" font-size="16.5" font-weight="400" text-anchor="start">include zero</text>
+    <text x="776" y="622" fill="#173248" font-size="16.6" font-weight="700" text-anchor="start">72-h AUC</text>
+    <ellipse cx="875" cy="616" rx="3.9" ry="3.9" fill="#943E09" stroke="none" stroke-width="1" />
+    <text x="889" y="622" fill="#173248" font-size="15.7" font-weight="400" text-anchor="start">UCell</text>
+    <rect x="951" y="612.5" width="7" height="7" rx="0" fill="#FFFFFF" stroke="#943E09" stroke-width="1.7" />
+    <text x="966" y="622" fill="#173248" font-size="15.7" font-weight="400" text-anchor="start">Beyondcell</text>
+  </g>
+  <g id="key" transform="translate(0 -46)" ns1:groupmode="layer" ns1:label="Figure key" ns2:layer="yes">
+    <title>Figure key</title>
+    <text x="33" y="698" fill="#415C6A" font-size="15" font-weight="400" text-anchor="start">CRC, colorectal cancer · GBM, glioblastoma · MAE, mean absolute error · AUC, area under the curve</text>
+  </g>
+<g id="figure-title"><text x="32" y="31" font-size="19" font-weight="700" fill="#2166AC">Figure 1</text><text x="32" y="76" font-size="30" font-weight="700" fill="#182D39">Within-culture cell states and measured drug response</text></g></svg>

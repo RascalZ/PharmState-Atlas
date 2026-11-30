@@ -1,0 +1,167 @@
+{
+  "task": "cross_cancer_state_pilot_20261109",
+  "frozen_utc": "2026-11-09T11:06:26.610307+00:00",
+  "design_stage": "before_new_state_associations",
+  "previous_PDAD_pilot_already_viewed": true,
+  "question": "不同癌种PDO中，固定预测分组对应哪些共同或不同的生物学状态",
+  "source_release_gate_unchanged": "HOLD_FOR_SCIENTIFIC_VALIDATION; no production",
+  "signatures": {
+    "file": "assets/drug_signatures.json",
+    "sha256": "d933afba67d76cff71cedd5d171c4242bf285b5d8031ce3854e9be652391add5",
+    "n": 11,
+    "n_primary": 6,
+    "main_source_priority": "CTRP > GDSC > PRISM, fixed existing flags",
+    "source_alternatives": "all five; absent alternative = untested",
+    "clinical_indication_assumed": false
+  },
+  "score": {
+    "methods": [
+      "ucell_signed",
+      "bcs"
+    ],
+    "primary": "ucell_signed",
+    "UCell_version": "2.8.0",
+    "UCell_maxRank": 1500,
+    "UCell_ties": "average",
+    "UCell_signed": "up minus down, no clipping",
+    "min_unique_exact_genes_each_arm": 200,
+    "min_detected_up_plus_down_per_cell": 50,
+    "BCS": "existing unscaled author formula on log1pCP10k, sample SD, rounded 2 decimals; both missing remains NA",
+    "zero_is_not_resistance": true,
+    "ambiguous_symbols": "exclude from gene sets; retain all original rows for UMI total and rank background"
+  },
+  "grouping": {
+    "unit": "single registered source/culture unit, before donor aggregation",
+    "tail_fraction": 0.25,
+    "quantile": "linear",
+    "strict_tails": true,
+    "ties": "boundary_tie, never split",
+    "min_finite_cells": 400,
+    "min_distinct": 4,
+    "min_cells_each_tail": 100,
+    "rules_reference": "F:\\课题\\类器官数据\\ODRP修正_20261104\\exploration\\pdac_predicted_sr_20261105\\prepare_groups.py",
+    "CRC": "not scored; no lowering thresholds"
+  },
+  "programs": {
+    "original_file": "assets/original_state_programs.json",
+    "fixed_lists": "assets/proposed_program_gene_sets.json",
+    "fixed_lists_sha256": "73a53f9b2932945b125a6050f9a96451dc77cb0e7e28ff558f13e4b733ca1fec",
+    "main_version": "common_raw4",
+    "sensitivity_version": "common_raw4_remove_all11",
+    "score": "mean log1p(raw UMI * 10000 / all-native-feature total UMI)",
+    "native_version": "reported as coverage only; PDAC values reuse where gene list is identical",
+    "coverage_gate": "PENDING_RESEARCHER_CONFIRMATION; no state associations until coverage_decision.json authorizes",
+    "zero_variance_gate": "finite program variance <= 1e-12 in either tail => HOLD, numerical degeneracy safeguard only; report nonzero fraction and SD without inventing biological coverage cutoff",
+    "names": {
+      "cycle_program": "周期相关表达程序",
+      "EMT_program": "间质样相关表达程序",
+      "hypoxia_program": "缺氧相关表达程序",
+      "apoptosis_program": "凋亡相关表达程序"
+    }
+  },
+  "strata": [
+    {
+      "dataset_id": "GSE141946",
+      "stratum": "GBM141_2wk",
+      "is_main": true
+    },
+    {
+      "dataset_id": "GSE141946",
+      "stratum": "GBM141_8wk",
+      "is_main": false
+    },
+    {
+      "dataset_id": "GSE141946",
+      "stratum": "GBM141_24wk",
+      "is_main": false
+    },
+    {
+      "dataset_id": "GSE173278",
+      "stratum": "GBM173_primary_firstgen",
+      "is_main": true
+    },
+    {
+      "dataset_id": "GSE173278",
+      "stratum": "GBM173_recurrent_firstgen",
+      "is_main": false
+    },
+    {
+      "dataset_id": "GSE120065",
+      "stratum": "CRC_TPM_HOLD",
+      "is_main": true
+    },
+    {
+      "dataset_id": "GSE202263",
+      "stratum": "HGSC_primary",
+      "is_main": true
+    },
+    {
+      "dataset_id": "GSE202263",
+      "stratum": "HGSC_relapse2",
+      "is_main": false
+    },
+    {
+      "dataset_id": "GSE202263",
+      "stratum": "HGSC_postNACT",
+      "is_main": false
+    },
+    {
+      "dataset_id": "Krieger2021_PDAC",
+      "stratum": "PDAC_pilot_baseline",
+      "is_main": true
+    }
+  ],
+  "unit_plan_sha256": "6a2d8af57c675344d9de8b0a027d5944600fc91e0b2be0c28019b541befc3bad",
+  "donor_effect": "equal-weight average of separately computed eligible unit S-minus-R effects within fixed condition stratum; no cross-condition averaging; retain all unit effects and excluded reasons",
+  "inference": {
+    "minimum_independent_donors": 6,
+    "effect": "unweighted donor mean of S-minus-R",
+    "bootstrap_replicates": 20000,
+    "interval": "2.5th/97.5th percentile of resampled donor mean, NOT cell nor random-control interval",
+    "bootstrap_seed": "20261109 plus first8 SHA256 digits of comparison key; stable ordering",
+    "sign_flip": "exact two-sided mean, enumerate all 2^n signs; abs>=observed-1e-14",
+    "small_n": "donor dots, sign support, min/max only; p/CI NA",
+    "old_PDAD_statistics": "reuse exact old estimates/CI/p only when gene lists and donor effects identical; new BH stored separately"
+  },
+  "multiplicity": {
+    "main_ucell": "5 fixed main studies x 6 drugs x 4 programs = 120 slots",
+    "main_bcs": "separate 120 slots",
+    "alternative_sources": "5 main studies x 5 alternative signatures x 2 methods x 4 programs = 200 slots",
+    "no_input": "5 main studies x 11 signatures x 2 methods x 4 programs = 440 slots",
+    "background_strata": "descriptive only, no p/CI; never promoted if stronger",
+    "method": "BH; p=1 placeholder only for untestable planned slots, actual p remains NA; full predefined slots retained",
+    "alpha": 0.05
+  },
+  "auxiliary": "unit-internal Spearman drug score versus four program scores, log1pUMI and detected genes; no cell-based p; equal-unit donor descriptive aggregation; author cell types as contextual proportions only, no new classifier",
+  "adaptation": {
+    "units": {
+      "GSE173278": "GSE173278__GSM5264675",
+      "GSE141946": "GSE141946__GSM4216906",
+      "GSE202263": "GSE202263__EOC382_p2Ome_ORG_P10"
+    },
+    "selection": "first lexicographic registered group with main condition and >=400 cells, before effects",
+    "fixture": "12 evenly spaced positions across fixed original cell axis; plus all-zero and one-arm detection safeguards",
+    "checks": [
+      "exact axes and nonnegative integer UMI",
+      "official UCell vs independent rank formula, atol1e-12",
+      "unmodified author BCS vs existing Python formula, atol0.0051 with eligibility masking",
+      "strict label rules and zeros/NA handling",
+      "program sparse result vs direct dense formula; gate pending approval"
+    ],
+    "pass_means": "implementation only; does not validate drug response"
+  },
+  "resources": {
+    "workers": 1,
+    "native_threads": 1,
+    "R_chunk_cells": 100,
+    "read_gene_block": 256,
+    "target_peak_GiB": 2,
+    "disk_budget_GiB": 8,
+    "wall_budget_hours": 3,
+    "start_at": "first adaptation run",
+    "policy": "sequential, save receipts, stop at budget and report affected comparisons HOLD; no unapproved extension",
+    "available_memory_at_design_MiB": 2770,
+    "free_disk_GiB": 235.66
+  },
+  "stop": "complete first-round evidence matrix and four figures; no DE/enrichment/random controls/training/production/Feishu/other-chat messages/second round"
+}

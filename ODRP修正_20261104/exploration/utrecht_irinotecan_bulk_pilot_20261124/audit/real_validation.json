@@ -1,0 +1,23 @@
+{
+  "n_donors": 18,
+  "n_lines": 19,
+  "mae_cycle": 0.1044859959441824,
+  "mae_cycle_signature": 0.11274182649881354,
+  "delta": -0.008255830554631138,
+  "n_improved": 10,
+  "n_worse": 8,
+  "n_equal": 0,
+  "donor_delta_range": [
+    -0.05154487705175237,
+    0.015306561272647401
+  ],
+  "delete_min": -0.011052313595251412,
+  "delete_max": -0.0055928472109892935,
+  "delete_flip_count": 0,
+  "most_influential": "P18",
+  "check_time": "2026-11-24T11:20:26+08:00",
+  "measurement_version": "GSE64392_rank_v1_20261124",
+  "scope": "exploratory, within-study line-level in vitro single-agent parent irinotecan",
+  "drug_rows": 60,
+  "n_model_fits": 648
+}

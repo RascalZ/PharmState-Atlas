@@ -1,0 +1,26 @@
+{
+  "study": "GSE294559",
+  "handoff": "ODRP修正_20261104/progress/r3_nonpancreatic_handoff_20261120/下一轮执行指令.md",
+  "scope": "Bounded, directional R3 experiment supporting the author review of the existing manuscript. No extended scoring, model training, clinical claims, external release, or website import.",
+  "input_eligibility": {
+    "roster": "Exactly the 9 source-reported tumour-organoid GEX slots P001-P009 and their real GEO accessions. TO001-TO009 names begin as series-level candidates only.",
+    "identity": "Require authoritative author data showing a unique pseudonymous donor, tumour-derived culture unit and RNA/GEX output, with evidence connecting the H5 or its barcodes to an author-assigned, demultiplexed donor. Treat barcodes within the original library or documented file scope. Do not infer identity from matching filenames, clinical attributes or outcome patterns.",
+    "units": "Distinct donors based on the public author cohort and identifiers, no known cross-study overlap. No genomic re-identification. Keep candidates, culture batches and nuclei separate. The referenced 4-day differentiation applies to T-PDO sampling context. Exclude normal organoids, primary tissues, and the ATAC modality from all scoring.",
+    "assay": "Cell Ranger ARC feature-by-nucleus matrix. Require finite, nonnegative integer UMI, sparse shape and axis checks, unique barcodes per documented library/file and valid RNA axis. Use only Gene Expression rows for depth, normalization, score background and program. Record non-GEX rows separately. Use technical metadata and exact symbol uniqueness on the RNA axis, with no alias guess or missing-gene imputation. Record zero RNA totals and exclude affected nuclei.",
+    "decision": "If some inputs qualify, use only those verified donor units. If authorship or demultiplexed donor mapping remains unresolved, stop estimates for those slots and finish five-study manuscript. Aim to adjudicate qualification within the first hour using only public repositories and author material."
+  },
+  "signatures": {
+    "sig-21304": {"drug": "erlotinib", "source": "CTRP", "prior_direction": -1},
+    "sig-20898": {"drug": "irinotecan", "source": "GDSC", "prior_direction": 1},
+    "sig-21426": {"drug": "oxaliplatin", "source": "CTRP", "prior_direction": 1}
+  },
+  "program": "cycle_program",
+  "versions": {"common_raw4": 312, "common_raw4_remove_all11": 164},
+  "methods": ["ucell_signed", "bcs"],
+  "scoring": "Reuse archived 1110-1 UCell 2.8.0 maxRank 1500 average ties signed up minus down and project Beyondcell 2 decimal formula. Require >=200 uniquely mapped genes per signature arm and >=50 detected matching genes per scored nucleus across arms. Cycle program exact coverage per version; arithmetic mean over fixed log1p(CP10k) GEX genes. Retain original native RNA background. Validate numerical score and axis on the archived deterministic fixture design before fitting.",
+  "groups": "Within unit and method on valid finite scores, strict >Q75 S and <Q25 R (linear/type 7). Original gates n>=400 finite, >=4 distinct, distinct bounds and >=100 per strict tail. Report center, boundary ties and unclassified scores.",
+  "outcome": "M1 adjusted coefficient for S indicator in Y~G+ns(log1p(RNA UMI),df=3). Reuse archived refinement support_lib.R: inclusive intersection of group P05-P95 depths, >=100 per arm, pooled quintile mixed-bin requirements, full rank, scaled condition number <=1e8, residual group fraction >=.05 and variance rules. Retain diagnostics and HOLD fields.",
+  "overlap": "Within the exact nuclei with finite scores by both methods on the same unit and signature, report S and R intersection and union counts and their ratios. Calculate overlap on original labels, not re-cut on common finite nuclei. Joint donor effect comparisons use shared eligible units. Aggregate unit effects and unit Jaccards with equal unit weights within donor, then equal donor weights within study. No cross-study donor pooling.",
+  "interpretation": "Preserve exact effect sign and magnitude, separately flag nonzero |effect|<.01 for continuity with the 1120-1 diagnostic display convention. Record paired-version sign flips. No new tests, cross-cancer causal orientation, or clinical response claim.",
+  "outputs": "Qualification table, source manifest, reproducible unit and donor estimates or scoped HOLDs, corrected study overview with six-study contrast and original smaller-study context, Figure 1 and 159-gene Figure 2, editable R1-R4 Results/Methods/Discussion/captions, SQLite six actual queries and independent provenance QA."
+}

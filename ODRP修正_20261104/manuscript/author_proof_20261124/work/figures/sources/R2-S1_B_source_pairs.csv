@@ -1,0 +1,11 @@
+﻿source_file,source_line,drug,signature_id,source,primary,comparison,n_PDO,method,primary_source,S_jaccard_median,S_jaccard_min,S_jaccard_max
+exploration/pdac_predicted_sr_20261105/summaries/stability_summary.csv,14,erlotinib,sig-21305,PRISM,False,ucell_signed_PRISM_vs_CTRP,12,UCell,CTRP,0.25305918475075784,0.221681723419041,0.33588317107093185
+exploration/pdac_predicted_sr_20261105/summaries/stability_summary.csv,13,erlotinib,sig-21305,PRISM,False,bcs_PRISM_vs_CTRP,12,Beyondcell,CTRP,0.2873860976334862,0.2482614742698192,0.391304347826087
+exploration/pdac_predicted_sr_20261105/summaries/stability_summary.csv,17,gemcitabine,sig-20902,GDSC,False,ucell_signed_GDSC_vs_CTRP,12,UCell,CTRP,0.21683919691139436,0.15228426395939088,0.2839756592292089
+exploration/pdac_predicted_sr_20261105/summaries/stability_summary.csv,16,gemcitabine,sig-20902,GDSC,False,bcs_GDSC_vs_CTRP,12,Beyondcell,CTRP,0.22652093362236686,0.13998996487706974,0.3024054982817869
+exploration/pdac_predicted_sr_20261105/summaries/stability_summary.csv,25,gemcitabine,sig-21081,PRISM,False,ucell_signed_PRISM_vs_CTRP,12,UCell,CTRP,0.19430193501570048,0.14202127659574468,0.25948103792415167
+exploration/pdac_predicted_sr_20261105/summaries/stability_summary.csv,24,gemcitabine,sig-21081,PRISM,False,bcs_PRISM_vs_CTRP,12,Beyondcell,CTRP,0.1855758157713735,0.13390170511534605,0.24719841793012526
+exploration/pdac_predicted_sr_20261105/summaries/stability_summary.csv,33,oxaliplatin,sig-21340,PRISM,False,ucell_signed_PRISM_vs_CTRP,12,UCell,CTRP,0.27523441658092773,0.2142471667566109,0.4143302180685358
+exploration/pdac_predicted_sr_20261105/summaries/stability_summary.csv,32,oxaliplatin,sig-21340,PRISM,False,bcs_PRISM_vs_CTRP,12,Beyondcell,CTRP,0.2972180578494897,0.20365394948952176,0.4175136825645035
+exploration/pdac_predicted_sr_20261105/summaries/stability_summary.csv,46,paclitaxel,sig-21250,PRISM,False,ucell_signed_PRISM_vs_CTRP,12,UCell,CTRP,0.14320814240739413,0.09975550122249388,0.20572764465225016
+exploration/pdac_predicted_sr_20261105/summaries/stability_summary.csv,45,paclitaxel,sig-21250,PRISM,False,bcs_PRISM_vs_CTRP,12,Beyondcell,CTRP,0.1007452720214584,0.07023411371237458,0.15952649379932357

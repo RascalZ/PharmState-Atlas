@@ -1,0 +1,65 @@
+{
+  "release_id": "r1-table1-20261124-s6",
+  "publication_status": "local_preview",
+  "frozen_on": "2026-11-24",
+  "manuscript": "ODRP修正_20261104/manuscript/r1_r4_integrated_20261124_s6/R1–R4_Results_中文工作稿.md",
+  "sources": {
+    "krieger-scores": {
+      "filename": "PDO_signature_scores.csv",
+      "source_path": "ODRP修正_20261104/scoring/signature_validation_20261105/PDO_signature_scores.csv",
+      "study_slug": "krieger",
+      "sha256": "1ea36880956998c5f43b06fc26856e0fbcc7930b26589225bc1be9626ee96ea2",
+      "row_count": 132,
+      "record_unit": "PDO × source-specific drug signature; both UCell and Beyondcell donor-model medians in the same row.",
+      "author_doi": "10.1038/s41467-021-26059-4",
+      "paper_location": "R2 retrospective six-drug reference,12 PDO; sources retained separately",
+      "verification": "ODRP修正_20261104/scoring/signature_validation_20261105/delivery_manifest.json",
+      "measurement_definition": "One PDO and one source-specific signature; both UCell and Beyondcell PDO median scores, n_eligible of n_cells. Retrospective benchmark, predictive criterion not met."
+    },
+    "krieger-response": {
+      "filename": "measured_responses_pilot12.csv",
+      "source_path": "NEW/data/benchmark_candidates/PDAC_Krieger2021/derived_v2/measured_responses_pilot12.csv",
+      "study_slug": "krieger",
+      "sha256": "99b6df0e05e45453ab3a90502c6d5cabdc25c91b50065d9e3cda2a0a72e1788d",
+      "row_count": 72,
+      "record_unit": "PDO × measured drug; 72-hour single-drug endpoints from author Supplementary Table 6.",
+      "author_doi": "10.1038/s41467-021-26059-4",
+      "paper_location": "R2 retrospective six-drug reference,12 PDO; sources retained separately",
+      "verification": "ODRP修正_20261104/scoring/signature_validation_20261105/delivery_manifest.json",
+      "author_location": "Supplementary Table 6, pages 12–15; source_pdf_page per record",
+      "crosscheck": "ODRP修正_20261104/scoring/signature_validation_20261105/figure_source_72_pairs.csv",
+      "measurement_definition": "72-hour proliferation-inhibition and cell-death AUC increase with inhibition and death respectively. LD50 is recorded in nM with a separate right-censoring flag and lower bound; negative AUC values are preserved."
+    },
+    "utrecht-response": {
+      "filename": "published_auc_60.csv",
+      "source_path": "ODRP修正_20261104/exploration/utrecht_irinotecan_bulk_pilot_20261124/tables/published_auc_60.csv",
+      "study_slug": "gse64392",
+      "sha256": "8a0d68491be3fe78a541326a8449b12bd8c5b01e83e4dbf1109459796c7cdbaf",
+      "row_count": 60,
+      "record_unit": "One published S2b parent-irinotecan viability AUC observation; technical repeat, 6 days, higher means greater remaining viability.",
+      "author_doi": "10.1016/j.cell.2015.03.053",
+      "author_location": "Supplemental Table S2b, row number in s2b_row",
+      "paper_location": "R3; supplementary R3-T1, endpoint methods",
+      "verification": "ODRP修正_20261104/exploration/utrecht_irinotecan_bulk_pilot_20261124/audit/endpoint_measurement.json",
+      "measurement_definition": "Six-day parent irinotecan (S2b drug 1088), original relative viability AUC: higher means higher remaining viability. Repeated observations within a PDO; 18 donor identities, 19 PDO lines. Exact well, aliquot and passage links are unknown."
+    },
+    "signature-definitions": {
+      "filename": "signatures.json",
+      "source_path": "ODRP修正_20261104/scoring/signature_validation_20261105/signatures.json",
+      "study_slug": "krieger",
+      "sha256": "d933afba67d76cff71cedd5d171c4242bf285b5d8031ce3854e9be652391add5",
+      "row_count": 11,
+      "record_unit": "One source-specific Beyondcell SSc signature definition with original up/down membership and source identity.",
+      "paper_location": "R2 retrospective six-drug reference,12 PDO; sources retained separately",
+      "verification": "ODRP修正_20261104/scoring/signature_validation_20261105/delivery_manifest.json",
+      "author_location": "Beyondcell SSc signature library selected for the Krieger dataset; original library, source and chemical IDs in payload",
+      "cohort_article_doi": "10.1038/s41467-021-26059-4",
+      "author_doi": "10.1186/s13073-021-01001-x",
+      "measurement_definition": "Six primary and five additional source-specific definitions; up/down membership denotes signature annotation. Gene symbols are recorded as supplied by the frozen source."
+    }
+  },
+  "limitations": [
+    "Local manuscript preview only; the global release remains HOLD_FOR_SCIENTIFIC_VALIDATION.",
+    "Counts refer to CSV records or signature definitions. The same Krieger donors recur across drugs, methods and figure panels."
+  ]
+}

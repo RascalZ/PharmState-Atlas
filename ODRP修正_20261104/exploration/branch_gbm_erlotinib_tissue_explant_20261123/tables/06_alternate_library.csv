@@ -1,0 +1,5 @@
+﻿donor,region,primary_GSM,alternate_GSM,version,method,alternate_eligible_both_methods,primary_estimate,alternate_estimate,alternate_status,alternate_support_high,alternate_support_low,alternate_reason,direction,near_zero
+JK125,1,GSM5264680,GSM5264681,164,ucell_signed,True,-0.314109594850629,-0.306775664926911,eligible_support,132,163,,negative,False
+JK125,1,GSM5264680,GSM5264681,164,bcs,True,-0.313076849547112,-0.307387909850219,eligible_support,130,157,,negative,False
+JK125,1,GSM5264680,GSM5264681,312,ucell_signed,True,-0.374438838834704,-0.366522741023722,eligible_support,132,163,,negative,False
+JK125,1,GSM5264680,GSM5264681,312,bcs,True,-0.379500336247378,-0.369523757983268,eligible_support,130,157,,negative,False

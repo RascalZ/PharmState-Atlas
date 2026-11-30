@@ -1,0 +1,123 @@
+{
+  "manuscript": "paclitaxel_results_20261130/作者审定稿.docx",
+  "skill_commit": "1df9940dd01ac939f072b12fe28d6353b79b90f9",
+  "runtime": {
+    "python": "3.11.8",
+    "matplotlib": "3.10.8",
+    "pandas": "2.3.3",
+    "numpy": "2.3.5"
+  },
+  "source_files_relative_to_repair": {
+    "manuscript/author_proof_20261124/work/figures/sources/R2-S1_A_methods.csv": {
+      "rows": 11,
+      "sha256": "d6b110f88d27f95f74528bcc35c2f3632a248d45709978b95974f74a6b4de755"
+    },
+    "manuscript/author_proof_20261124/work/figures/sources/R2-S1_B_source_pairs.csv": {
+      "rows": 10,
+      "sha256": "06127e329e6e9af510995ada1820fb360b20786d2dd8dc76ca79a5d01107aaff"
+    },
+    "manuscript/author_proof_20261124/work/figures/sources/R2-S1_B_gene_effect_note.csv": {
+      "rows": 1,
+      "sha256": "cad8d35bb69e40c2a1125c42f9ca3fe6a2d28149759137899a993938f1bf40be"
+    },
+    "manuscript/author_proof_20261124/work/figures/sources/R2-S1_C_control_pairs.csv": {
+      "rows": 2,
+      "sha256": "ec885c301458620c6c2e466c2a72fffbb75473b118fb31aafbbfe9384f806207"
+    },
+    "manuscript/author_proof_20261124/work/figures/sources/R2-S1_D_measured_AUC.csv": {
+      "rows": 2,
+      "sha256": "7fc5a3ef85cf75776b4e642710243d1c6b96fb25de517f38ffe9d86583abd848"
+    },
+    "manuscript/author_proof_four_figures_20261124/work/figures/Fig4ABCD_source.csv": {
+      "rows": 32,
+      "sha256": "e04f2eda02b155024916c08cfc307255e4e873248226ecabb76bedfcc7b17a1a"
+    },
+    "manuscript/author_proof_four_figures_20261124/work/figures/Fig4EF_source.csv": {
+      "rows": 11,
+      "sha256": "bf2849a109547f8ea81a0e755bb6b328edcc6fe29843d6b44a33c11126c50bcb"
+    },
+    "manuscript/author_proof_four_figures_20261124/work/figures/Fig4G_source.csv": {
+      "rows": 4,
+      "sha256": "d6e1139972cae24d9e9dfb0d1ca9553ec1ba88480d45d989c5647711cf28f77e"
+    },
+    "exploration/pdac_r4_source_matched_controls_20261106/tables/all_primary_target_pathways.csv": {
+      "rows": 6384,
+      "sha256": "81267828f4d314fd1216590918ec8505277e294c9b035efe9692d4dd20159ebc"
+    },
+    "exploration/pdac_r4_source_matched_controls_20261106/tables/paired_reference_endpoints.csv": {
+      "rows": 399,
+      "sha256": "15e65e4ec81e4ca05460174c5896d57b5542a8b7d03df06d4c8786524c581f6a"
+    },
+    "exploration/r3_irinotecan_crc_multiome_20261120/figures/R3_B_tumour_normal_irinotecan_source.csv": {
+      "rows": 36,
+      "sha256": "3ce6451dc7b53f03f15ea916da1ce98413fee3add652b611f9861a96edcac269"
+    }
+  },
+  "data_checks": {
+    "Fig2": {
+      "source_pairs": 10,
+      "signatures": 11,
+      "common_genes": 16249,
+      "paclitaxel_jaccard": 0.1007452720214584,
+      "gene_effect_rho": -0.4582614263373091,
+      "controls": [
+        4,
+        78
+      ],
+      "six_drug_means": [
+        0.0792540792540792,
+        0.0652680652680652
+      ]
+    },
+    "Fig5": {
+      "evaluable_by_panel": {
+        "A": [
+          11,
+          12
+        ],
+        "B": [
+          12,
+          12
+        ],
+        "C": [
+          4,
+          4
+        ],
+        "D": [
+          4,
+          4
+        ]
+      },
+      "common_donors": 11,
+      "intervals_crossing_zero": 4,
+      "bootstrap_replicates": 20000,
+      "hold": [
+        "p003"
+      ]
+    },
+    "S16": {
+      "real_combinations": 16,
+      "min_NES": 1.36630266821294,
+      "all_399_minima_replayed": true,
+      "control_pairs_each": 199,
+      "counts_at_or_above": [
+        4,
+        78
+      ]
+    },
+    "S17": {
+      "UCell": {
+        "donor_pairs": 9,
+        "tumor_positive": 8,
+        "normal_positive": 9,
+        "donor_mean_tumor_minus_normal": -0.05104082620369696
+      },
+      "Beyondcell": {
+        "donor_pairs": 9,
+        "tumor_positive": 8,
+        "normal_positive": 9,
+        "donor_mean_tumor_minus_normal": -0.04474470574792981
+      }
+    }
+  }
+}

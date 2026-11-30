@@ -1,0 +1,13 @@
+donor,unit,study,drug,endpoint,exposure_hours,effect,auc,source_row,status,reason
+p003,p003,krieger,irinotecan,proliferation_inhibition_AUC,72,,0.33156701,5,HOLD,supported_tail_lt100;joint_bin_overlap_insufficient
+p018,p018,krieger,irinotecan,proliferation_inhibition_AUC,72,0.007326126713851,0.28995562,11,estimated,
+p019,p019,krieger,irinotecan,proliferation_inhibition_AUC,72,,0.22168002,17,HOLD,C_empty_common_interval;supported_tail_lt100
+p022,p022,krieger,irinotecan,proliferation_inhibition_AUC,72,0.0088359881767353,0.1198497,23,estimated,
+p026,p026,krieger,irinotecan,proliferation_inhibition_AUC,72,,0.02623816,29,HOLD,supported_tail_lt100;joint_bin_overlap_insufficient
+p027,p027,krieger,irinotecan,proliferation_inhibition_AUC,72,,0.17113535,35,HOLD,supported_tail_lt100;joint_bin_overlap_insufficient
+p032,p032,krieger,irinotecan,proliferation_inhibition_AUC,72,-0.0064823205107849,0.13570944,41,estimated,
+p039,p039,krieger,irinotecan,proliferation_inhibition_AUC,72,-0.0065440410731491,0.34198607,47,estimated,
+p047,p047,krieger,irinotecan,proliferation_inhibition_AUC,72,,0.37015569,53,HOLD,supported_tail_lt100;joint_bin_overlap_insufficient
+p048,p048,krieger,irinotecan,proliferation_inhibition_AUC,72,,0.29547151,59,HOLD,supported_tail_lt100;joint_bin_overlap_insufficient
+p089,p089,krieger,irinotecan,proliferation_inhibition_AUC,72,,0.20595782,65,HOLD,C_empty_common_interval;supported_tail_lt100
+p100,p100,krieger,irinotecan,proliferation_inhibition_AUC,72,0.0134666738094732,0.16417696,71,estimated,

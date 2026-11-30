@@ -1,0 +1,38 @@
+{
+  "status": "NOT_SUPPORTED_FOR_R3_PREDICTIVE_CLAIM_BY_FROZEN_RULE",
+  "checks": {
+    "primary_signatures_all12x6_scored": true,
+    "primary_mask_at_least_half_cells_per_PDO_drug": true,
+    "mean_rho_positive": true,
+    "global_p_below_005": false,
+    "bootstrap_lower_positive": false,
+    "at_least_four_drugs_positive": true,
+    "all_leave_one_out_means_positive": false,
+    "depth_adjusted_mean_positive_n_counts": true,
+    "depth_adjusted_mean_positive_n_genes": true
+  },
+  "primary_result": {
+    "endpoint": "proliferation_inhibition_AUC",
+    "method": "ucell_signed",
+    "n_PDO": 12,
+    "n_drugs": 6,
+    "mean_spearman_rho": 0.07925407925407925,
+    "ci95_low": -0.2595303762074224,
+    "ci95_high": 0.3832116788321167,
+    "permutation_p_one_sided": 0.25412,
+    "n_positive_drug_rho": 4,
+    "bootstrap_undefined": 0
+  },
+  "depth_adjusted_mean_rhos": {
+    "median_n_counts": 0.11649672542345885,
+    "median_n_genes": 0.12736691875252046,
+    "n_cells": 0.07809450829216086
+  },
+  "primary_leave_one_out_mean_range": [
+    -0.031818181818181836,
+    0.17424242424242428
+  ],
+  "no_claim_of_no_biological_effect": true,
+  "scope": "this fixed signature approach on this retrospective PDAC benchmark",
+  "scientific_release_changed": false
+}

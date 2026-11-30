@@ -1,0 +1,715 @@
+{
+  "time_beijing": "2026-11-23T18:39:14+08:00",
+  "selection_time": "2026-11-23T18:34:23+08:00",
+  "task_id": "dd842fa953cb4029",
+  "sets": [
+    "A_C001",
+    "A_C002",
+    "A_C003",
+    "B_C001",
+    "B_C002",
+    "B_C003"
+  ],
+  "donors": [
+    "GSE294559_P001",
+    "GSE294559_P002",
+    "GSE294559_P003",
+    "GSE294559_P004",
+    "GSE294559_P005",
+    "GSE294559_P006",
+    "GSE294559_P007",
+    "GSE294559_P008",
+    "GSE294559_P009"
+  ],
+  "total_unique_nuclei": 48827,
+  "planned_donor_set_rows": 54,
+  "rules_file": {
+    "path": "ODRP修正_20261104/exploration/group_round3_matched_support_20261123/预检方案.md",
+    "bytes": 3372,
+    "sha256": "0661453a425b0fee2f8f3057738178b7d16c4f26aef937b2ab4b8a72328c2a15"
+  },
+  "author_commit": "30d986a3353bc8c9d7c57d25d820ef683f1656a9",
+  "UCell": "2.8.0",
+  "beyondcell": "2.2.2",
+  "sample_size_policy": "Six prespecified lists, no replacements.",
+  "supported_status": "Outcome-blind depth and group design eligibility only.",
+  "frozen_external_inputs": [
+    {
+      "path": "ODRP修正_20261104/current_repair_release.json",
+      "bytes": 1491,
+      "sha256": "db450df47f3435e31f17a63ededf6b810caa5815cc0ff28ea101fcc2be048944"
+    },
+    {
+      "path": "ODRP修正_20261104/cohort/eligibility_errata_20261104.json",
+      "bytes": 1324,
+      "sha256": "b89d030d54075d1f1293db5ffd76a71e27ab46f4a6dba1661e267d713a865036"
+    },
+    {
+      "path": ".agents/skills/statistical-analysis/SKILL.md",
+      "bytes": 23585,
+      "sha256": "e112848726b3713267cac65e4e2c15491a0a26ee1ed628db01195f7e43f97997"
+    },
+    {
+      "path": ".agents/skills/statistical-analysis/references/assumptions_and_diagnostics.md",
+      "bytes": 14654,
+      "sha256": "6e1ebc110c092845b93e5c6d28f38c8a990780105ba1865f0bd47c007620b073"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/scripts/score.py",
+      "bytes": 9038,
+      "sha256": "452ff07b97f889054a619a9be7ac06403b28fc538764f220995647d5e53ef69d"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/scripts/study.py",
+      "bytes": 4854,
+      "sha256": "4c440c77fb1415d3e5f069fb3d7a281f5f1ebcff4c3bd747c7b86d12d98a7599"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/cross_cancer_independent_validation_20261110/score_formulas.py",
+      "bytes": 2879,
+      "sha256": "9c08b9d8c1c2f2df6997f6b4a3bb95af3278f1292d9107642acf47d725f07044"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/cross_cancer_state_refinement_20261110/support_lib.R",
+      "bytes": 6364,
+      "sha256": "1460a2029c2f23dffd06ec2f32263a2037f73b7a6d33d1e13891a356ff18c17a"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_irinotecan_celltypes_20261123/scripts/common.py",
+      "bytes": 3816,
+      "sha256": "295c90f86323c0dfcbb087153288a4989cde33678fdb5a5703d27916f227a727"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/scripts/official_fixture.R",
+      "bytes": 3810,
+      "sha256": "81c275cd2136b5c146354350990f1ae48e6f6b978fc4ac714ca97d150099165b"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/scripts/ranks.R",
+      "bytes": 3430,
+      "sha256": "25856d455192290193044c4a799276a5d16774b8af9be203479612eeb4caca50"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/scripts/independent.R",
+      "bytes": 3097,
+      "sha256": "c97b45c3fa4d8892b38e1bad61a6e79006b7e11944758e4566b58ece99a26ddd"
+    },
+    {
+      "path": "ODRP修正_20261104/eligibility/signature_scoring_review_20261105/source_manifest.json",
+      "bytes": 2344,
+      "sha256": "2b56996554dc399c8a6481c6ff9825dc3605bd35d2719fef65fe22af6c8f2695"
+    },
+    {
+      "path": "ODRP修正_20261104/eligibility/signature_scoring_review_20261105/sources/beyondcell_DESCRIPTION",
+      "bytes": 1676,
+      "sha256": "9b3b571c2a4e301fc44ea2c6fcc64430f0533381c4a0ac38499993aaa482349c"
+    },
+    {
+      "path": "ODRP修正_20261104/eligibility/signature_scoring_review_20261105/sources/beyondcell_R_objects.R",
+      "bytes": 3744,
+      "sha256": "d53ca2d38a7517e418c3ced1bc4cf65c5fe13669da4d6a29c788798d08882b9f"
+    },
+    {
+      "path": "ODRP修正_20261104/eligibility/signature_scoring_review_20261105/sources/beyondcell_Score.R",
+      "bytes": 13392,
+      "sha256": "12699f488626d8025902a5333c880831ca820e429231d65d5efc12258e9fda84"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round2_matched_control_20261123/controls/crc_donor_detection_A/all_sets.json",
+      "bytes": 1748418,
+      "sha256": "44a1603e4df562aaa03cbe9f0c0a3332d6161c9367e7209de58fe6ae699a806a"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round2_matched_control_20261123/controls/crc_donor_detection_B/all_sets.json",
+      "bytes": 1748406,
+      "sha256": "adbc4bdbff5ef34283b91a209194e69172c231017b171898cb85dbd3b5e74940"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/controls/study_GSE294559/mask_unit_order.csv",
+      "bytes": 428,
+      "sha256": "a9b1f3994c2b7fcd3b2915d469c3c43c205e808c9a11530d791b08d5f62c5a46"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P001/cells.txt",
+      "bytes": 236565,
+      "sha256": "c0db87b65841d0c8475f8d61b74445520036a17fd2b0dd7e4b74c52e44a730a1"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P001/genes.txt",
+      "bytes": 344560,
+      "sha256": "fa727af4ef8464431135dc40ed1bcaf80fa40f27d4a1cc14558613d5f99a546e"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P001/p.bin",
+      "bytes": 21032,
+      "sha256": "57016509f1c81d360062127f8ebe36d3a2a92a1ca8b137c162bb809383475db9"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P001/i.bin",
+      "bytes": 75611184,
+      "sha256": "6e40b270352f83d164273ad52664a6e96007831c5dffdf80705a29db698a0c2a"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P001/x.bin",
+      "bytes": 151222368,
+      "sha256": "f81837678856a2917ca251583edaf0628ca179344c988f4b1ec81aa0a89691c6"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P001/matrix.json",
+      "bytes": 93,
+      "sha256": "913ee38dac87ec23508ebc7e2bac988020407c794a78a3e8ce9138ea9c656dce"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P002/cells.txt",
+      "bytes": 143055,
+      "sha256": "a5223d3c058a0136bea82fbf33056358a806f53306aef0aed4039f44bdef6210"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P002/genes.txt",
+      "bytes": 344560,
+      "sha256": "fa727af4ef8464431135dc40ed1bcaf80fa40f27d4a1cc14558613d5f99a546e"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P002/p.bin",
+      "bytes": 12720,
+      "sha256": "69c51406f5367f01d40cd36aa6ffd34421b5e0169b0d149044e3bc7b505125e2"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P002/i.bin",
+      "bytes": 35297452,
+      "sha256": "53e0a2ccd1fd9be385c3d3548daed82b2587582c926630f9cf7223d0fe11afb1"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P002/x.bin",
+      "bytes": 70594904,
+      "sha256": "51b8faa3b4d48f0330da815257b9b993c9e5cd348892b87ffc6b57c007d638be"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P002/matrix.json",
+      "bytes": 92,
+      "sha256": "eef8356839865995f0c88c53515a45649652db8bc0c39bb3fe16c5bacf40ae1b"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P003/cells.txt",
+      "bytes": 95175,
+      "sha256": "a86bd69212f882ff205621cbe579f0eb3c57b20d439f56f34e8ced2edaa9c388"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P003/genes.txt",
+      "bytes": 344560,
+      "sha256": "fa727af4ef8464431135dc40ed1bcaf80fa40f27d4a1cc14558613d5f99a546e"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P003/p.bin",
+      "bytes": 8464,
+      "sha256": "9874267d46a43960ffbfec9714dd8a2a0d646dc00b25fa0107d5409f25ed38f6"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P003/i.bin",
+      "bytes": 32066432,
+      "sha256": "e7f37b260231f44f31956a88f9930a01bf7eaf66b8c32e5bb8dc124c5cadda81"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P003/x.bin",
+      "bytes": 64132864,
+      "sha256": "85b551a21eae316129572b9d11ea57b9beca33405ae2eb8f7866d9eb7e79256f"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P003/matrix.json",
+      "bytes": 92,
+      "sha256": "5f0267d7177c499462976a1d8e0b89739c9fce41f67e48bf474d8cb5c267c9f3"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P004/cells.txt",
+      "bytes": 246150,
+      "sha256": "f2bfbcddcad8f97b6a788886b79e6b4df2c1922a98f0ab76330be43bd6a3aa9b"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P004/genes.txt",
+      "bytes": 344560,
+      "sha256": "fa727af4ef8464431135dc40ed1bcaf80fa40f27d4a1cc14558613d5f99a546e"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P004/p.bin",
+      "bytes": 21884,
+      "sha256": "525b64c4ba30892a08dae0bf55400ef178a34358d340876ec4c67d1fb9e5a9f3"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P004/i.bin",
+      "bytes": 68857096,
+      "sha256": "ad366d61ab42f448853dd6afa929266cceed34b19517f3a790226a45d2a2dc5e"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P004/x.bin",
+      "bytes": 137714192,
+      "sha256": "e8183aab2066e690bafd6511b66d7dbfd544a871d11507c93058628184997a45"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P004/matrix.json",
+      "bytes": 93,
+      "sha256": "355cfef17bb1d09c00c3df291ffc732dbb31e30c885f5fabfdf6c11c7f0b1038"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P005/cells.txt",
+      "bytes": 303165,
+      "sha256": "e1b9d4adb30b006e0b5cd86c0c944a725f14db27f536aa91b0dc0f6c4ccbe2ba"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P005/genes.txt",
+      "bytes": 344560,
+      "sha256": "fa727af4ef8464431135dc40ed1bcaf80fa40f27d4a1cc14558613d5f99a546e"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P005/p.bin",
+      "bytes": 26952,
+      "sha256": "b94074ba4e9718c1726c79538273132bf174d13e20b59615495951ef3ee7d6a0"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P005/i.bin",
+      "bytes": 106372600,
+      "sha256": "ef93c3e69df2cd9e4fafff3b808d1b7e71d15431bbe425730b7a7eec2a53476d"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P005/x.bin",
+      "bytes": 212745200,
+      "sha256": "0d7e69c201432a6a1086dae76136667ee3427b75d84f295f57017b30cf2f84a9"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P005/matrix.json",
+      "bytes": 93,
+      "sha256": "da96a805ebc237a1a409de07318c88b5db6b44bfdbd374cf25c70535b207956f"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P006/cells.txt",
+      "bytes": 162135,
+      "sha256": "47f79d5ba1ddbe1cb4368a12db414fb05eccab1e64567513e9bf7323e5feeec2"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P006/genes.txt",
+      "bytes": 344560,
+      "sha256": "fa727af4ef8464431135dc40ed1bcaf80fa40f27d4a1cc14558613d5f99a546e"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P006/p.bin",
+      "bytes": 14416,
+      "sha256": "56df386510783b5f42359737a7982410ed5f1d8a9f04c7a43353dcfb83c0647f"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P006/i.bin",
+      "bytes": 60889232,
+      "sha256": "4f4aff7b3f1899f95326e4930419d09f07e480fa05a50782cd4bfa5187dd5c3b"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P006/x.bin",
+      "bytes": 121778464,
+      "sha256": "6323278005480d939824deef187ac984b2c59f2a832082c5fd61514e47c5e528"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P006/matrix.json",
+      "bytes": 93,
+      "sha256": "af9d2166d40306082a043690984f7a989e505a48884751900bb94bf8610fb62a"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P007/cells.txt",
+      "bytes": 267705,
+      "sha256": "170b10c5367c43b130d0651435b7cb8f12c317bfdfa7abef0bf984746be8e673"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P007/genes.txt",
+      "bytes": 344560,
+      "sha256": "fa727af4ef8464431135dc40ed1bcaf80fa40f27d4a1cc14558613d5f99a546e"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P007/p.bin",
+      "bytes": 23800,
+      "sha256": "9d9a2f122bc7f9a4d58341a6f4411b161d35c3c9b89bcb2fd4e166678e084583"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P007/i.bin",
+      "bytes": 86285300,
+      "sha256": "0f5e76d5bdadf579a0969e26c3c994be4c7c9b7a0e2f564f867dde141f925738"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P007/x.bin",
+      "bytes": 172570600,
+      "sha256": "b3ba0b53d7d92a25f418adb9df033b69d79875f4fd8638389024e0797ec6befe"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P007/matrix.json",
+      "bytes": 93,
+      "sha256": "047d40a826ab3c3bb09e31a9b24e171a24d43363109bbd08a56a2cf9f352ab65"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P008/cells.txt",
+      "bytes": 242460,
+      "sha256": "072d603b0832287d474db434c3ffecc27b6b44b3d9447b73a806b850e0f853d0"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P008/genes.txt",
+      "bytes": 344560,
+      "sha256": "fa727af4ef8464431135dc40ed1bcaf80fa40f27d4a1cc14558613d5f99a546e"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P008/p.bin",
+      "bytes": 21556,
+      "sha256": "e5d7a636643d8ae9fbd56cf8ddd199538bb569e6f63c3f554d09d2ff1b6bb036"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P008/i.bin",
+      "bytes": 102025176,
+      "sha256": "67d3de62d4f8a8aca06261f0e9263412ac54ad727458c9e6dd07560d3f18fc02"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P008/x.bin",
+      "bytes": 204050352,
+      "sha256": "7f769d033d3f7088d0e83d5ae7cba13d778ce0c224c1f437b27995929cbe42de"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P008/matrix.json",
+      "bytes": 93,
+      "sha256": "1f69d72efd9120e8065d24499aadd2a1df1d3c6cd0dd98262fb6c227606cd68b"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P009/cells.txt",
+      "bytes": 500805,
+      "sha256": "77780b1a04e3752c68548c7e16c4ae725acb29c8c2a477a2076d7bb900d1404e"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P009/genes.txt",
+      "bytes": 344560,
+      "sha256": "fa727af4ef8464431135dc40ed1bcaf80fa40f27d4a1cc14558613d5f99a546e"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P009/p.bin",
+      "bytes": 44520,
+      "sha256": "960fa1a25bd815cd74ce8b74aa7a6cf73431e04dc2e5fb0f64e5f30f63068ce8"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P009/i.bin",
+      "bytes": 157074968,
+      "sha256": "5e74f6b364272538fc29b9e8e5cb1cfe3ee2395c991c2aca479899d42798f41e"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P009/x.bin",
+      "bytes": 314149936,
+      "sha256": "c8bf417637fbb58021b935ff45f4ed225e471657a9aba72b74fdaadccf971af8"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_and_manuscript_20261120/inputs/scoring/GSE294559_P009/matrix.json",
+      "bytes": 95,
+      "sha256": "77345d6b3c5de52fdda59f45e8a418e7a867158c62b5ab6589bfc838e8c7fdaf"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P001/rank_p.bin",
+      "bytes": 21032,
+      "sha256": "b884b93da0166319871b2c08a3920525993634c5825162e0ff6b1a21d8eda0ee"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P001/rank_i.bin",
+      "bytes": 26924028,
+      "sha256": "6ca8ce33b56cdb93360d40e3306cd2fdb4f6822db995c3f1ffb763b1de8adf26"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P001/rank_deficit2.bin",
+      "bytes": 13462014,
+      "sha256": "9e63c997fe42fa280ca012a21db20da24e1bb4ab5d2e5bb711e09a9e724c003c"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P001/rank.json",
+      "bytes": 226,
+      "sha256": "19c059785fadf6b9690ef9977c041393e27a0c4a74b4029cda2cdfc905dbb570"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P001/profile.json",
+      "bytes": 2532,
+      "sha256": "c8403379df2ddd70c86ef777bd42e12412e6992758f13f824c4bdf854f295aae"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P002/rank_p.bin",
+      "bytes": 12720,
+      "sha256": "d06c106b4bd8bbded0c53d3fcdeb521ecc57513442b4894c0c04721b0efb3774"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P002/rank_i.bin",
+      "bytes": 18967028,
+      "sha256": "14c270f79416aa7324074eb9295868774f11c39dccda94a7d0dc8a4670e04aa1"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P002/rank_deficit2.bin",
+      "bytes": 9483514,
+      "sha256": "8c3de38a4d2bab9f7cc17c77ee6121daeec883a9609b4c4f8696de83313054db"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P002/rank.json",
+      "bytes": 226,
+      "sha256": "6b4d79c5e8668172dfb56d24ea009b44376b4ced2218662b2e19e3c777fb8f09"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P002/profile.json",
+      "bytes": 2530,
+      "sha256": "75eff9b85777ecd99f47870b118dd6d61ae2cacd25901d76a0f60b0cf88e9fd4"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P003/rank_p.bin",
+      "bytes": 8464,
+      "sha256": "cbc158b39b468d98adfac70cb2b75dd2041502a5d57233251426e7c48ebdcc56"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P003/rank_i.bin",
+      "bytes": 11336724,
+      "sha256": "730d694136f0249252a73673823d3845186077094e0e477f05e2efcc03992b41"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P003/rank_deficit2.bin",
+      "bytes": 5668362,
+      "sha256": "2c4af6e7a77397e081297b3eb52c34f3aba12e29a88f305377b4a42742c27167"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P003/rank.json",
+      "bytes": 226,
+      "sha256": "ebdb585488f0bae5801593f5a8e0bf4eef4c4ce983535c9bcaf44d35f3ede5cd"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P003/profile.json",
+      "bytes": 2529,
+      "sha256": "e299cf650cef55099ece543fdc17ea154129b9d9e08dac27d7feb5f040be4741"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P004/rank_p.bin",
+      "bytes": 21884,
+      "sha256": "08af022b7a6a0300af4098dc7e195216a90ec97844757073ad5a1c285dde6fc5"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P004/rank_i.bin",
+      "bytes": 30564752,
+      "sha256": "b441cf2d6f1fb373588cbb3c0760490cdbb76e70a1c7bc92debf4e95ce33138f"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P004/rank_deficit2.bin",
+      "bytes": 15282376,
+      "sha256": "d9ae400dd3d1b539fdf8ec6f9e645af3cbd9326eafef4f509892a693bdf3525e"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P004/rank.json",
+      "bytes": 226,
+      "sha256": "1757464ec14dd899144f74b5e59b0ca1c3e12f1a95b64eb7b1853eea4a9c0064"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P004/profile.json",
+      "bytes": 2532,
+      "sha256": "4bb25952a713af04241e199efeff04a0af09300af90764d589d3f3c90be6eec2"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P005/rank_p.bin",
+      "bytes": 26952,
+      "sha256": "d4cd2686016a728876ee797519a6a36bce6a8b37b37ec982a8f59b7eebabcb12"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P005/rank_i.bin",
+      "bytes": 37789400,
+      "sha256": "50c38d3d3571f04f97a0133fe5eca436328219ccd66b54e856fc3f357f6db05b"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P005/rank_deficit2.bin",
+      "bytes": 18894700,
+      "sha256": "26ed001f8d3ec0e0724510c686a55c4f78171b3c07c621aa084ad3d07a7c4795"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P005/rank.json",
+      "bytes": 226,
+      "sha256": "2ce3c40b804085f2a58bc38480b434e87eba62a9415814b178ae199995df8bc9"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P005/profile.json",
+      "bytes": 2534,
+      "sha256": "8787730717db259c87edbb464ef7fa8faef46d51003b5eb710cb073560cbc9a1"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P006/rank_p.bin",
+      "bytes": 14416,
+      "sha256": "af96e5800c5869a055ec99f0f95bf41f69f2d40bd972a9fd1ed35c18d52d7170"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P006/rank_i.bin",
+      "bytes": 19846692,
+      "sha256": "d383dc8cffe56cc8696bda5576256df88105d29f6f7490e3c7f3a8bf318ce12c"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P006/rank_deficit2.bin",
+      "bytes": 9923346,
+      "sha256": "a65f71c9610e0c292c92ffbb96fe3c3540dfeb62be2a06df84febf55e1b02375"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P006/rank.json",
+      "bytes": 226,
+      "sha256": "254096fcfcc71c02e79831f8e9438694b99d8b006abdc3d22cadfb9421d8c96d"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P006/profile.json",
+      "bytes": 2531,
+      "sha256": "622bae8043216f86e2e2e081e920720340c5a16d9a658864d7ce0d8d86eaf7cd"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P007/rank_p.bin",
+      "bytes": 23800,
+      "sha256": "1ae9ddb1e5ebfa9f5416a75023bcbb640b459faaaae637d15ef4ca9f00c4691f"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P007/rank_i.bin",
+      "bytes": 33145144,
+      "sha256": "d5df4412b791bfb46898bcd8cec9d4647aaacbdad3d63012479d2894f1d7e8bb"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P007/rank_deficit2.bin",
+      "bytes": 16572572,
+      "sha256": "28d80cd98375fd07145f420e92f9dda0dd9f8a29e44de9fdd90f8046b2f07c8d"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P007/rank.json",
+      "bytes": 226,
+      "sha256": "ac117a900fdc09b50408e5bdc865596fc5bc514d6918efca9c70754486ecbef7"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P007/profile.json",
+      "bytes": 2532,
+      "sha256": "e0d9d4902f754941b93c1f65691c3253182afca2e27bc081be967ac37f47e7f7"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P008/rank_p.bin",
+      "bytes": 21556,
+      "sha256": "d2a7baa971bd91fad7649819b50afeb80252573ef1b22f3973c456b7169579a4"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P008/rank_i.bin",
+      "bytes": 30528744,
+      "sha256": "641efc6ac27f0e9b72c7e0ca24f18a942b8b45a1ff16c3486c2e2d2e4d751143"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P008/rank_deficit2.bin",
+      "bytes": 15264372,
+      "sha256": "9086332ad4b6cbe7f3f5f6ef99ba86a4b946013248ed36a8eca5510872e3cd42"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P008/rank.json",
+      "bytes": 226,
+      "sha256": "90697e15f58c44ef70a48c48a68242ffc4794f5f60e0db520d75e2461c017389"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P008/profile.json",
+      "bytes": 2533,
+      "sha256": "d9ea91f0c658a089f7752fe0ad18eabd2f50044132d37c5cbcb2ac7cb7ebb7e3"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P009/rank_p.bin",
+      "bytes": 44520,
+      "sha256": "6ce1bb5a8c0e806b1b3a35eff53948ad7f1684876f75925e86dda895b16f6703"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P009/rank_i.bin",
+      "bytes": 61621504,
+      "sha256": "ef0e84dc7e98ccf336de9ed1f07af669316a9ba69daa89116a0192d0abf7c964"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P009/rank_deficit2.bin",
+      "bytes": 30810752,
+      "sha256": "307c4a4c9214d991a929845030b4d3c4b5f5cc30fe042bc02e133a463de01802"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P009/rank.json",
+      "bytes": 228,
+      "sha256": "f13ee83df37bf6d28b3e4b5705c462f819231af173fb838c55b4ec8f0ec5111a"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/cache/GSE294559_P009/profile.json",
+      "bytes": 2535,
+      "sha256": "a4d3624525e3eb11d6ec86b9294d1d4f8db30bed016a69b518cd31101ffe274f"
+    }
+  ],
+  "data_and_protocol_inputs": [
+    {
+      "path": "ODRP修正_20261104/exploration/group_round3_matched_support_20261123/预检方案.md",
+      "bytes": 3372,
+      "sha256": "0661453a425b0fee2f8f3057738178b7d16c4f26aef937b2ab4b8a72328c2a15"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round3_matched_support_20261123/selection_freeze.json",
+      "bytes": 2893,
+      "sha256": "211ed82dea085403f2248418f36dc7f6129372c17f905bf8e4f282fb08e293c2"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round3_matched_support_20261123/inputs/selected_six.json",
+      "bytes": 53411,
+      "sha256": "2d253e5a10d348634afe0f157a124b65eda803f6aaefc877ef48a287c669a5cb"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round3_matched_support_20261123/inputs/units.csv",
+      "bytes": 2550,
+      "sha256": "f29e2e57eb17c32b199151d0c0c42fdacf76cb89569a4dc4d6e1bb524891f370"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round3_matched_support_20261123/checks/GSE294559_bank.json",
+      "bytes": 636,
+      "sha256": "e95365121a64f0640b95762c67adbcba175d0ed1fc6843fb518d4f095983a5cd"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round3_matched_support_20261123/checks/native_gene_mapping.csv",
+      "bytes": 11328,
+      "sha256": "e07217f646a2ee3b05e06b92dbd45dbb9a67e14383827ec8467cf9d0aa7ed6ef"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round3_matched_support_20261123/scripts/freeze_selection.py",
+      "bytes": 3627,
+      "sha256": "3fbdf618b166badbc43f5fe5fa490743a2ae32f641ff84d456b2aa41c6dab6fe"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round3_matched_support_20261123/scripts/score_preflight.py",
+      "bytes": 12782,
+      "sha256": "1106a77c5f0299ab44e049a79198d7e19f0fe40b08f5a971a4e8ca33b7fb4877"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round3_matched_support_20261123/inputs/native_depth/GSE294559_P001.csv.gz",
+      "bytes": 93642,
+      "sha256": "be84c0aa4cdd1f9b225bf9fd7cde247b2c7496e28fb4d7b02c176f006e1f0a14"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round3_matched_support_20261123/inputs/native_depth/GSE294559_P002.csv.gz",
+      "bytes": 56885,
+      "sha256": "8a327f8d6a4f2a579e8fb7f90d6654245bdfaf8120d8a13f9d04f1b0cd8a83d0"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round3_matched_support_20261123/inputs/native_depth/GSE294559_P003.csv.gz",
+      "bytes": 39683,
+      "sha256": "05e25d209a3f403a865bf3479c1f5782bf9efd6510089a56a16c0f7bda40ed66"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round3_matched_support_20261123/inputs/native_depth/GSE294559_P004.csv.gz",
+      "bytes": 97630,
+      "sha256": "9e0aa15ed360cafd935280d83ec5d77476be1840c01239a68b3ac7907a3ffc35"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round3_matched_support_20261123/inputs/native_depth/GSE294559_P005.csv.gz",
+      "bytes": 120211,
+      "sha256": "099b2e689ded9acd022783fd77a7031636fa32877fa36caa55325cc6f3197e94"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round3_matched_support_20261123/inputs/native_depth/GSE294559_P006.csv.gz",
+      "bytes": 66253,
+      "sha256": "6c628be8f06142d5ddbc0eb16897a1caedcf298de164b6269d720ecaa10c2349"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round3_matched_support_20261123/inputs/native_depth/GSE294559_P007.csv.gz",
+      "bytes": 106199,
+      "sha256": "d75cd4bd754be5f4a61fb2c81430b5b0b3f6aed18ef9c05fb79e6a00e706af22"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round3_matched_support_20261123/inputs/native_depth/GSE294559_P008.csv.gz",
+      "bytes": 98258,
+      "sha256": "d36f5dffe5038c7d69951d314908efa4394224bd2dc65e0eb9fca9644b92a04f"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round3_matched_support_20261123/inputs/native_depth/GSE294559_P009.csv.gz",
+      "bytes": 194155,
+      "sha256": "2d1b55c78064347030991ddbb46987809920cf8c74ec7b8251ac61c34fc3c7be"
+    }
+  ]
+}

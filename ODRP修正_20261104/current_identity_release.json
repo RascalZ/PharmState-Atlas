@@ -1,0 +1,18 @@
+{
+  "release": "identity_phase1_20261104",
+  "status": "structurally_validated_with_explicit_unresolved_identities",
+  "studies": "identity/studies/study_registry.csv",
+  "bulk_samples": "identity/studies/bulk_sample_registry.csv",
+  "sc_samples": "identity/cells/sample_identity.csv",
+  "sc_cells": "identity/cells/cell_identity.csv",
+  "drugs": "identity/drugs/registry_v1/drug_registry.csv",
+  "mechanical_pilot": "staging/pilot_GSE173278_v2",
+  "mechanical_all_cells": "staging/all_cells_v2",
+  "cross_validation_and_input_hashes": "reports/phase1_cross_validation.json",
+  "report": "reports/身份修复阶段报告.md",
+  "production_database_modified": false,
+  "scoring_recalculated": false,
+  "all_biological_identities_resolved": false,
+  "GSE217956_hold": "Unresolved batch-to-GSM plus verified repeated normalization in derived H5AD; source H5 retained for later expression repair",
+  "previous_staging_versions": "Retained as trial history; use v2 consistently"
+}

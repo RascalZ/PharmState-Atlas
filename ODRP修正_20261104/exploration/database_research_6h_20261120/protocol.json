@@ -1,0 +1,48 @@
+{
+  "scope": "Bounded exploratory addendum to the accepted 1110-1 delivery. Scientific method and production release remain HOLD.",
+  "handoff": "ODRP修正_20261104/progress/database_research_6h_handoff_20261120/6小时执行指令.md",
+  "r3": {
+    "signature": "sig-21120",
+    "source": "CTRP",
+    "program": "cycle_program",
+    "methods": ["ucell_signed", "bcs"],
+    "versions": ["common_raw4", "common_raw4_remove_all11"],
+    "studies": ["Krieger2021_PDAC", "GSE173278"],
+    "roster": "Only the archived is_main PDAC PDO and GBM173_primary_firstgen units. All registered units and donors remain in the output.",
+    "labels": "Reuse original within-unit strict Q25/Q75 labels and original grouping gate. No recomputing labels. Pre-serialization distinct-score status is authoritative if float serialization affects the count.",
+    "steps": ["M0_full", "M0_on_M1", "M1"],
+    "support": "Use refinement_20261110 support_lib.R preflight and design. M0_full on all original eligible S/R with finite cycle. M0_on_M1 and M1 use identical depth support, with M0_on_M1 validated against the direct mean difference. Keep failed diagnostics. M1 is Y ~ G + ns(log1p(UMI), df=3).",
+    "pairing": "Report available units per method and step, then all-three-step common units per method, then all-three-step common units in both methods, averaging units within each donor and donors within each study. Report both-method pairing per step as well. Across methods identical units need not contain the same cells.",
+    "leave_one_out": "Re-average donors for each step on the both-method common unit roster. Never compare estimates pooled across studies.",
+    "near_zero_display_abs": 0.01,
+    "placement": "A main-text study-difference panel requires clear persistent contrary directions in both methods on shared units/donors, interpreting small estimates, denominator losses, and leave-one-out ranges. Otherwise supplement with exact step and method. Descriptive only, no new P or q."
+  },
+  "r4": {
+    "signature": "sig-21426",
+    "source": "CTRP",
+    "methods": ["ucell_signed", "bcs"],
+    "fixed_programs": {"EMT_program": 194, "hypoxia_program": 190, "apoptosis_program": 159},
+    "priority": "SCP1644 full endpoint if qualified within 45 minutes of this turn. Otherwise immediately use the fixed 158-gene sensitivity on Krieger and HCMI before GSE214295. GSE296813 optional only with qualified four baseline tumour Ctrl inputs.",
+    "scp1644_gate": "Existing lawful access or exact author-public archive, traceable distinct donors, no-ex-vivo-intervention baseline PDO, known culture condition, author UMI integer counts and original axes, full uniquely matched fixed programs and cycle, both drug arms, original support. Exclude biopsies and treatment/culture perturbation or replicate pseudo-donors.",
+    "sensitivity_id": "apoptosis_remove_GPX1_158",
+    "sensitivity_label_zh": "凋亡程序移除 GPX1",
+    "change": "Remove exactly GPX1 from apoptosis. Keep EMT, hypoxia, common_raw4 cycle, drug signature and original labels. Full and reduced share old eligible M2 S/R cells for Krieger/HCMI. For eligible external inputs run original support preflight for each program, requiring identical qualifying support across all 3.",
+    "score": "Mean of exact matched log1p(CP10k) genes, using total UMI across the unchanged native count axis per cell. Require unique coverage for each fixed program. Missing genes are not zeros. For new scored inputs require 200 uniquely matched per signature arm and original per-cell detected-input/scoring/strict group rules from the 1110-1 adapter.",
+    "event": "Strictly below all three R type-7 pooled supported S/R Q25s computed within each unit and method. Re-estimate only the apoptosis threshold in the paired variant. Save counts, rates, new/lost events and changes per arm. Retain true zero events and original full-version HOLDs.",
+    "near_zero_display_pp": 1.0,
+    "inference": "Separate studies and their donor denominators. Actual proportions only. A 158 result cannot qualify the 159 endpoint. No new conditional model or matched reference fits.",
+    "GSE214295_roster": ["GSM6603327", "GSM6603328", "GSM6603329"],
+    "GSE296813_roster": ["GSM8977486", "GSM8977488", "GSM8977490", "GSM8977492"]
+  },
+  "hcmi": {
+    "scope": "The fixed_full Fig. 2 actual joint-low difference among all originally supported nuclei. Three mutually exclusive classes: named GLS/MOS/PLS, author_unclassified, unmatched. Keep named-state breakdown and author codes including ALS to PLS.",
+    "decomposition": "Per donor and method, 100 * (category S events / all supported S nuclei - category R events / all supported R nuclei). Derive unmatched events by subtraction only when needed. Zero-size subgroup rate remains missing. Compare against original observed gap and reconcile exact event counts.",
+    "inference": "Descriptive event allocation. The historical multistate model 0/8 remains HOLD and is not rerun."
+  },
+  "database": {
+    "old_query_rows": [16, 16, 72],
+    "query1": "Same donor and same units in both methods through all three 5-FU steps, with available estimates and failure reasons for nonpaired positions.",
+    "query2": "Per donor and method in each pancreatic study, both fixed full and 158 actual co-low outcomes, HOLD reasons and traceable numerators and denominators."
+  },
+  "preserved_evidence": ["original R3 0/24 and 0/9", "GSE185214 erlotinib 0/4 per method", "Krieger barcode-state labels unresolved", "p100 method divergence", "historical HCMI multiple-state 0/8", "GSE214295 full 159 0/3 per method"]
+}

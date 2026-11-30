@@ -1,0 +1,5 @@
+dataset_id,bank,reason,n_sets,set_ids
+GSE294559,study_GSE294559,down_detection_per_unit_p95_gap_above_limit,26,C002|C007|C009|C010|C032|C042|C048|C049|C065|C075|C101|C109|C121|C132|C136|C138|C139|C151|C154|C155|C159|C161|C169|C172|C186|C196
+GSE294559,study_GSE294559,down_mean_logCP10k_per_unit_p95_gap_above_limit;down_detection_per_unit_p95_gap_above_limit,2,C113|C197
+GSE294559,study_GSE294559,up_detection_per_unit_p95_gap_above_limit,1,C149
+Krieger2021_PDAC,study_Krieger2021_PDAC,down_detection_per_unit_p95_gap_above_limit,8,C012|C053|C056|C112|C119|C150|C170|C192

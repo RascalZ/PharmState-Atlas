@@ -1,0 +1,7 @@
+"donor","region","gsm","material","method","trigger_max_absolute_malignant_fraction_difference","n_malignant_finite","grouped_high","grouped_low","support_high","support_low","status","reason","estimate"
+"JK153",1,"GSM5264747","tissue","ucell_signed",0.490566037735849,874,219,219,197,172,"eligible_support","",-0.334870038360259
+"JK153",1,"GSM5264747","tissue","bcs",0.490566037735849,874,219,219,195,171,"eligible_support","",-0.329687055209078
+"JK153",1,"GSM5264748","explant","ucell_signed",0.490566037735849,701,175,175,145,145,"eligible_support","",-0.257554325976028
+"JK153",1,"GSM5264748","explant","bcs",0.490566037735849,701,175,175,149,147,"eligible_support","",-0.261655001408092
+"JK153",1,"GSM5264749","explant","ucell_signed",0.490566037735849,640,160,160,136,117,"eligible_support","",-0.245826640585503
+"JK153",1,"GSM5264749","explant","bcs",0.490566037735849,640,160,160,130,114,"eligible_support","",-0.244868738386527

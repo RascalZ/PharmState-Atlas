@@ -1,0 +1,45 @@
+.discovery-page {
+  padding-block: clamp(32px, 5vw, 62px) 70px;
+}
+.discovery-page > h1 {
+  margin: 0 0 23px;
+  font: 400 clamp(38px, 4.25vw, 54px)/1.06 var(--serif);
+  letter-spacing: -.035em;
+}
+.browse-views {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 0 clamp(14px, 2.2vw, 30px);
+  margin-bottom: 23px;
+  border-bottom: 1px solid var(--border);
+}
+.browse-views a {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 0 10px;
+  color: var(--muted);
+  border-bottom: 2px solid transparent;
+  font-size: 14px;
+}
+.browse-views a:hover { color: var(--ink); text-decoration: none; }
+.browse-views a[aria-current="page"] { color: var(--ink); border-color: var(--ink); font-weight: 600; }
+.browse-views .atlas-stats-link { margin-inline-start: auto; color: var(--accent); }
+.browse-count { margin-left: auto; white-space: nowrap; font: 12px/1.5 var(--mono); color: var(--muted); }
+.browse-distribution { max-width: 860px; min-width: 0; }
+.browse-chart-heading { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+.browse-chart-heading h2 { font: 400 clamp(24px, 2.6vw, 34px)/1.17 var(--serif); }
+.browse-chart-switch { display: flex; flex-wrap: wrap; gap: 2px; padding: 2px; border: 1px solid var(--border); border-radius: 4px; background: var(--soft); }
+.browse-chart-switch button { border: 1px solid transparent; border-radius: 3px; padding: 5px 10px; font-size: 13px; color: var(--muted); background: transparent; }
+.browse-chart-switch button[aria-pressed="true"] { border-color: var(--border); background: var(--sheet); color: var(--ink); }
+.browse-distribution .chart-data { font-size: 13px; margin: 14px 0; }
+.browse-distribution .chart-data summary { width: fit-content; color: var(--accent); }
+.browse-distribution .chart-data ul { padding: 0; list-style: none; max-width: 480px; }
+.browse-distribution .chart-data li { border-bottom: 1px solid var(--border); }
+.browse-distribution .chart-data a { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; }
+.browse-distribution .chart-data span { font-family: var(--mono); font-size: 12px; }
+@media (max-width: 640px) {
+  .browse-views { gap: 0 15px; margin-bottom: 16px; }
+  .browse-views a { min-height: 44px; }
+  .browse-views .atlas-stats-link { margin-inline-start: 0; }
+}

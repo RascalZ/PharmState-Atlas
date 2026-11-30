@@ -1,0 +1,26 @@
+{
+  "frozen_on": "2026-11-23",
+  "stage": "before retrieving ICM count matrices or computing ICM outcomes",
+  "study": "GSE296813",
+  "super_series": "GSE296820",
+  "scope": "Exploratory expression association. Independent unit is the donor-derived PDO line. One GEO library per model and condition.",
+  "signature": "CTRP sig-21426 oxaliplatin",
+  "methods": ["ucell_signed", "bcs"],
+  "roster": {
+    "PDO3T": {"DMSO": "GSM8977486", "ICM": "GSM8977487"},
+    "PDO51T": {"DMSO": "GSM8977488", "ICM": "GSM8977489"},
+    "PDO54T": {"DMSO": "GSM8977490", "ICM": "GSM8977491"},
+    "PDO84T": {"DMSO": "GSM8977492", "ICM": "GSM8977493"}
+  },
+  "excluded": {"GSM8977485": "PDO3N, normal culture from PDO3 donor"},
+  "axis_and_scale": "Verify nonnegative integer native UMI, nonempty unique native barcode and stable feature ID axes, unique exact symbols for all endpoint genes, and pair-compatible author feature definitions and signature coverage. Per-gene log1p(CP10k) on the original author UMI totals; unweighted mean. Depth is log1p(UMI).",
+  "programs": {"EMT_program": 194, "hypoxia_program": 190, "apoptosis_program_158": 158, "cycle_program": 312},
+  "grouping_and_support": "Reuse archived classify and R4 M2 preflight independently for each library and method. Signed UCell retains the archived shared signature detection eligibility. Strict lower and upper quartile groups, no reassignment when restricting support. Use the identical ordered M2 support across all three programs. Leave 159-gene apoptosis out of the ICM endpoint.",
+  "primary": "Within each PDO and method, combine qualified DMSO high and low cells and take the R type 7 25th percentile of each of the three scores. Use these three thresholds in both arms. The event is the intersection of three strict lower-than comparisons. Exact threshold ties fail that program's comparison. Distinguish observed zero events with a positive denominator from missing data.",
+  "within_condition_threshold_sensitivity": "Compute the three 25th percentiles independently in each arm on the same original eligible cells and method, with type 7 and strict lower-than comparisons. The ICM arm can be described with local thresholds when the paired DMSO thresholds are unavailable.",
+  "common_range_sensitivity": "For each model and method intersect the two arms' original R4 M2 depth and 312-cycle windows and their realized bounds. From each arm's original M2 support, retain cells with both covariates inside the common closed rectangle. Apply the fixed original labels and DMSO thresholds. Recheck the existing R4 support gates on each retained arm, including 100 or more cells per group, covariate variation, original joint quintile-bin mixing, outcome variation and design conditioning. Record candidate retained counts even on HOLD. Present the original arm estimates even if a paired interpretation is HOLD.",
+  "cycle_context": "Report 312-gene cycle median over author count cells with finite depth and cycle before any tail filtering. Also give each method's finite signature-score subset median and n.",
+  "contrasts": "100 times high event fraction minus low event fraction in each arm. Paired shift is ICM minus DMSO contrast. Summarize with equal weight across donors having both arm estimates in that analysis. Report shared-range comparability separately and preserve all four model positions.",
+  "independent_audit_model": "PDO3T, first listed model. Recompute both arms from native counts or independently read count-derived cell inputs as available, and reconstitute plotted fractions from counts. Keep audit inputs and evidence.",
+  "resources": "Use existing Python and R runtimes. Lower branch process priority, cap native threads at one, process only one model at a time, check available memory and disk first, and retain restart receipts per GSM. Prioritize 1120-1."
+}

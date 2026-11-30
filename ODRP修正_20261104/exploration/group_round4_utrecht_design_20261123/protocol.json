@@ -1,0 +1,67 @@
+{
+  "task_id": "e72e9e89676c41de",
+  "parent_task": "38fd41eb0eb24d36",
+  "frozen_at_utc": "2026-11-23 10:55:11 UTC",
+  "scope": "Prospective synthetic-only design sensitivity. Zero observed culture or response values. No endpoint lookup.",
+  "replicates": 5000,
+  "root_seed": 2026112304,
+  "rng": "NumPy Generator PCG64 seeded per replicate by SeedSequence([root_seed, replicate_id]); ids 1 through 5000",
+  "donor_counts": [
+    18,
+    36
+  ],
+  "paired_size_design": "The first 18 donors are retained in the 36-donor scenario. Shared latent draws across beta and rho; scenario comparisons are paired. Monte Carlo iterations are independent.",
+  "double_culture_donors_one_based": [
+    1,
+    19
+  ],
+  "correlations": [
+    0,
+    0.6,
+    0.9
+  ],
+  "signature_coefficients": [
+    0,
+    0.35,
+    0.7
+  ],
+  "cycle_coefficient": 0.5,
+  "predictor_icc": 0.6,
+  "residual_icc": 0.5,
+  "residual_sd": 1,
+  "assumptions": "C, Z and E are independent standard normals on the line margin, each decomposed into independent donor and line effects. S=rho*C+sqrt(1-rho^2)*Z, Y=0.5*C+beta*S+E. Noise SD is the unit. Effects span hypothetical quarter-to-unit scales and are not estimates or biologically meaningful thresholds. One line per donor except donors 1 and 19, each with a second line if present. Complete data, exchangeable donors, no batch shift or measurement censoring. Y stands for an already summarized line endpoint.",
+  "estimand": "Mean across held-out donors of (baseline absolute error minus augmented absolute error). Baseline uses intercept+C, augmented intercept+C+S. Unpenalized least squares. In training each donor weighs 1, split evenly across its cultures. Centering/scaling is derived from the training fold only (or algebraically identical projection); held-out errors averaged across lines within donor. All sibling cultures withheld together.",
+  "influence": "For EACH donor j remove all of j, then repeat all remaining held-out folds with refitted models, training on n-2 donors. Record max_j |delta_minus_j-delta|, any sign change (strict product <0), positive-to-nonpositive sensitivity among positive datasets, robust-positive fraction (delta>0 and every deletion>0), most influential donor being a two-line donor, and range for the example. Exact zero flagged separately; no practical near-zero cutoff.",
+  "precision": "For an independent donor under the same Gaussian law compute exact expected absolute errors of those same n leave-one-out fits via folded normal moments; average over folds. Compare the result with the observed synthetic CV difference by bias, RMSE and sign disagreement. Separately give infinite-data oracle delta and partial R-squared, avoiding confusion with finite-training performance.",
+  "reporting": "For each sample size, beta, rho: number planned, evaluable and failures, two MAEs, mean/median/SD/2.5th/97.5th percentiles of delta, probability delta>0, leave-one sensitivity, and Wilson 95% Monte Carlo limits/Monte Carlo SE for proportions. Empirical 95% ranges describe variation across synthetic studies; Monte Carlo error describes the simulation only. No test, alpha, clinical decision or success threshold added.",
+  "numerics": "Repeated datasets with unusable primary or deletion fits are counted and reported separately; no donor dropped from a validated fit. All planned replicates are retained for probability denominators except explicitly conditional estimates, which report numerator/denominator. Operational safeguards only protect floating point solvability.",
+  "verification": "Literal weighted least-squares using train-only standardization validates every full and delete-one estimate on a prespecified set of test replicates. Check prediction losses, group weights and expected Gaussian risk; null duplicate-by-rho invariance, no ineligible fits silently dropped. Save the first replicate n=18, rho=0.6, beta=0.35 with donor predictions and all deletion results.",
+  "design_sources": [
+    {
+      "path": "ODRP修正_20261104/exploration/group_round1_iri_drug_response_20261123/增量检验预设方案.md",
+      "sha256": "1cc3f4968b7bccbb750aabe4c655db6768fd4357e9f7cdf8db58ca41500fb42a"
+    },
+    {
+      "path": "ODRP修正_20261104/current_repair_release.json",
+      "sha256": "db450df47f3435e31f17a63ededf6b810caa5815cc0ff28ea101fcc2be048944"
+    },
+    {
+      "path": "ODRP修正_20261104/cohort/eligibility_errata_20261104.json",
+      "sha256": "b89d030d54075d1f1293db5ffd76a71e27ab46f4a6dba1661e267d713a865036"
+    },
+    {
+      "path": ".agents/skills/statistical-power/SKILL.md",
+      "sha256": "a969660eafdc3504ac36e49bd7ded00e18b00fe5cef5699940d5d8281e24dd3d"
+    },
+    {
+      "path": ".agents/skills/statistical-power/references/simulation_based_power.md",
+      "sha256": "963fd56791e6db1bffb94efda7c9bef9c3195e3dec3e2a9918d17f3536ec150f"
+    },
+    {
+      "path": ".agents/skills/statistical-power/references/effect_sizes.md",
+      "sha256": "b2e3c9578dce59222797ea55e9bc2c3883764adfdfdc0eed3793fb4d71fbf0a7"
+    }
+  ],
+  "skill": "statistical-power 1.3; custom synthetic simulations for a predictive error estimand; no null-hypothesis test specified",
+  "output_dir": "exploration/group_round4_utrecht_design_20261123"
+}

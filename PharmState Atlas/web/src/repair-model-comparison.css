@@ -1,0 +1,7 @@
+.repair-legend {display:flex;align-items:center;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:12px;margin:8px 0;}
+.repair-legend span {display:inline-flex;align-items:center;gap:6px;}
+.repair-legend i {background:var(--accent);border-radius:50%;width:10px;height:10px;}
+.repair-legend span + span i {background:var(--plot-copper);width:8px;height:8px;border-radius:0;transform:rotate(45deg);}
+.repair-selected .tool-scroll {margin-top:8px;}
+.repair-selected td:last-child span {display:block;white-space:nowrap;}
+

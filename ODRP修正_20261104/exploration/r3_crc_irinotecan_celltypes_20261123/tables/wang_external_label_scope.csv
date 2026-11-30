@@ -1,0 +1,10 @@
+Original,Region,CellType,n_cells
+Invivo,Normal,Epithelial,466
+Invivo,Normal,Immune,1
+Invivo,Tumor,Epithelial,770
+Invivo,Tumor,Immune,72
+Invivo,Tumor,Mesenchymal,36
+Organoid,Normal,Epithelial,1122
+Organoid,Tumor,Epithelial,1802
+Organoid,Tumor,Immune,21
+Organoid,Tumor,Mesenchymal,155

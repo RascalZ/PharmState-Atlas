@@ -1,0 +1,39 @@
+{
+  "print_size_mm": [
+    165,
+    212
+  ],
+  "png_pixels": [
+    2273,
+    2921
+  ],
+  "png_dpi": [
+    350.012,
+    350.012
+  ],
+  "svg_text_elements": 124,
+  "svg_images": 0,
+  "pdf_raster_images": 0,
+  "geometry_readback": {
+    "occurrence_markers": 62,
+    "assay_markers": 44,
+    "rho_markers": 4,
+    "interval_endpoints": 8
+  },
+  "max_coordinate_errors_data_units": {
+    "A": 1.1322928905599383e-07,
+    "B": 1.3012900268449812e-07,
+    "C": 9.946955037420935e-08,
+    "D": 1.2537610238894104e-07,
+    "E": 1.234886926049228e-07,
+    "F": 1.345460027835088e-07,
+    "G": 4.409722187403986e-08
+  },
+  "conditional_single_group_zero_rows": 4,
+  "support_hold_rows": 1,
+  "output_sha256": {
+    "png": "0d145fbd71e1ab0cbaf390cdf0c3097ada884958770bf5c0df348c5615998cbf",
+    "pdf": "eab0ad7a6725e35c0abedf5292343e4596893d8914d1d66d019a283255a3232f",
+    "svg": "aca07fb6e37285550b13948403a411b17eeefb13e425c8e5e13911fa2bebc60a"
+  }
+}

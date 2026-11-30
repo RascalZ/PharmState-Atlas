@@ -1,0 +1,17 @@
+.joint-definition {font-size:13px;color:var(--muted);margin:4px 0 12px;}
+.joint-tool section + section {margin-top:22px;}
+.joint-tool td small {color:var(--muted);white-space:nowrap;}
+.joint-study {display:block;}
+.joint-tool .joint-pick {border:0;padding:2px 0;color:var(--accent);background:none;text-decoration:underline;text-underline-offset:3px;font:inherit;}
+.joint-current td {background:var(--hover);}
+.joint-tool .tool-section-head h2 small {font-size:13px;font-weight:400;color:var(--muted);}
+.joint-chart-choice {display:inline-flex;max-width:100%;border:1px solid var(--rule-strong);border-radius:4px;}
+.joint-chart-choice button {background:var(--sheet);color:var(--ink);border:0;padding:6px 11px;font:inherit;font-size:13px;}
+.joint-chart-choice button:first-child {border-radius:3px 0 0 3px;}
+.joint-chart-choice button:last-child {border-radius:0 3px 3px 0;}
+.joint-chart-choice button[aria-pressed="true"] {background:var(--accent);color:var(--accent-ink);}
+.joint-chart-choice button:focus-visible {position:relative;outline:2px solid var(--ink);outline-offset:2px;}
+@media (max-width:600px) {
+  .joint-chart-choice button {min-height:44px;}
+}
+

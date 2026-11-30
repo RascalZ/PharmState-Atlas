@@ -1,0 +1,3 @@
+﻿source_file,source_line,family,B,n_complete,n_missing,real_T,n_observed_at_least_real,observed_exceedance_fraction,MC95_lower_observed,MC95_upper_observed
+exploration/pdac_r4_source_matched_controls_20261106/tables/primary_empirical_comparisons.csv,2,expression_matched,199,199,0,1.36630266821294,4,0.020100502512562814,0.005503214913640475,0.05066295588664333
+exploration/pdac_r4_source_matched_controls_20261106/tables/primary_empirical_comparisons.csv,3,cycle_matched,199,199,0,1.36630266821294,78,0.39195979899497485,0.3236906745012556,0.46349866824816116

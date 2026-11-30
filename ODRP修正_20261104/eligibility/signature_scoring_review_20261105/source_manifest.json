@@ -1,0 +1,67 @@
+{
+  "created_utc": "2026-11-05T10:20:34.076111+00:00",
+  "beyondcell_commit": "30d986a3353bc8c9d7c57d25d820ef683f1656a9",
+  "UCell_code": "GitHub master snapshot retrieved for inspection on 2026-11-05; local hash freezes reviewed content, not a declared executed package version",
+  "github_connector_reads": [
+    "R/Score.R",
+    "CHANGELOG.md",
+    "carmonalab/UCell/R/HelperFunctions.R"
+  ],
+  "binary_download": "Direct public raw.githubusercontent.com fixed-commit HTTP download; RData inspection only, no package installation",
+  "copied_from_previous_verified_snapshot": [
+    "beyondcell_DESCRIPTION",
+    "beyondcell_LICENSE"
+  ],
+  "files": [
+    {
+      "file": "beyondcell_CHANGELOG.md",
+      "bytes": 4712,
+      "sha256": "affc1c0c8dd91fcf47a23b079cea9f672b1ebf6c2b57cb03e273dbd0bf83a190"
+    },
+    {
+      "file": "beyondcell_data_drugInfo.RData",
+      "bytes": 190469,
+      "sha256": "34720add1623a176643672d954a1c72237cad80a9ac8768b78d54aaa4d3b0f2a"
+    },
+    {
+      "file": "beyondcell_data_SSc.RData",
+      "bytes": 1227972,
+      "sha256": "6ecdd12461815eac6748421012babe5892e94ff9d74b5e3ecea7bd273edf1232"
+    },
+    {
+      "file": "beyondcell_DESCRIPTION",
+      "bytes": 1676,
+      "sha256": "9b3b571c2a4e301fc44ea2c6fcc64430f0533381c4a0ac38499993aaa482349c"
+    },
+    {
+      "file": "beyondcell_LICENSE",
+      "bytes": 13027,
+      "sha256": "8cf75401a22d35500fb99117b38d09a8e41a631705fc50462b3083230f5a8b24"
+    },
+    {
+      "file": "beyondcell_R_Genesets.R",
+      "bytes": 10802,
+      "sha256": "2b17a6b0170167a529c2968f3aa823df7a8d8e38f491597b6a4aa62aa23674b4"
+    },
+    {
+      "file": "beyondcell_R_objects.R",
+      "bytes": 3744,
+      "sha256": "d53ca2d38a7517e418c3ced1bc4cf65c5fe13669da4d6a29c788798d08882b9f"
+    },
+    {
+      "file": "beyondcell_Score.R",
+      "bytes": 13392,
+      "sha256": "12699f488626d8025902a5333c880831ca820e429231d65d5efc12258e9fda84"
+    },
+    {
+      "file": "beyondcell_tutorial_BCS_normalization_README.md",
+      "bytes": 14733,
+      "sha256": "a7c2a825f32b73078cf5bc316ab25b5adb7b8ecef983f74e7b5b8648df36bb73"
+    },
+    {
+      "file": "UCell_HelperFunctions_reviewed.R",
+      "bytes": 20904,
+      "sha256": "fa8bb698021326a8388512efb732d32cc4302876def8e45b52060a507ea44e30"
+    }
+  ]
+}

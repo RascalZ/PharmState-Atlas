@@ -1,0 +1,13 @@
+﻿pdo_id,donor_id,source_id,source_file,source_pdf_page,assay_match_level,passage_match,aliquot_match,primary_common_11,selection_note
+p003,p003,pdac03,pdac03_counts_full.csv,12,same PDO line,unknown,unknown,False,one frozen profile
+p018,p018,pdac18,pdac18_counts_full.csv,12,same PDO line,unknown,unknown,True,one frozen profile
+p019,p019,pdac19,pdac19_counts_full.csv,12,same PDO line,unknown,unknown,True,one frozen profile
+p022,p022,pdac22,pdac22_counts_full.csv,12,same PDO line,unknown,unknown,True,one frozen profile
+p026,p026,pdac26,pdac26_counts_full.csv,12,same PDO line,unknown,unknown,True,one frozen profile
+p027,p027,pdac27,pdac27_counts_full.csv,12,same PDO line,unknown,unknown,True,one frozen profile
+p032,p032,pdac32,pdac32_counts_full.csv,13,same PDO line,unknown,unknown,True,one frozen profile
+p039,p039,pdac39,pdac39_counts_full.csv,13,same PDO line,unknown,unknown,True,p039 entry only; p039b is the same line at a different passage
+p047,p047,pdac47,pdac47_counts_full.csv,13,same PDO line,unknown,unknown,True,one frozen profile
+p048,p048,pdac48,pdac48_counts_full.csv,13,same PDO line,unknown,unknown,True,one frozen profile
+p089,p089,pdac89,pdac89_counts_full.csv,14,same PDO line,unknown,unknown,True,one frozen profile
+p100,p100,pdac100,pdac100_counts_full.csv,15,same PDO line,unknown,unknown,True,one frozen profile

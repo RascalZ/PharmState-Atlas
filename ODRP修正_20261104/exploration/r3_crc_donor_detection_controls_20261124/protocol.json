@@ -1,0 +1,201 @@
+{
+  "version": "CRC-DD-R3-v1.0",
+  "time_beijing": "2026-11-24T11:07:28+08:00",
+  "scope": "algorithm_and_data_chain_diagnostics_only",
+  "scientific_gate": "HOLD_FOR_SCIENTIFIC_VALIDATION",
+  "chosen_reference": "Donor detection deviations plus archived matching coordinates",
+  "new_outcome_opened": false,
+  "n_donors": 9,
+  "donor_units": [
+    "GSE294559_P001",
+    "GSE294559_P002",
+    "GSE294559_P003",
+    "GSE294559_P004",
+    "GSE294559_P005",
+    "GSE294559_P006",
+    "GSE294559_P007",
+    "GSE294559_P008",
+    "GSE294559_P009"
+  ],
+  "n_unique_nuclei": 48827,
+  "per_bank": 199,
+  "unseen_lists": 392,
+  "independent_fixtures": {
+    "new_ids_per_bank": [
+      "C004",
+      "C100",
+      "C199"
+    ],
+    "native_indices": "24 equally spaced inclusive rank-order column indices per donor"
+  },
+  "future_rank": "Separately per bank, complete same 9 donors and matched cultures only; k=sum(control>=real); m=#eligible; (k+1)/(m+1); type-7 control quantiles. Missing or held fields NULL.",
+  "archived_evidence": "Old CRC 0/170, Krieger 0/191, real means already known before this supplement.",
+  "software": {
+    "Python": "3.12.14",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.14.1",
+    "R": "4.4.0",
+    "UCell": "2.8.0",
+    "Beyondcell": "2.2.2"
+  },
+  "sources": [
+    {
+      "path": "ODRP修正_20261104/current_repair_release.json",
+      "bytes": 1491,
+      "sha256": "db450df47f3435e31f17a63ededf6b810caa5815cc0ff28ea101fcc2be048944"
+    },
+    {
+      "path": "ODRP修正_20261104/cohort/eligibility_errata_20261104.json",
+      "bytes": 1324,
+      "sha256": "b89d030d54075d1f1293db5ffd76a71e27ab46f4a6dba1661e267d713a865036"
+    },
+    {
+      "path": "ODRP修正_20261104/README.md",
+      "bytes": 2631,
+      "sha256": "e28e5ed6a7177ded88e82458617f73e82fee06b2b003dacaa8d8d822179fa544"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_crc_multiome_20261120/tables/author_sample_identity.csv",
+      "bytes": 10034,
+      "sha256": "12fba39f81d06d8c6340955fbeaae2668e22f6382e6d9af9b1a47cf6c94c1245"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_donor_detection_controls_20261124/冻结方案.md",
+      "bytes": 4797,
+      "sha256": "a886d4420c82ea1e6753750bca0410918085b49614033952f0c3ab2bfadaf656"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_donor_detection_controls_20261124/scripts/freeze.py",
+      "bytes": 5174,
+      "sha256": "d30bf1c8c4907fae6e469738ddd01c4ea73749a31c02839ca2a3687e9af8b881"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_donor_detection_controls_20261124/scripts/common.py",
+      "bytes": 3409,
+      "sha256": "5e037da520a77329d53059ccad7b7ff09f5a31225e37e5d1822557f7b1b608c7"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round2_matched_control_20261123/protocol.json",
+      "bytes": 12642,
+      "sha256": "9fb3281aa5bac09b2c73503ddad52b4396f461f64638c519c0f3a1ac86e7e28c"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round3_matched_support_20261123/protocol.json",
+      "bytes": 34237,
+      "sha256": "d80e9a5dfdc5600f6c163828f8cc973e0953e97e6658f0909a6f530dd6122926"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round3_matched_support_20261123/checks/verification.json",
+      "bytes": 29549,
+      "sha256": "a4c3a7b84bf2510913be60d9f0187dcfd333dcb8158b5831c639cda16566c03e"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round2_matched_control_20261123/tables/new_list_identity.csv",
+      "bytes": 65054,
+      "sha256": "d08dc0c8775eb0c2fbf509c7953428ad58e915fa86e0481c207d63392eda2cff"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/protocol.json",
+      "bytes": 4404,
+      "sha256": "95b93bc29f542702056001137ae1f8e314aa80d1c4b32f1f61c8f60f85da6786"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/scripts/score.py",
+      "bytes": 9038,
+      "sha256": "452ff07b97f889054a619a9be7ac06403b28fc538764f220995647d5e53ef69d"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/scripts/study.py",
+      "bytes": 4854,
+      "sha256": "4c440c77fb1415d3e5f069fb3d7a281f5f1ebcff4c3bd747c7b86d12d98a7599"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/cross_cancer_independent_validation_20261110/score_formulas.py",
+      "bytes": 2879,
+      "sha256": "9c08b9d8c1c2f2df6997f6b4a3bb95af3278f1292d9107642acf47d725f07044"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/cross_cancer_state_refinement_20261110/support_lib.R",
+      "bytes": 6364,
+      "sha256": "1460a2029c2f23dffd06ec2f32263a2037f73b7a6d33d1e13891a356ff18c17a"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round3_matched_support_20261123/scripts/depth_support.R",
+      "bytes": 10344,
+      "sha256": "9c979cef2a1d953a77da4bd90b75a170ec01c7da4a3c35131d3c3f60fba70a63"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_irinotecan_matched_signature_controls_20261123/scripts/independent.R",
+      "bytes": 3097,
+      "sha256": "c97b45c3fa4d8892b38e1bad61a6e79006b7e11944758e4566b58ece99a26ddd"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round3_matched_support_20261123/inputs/units.csv",
+      "bytes": 2550,
+      "sha256": "f29e2e57eb17c32b199151d0c0c42fdacf76cb89569a4dc4d6e1bb524891f370"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round3_matched_support_20261123/tables/technical_support_by_donor_and_control.csv",
+      "bytes": 25121,
+      "sha256": "390a8c1a7b63b03d12c9946784cba2e5ce00c595fb06226b40a9a7d2c26e455b"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round3_matched_support_20261123/tables/method_group_denominators.csv",
+      "bytes": 17714,
+      "sha256": "38f2863a6dd6ca60dd5e16d503fab8dcda6181a5bbbc8becd34e49c4d5ba2881"
+    },
+    {
+      "path": ".agents/skills/statistical-analysis/SKILL.md",
+      "bytes": 23585,
+      "sha256": "e112848726b3713267cac65e4e2c15491a0a26ee1ed628db01195f7e43f97997"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round2_matched_control_20261123/controls/crc_donor_detection_A/all_sets.json",
+      "bytes": 1748418,
+      "sha256": "44a1603e4df562aaa03cbe9f0c0a3332d6161c9367e7209de58fe6ae699a806a"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round2_matched_control_20261123/controls/crc_donor_detection_A/attempts.csv",
+      "bytes": 9603,
+      "sha256": "30b3a65cedbb2dc31aa86ccaa137396dcb76e87b26cfdab8beebf729a51dba7c"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round2_matched_control_20261123/checks/bank_A_gate.json",
+      "bytes": 2920,
+      "sha256": "3f792075fcc2d020ce2ed73764d2e28d79151193571b0de858a91ed80b88ee88"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round2_matched_control_20261123/controls/crc_donor_detection_B/all_sets.json",
+      "bytes": 1748406,
+      "sha256": "adbc4bdbff5ef34283b91a209194e69172c231017b171898cb85dbd3b5e74940"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round2_matched_control_20261123/controls/crc_donor_detection_B/attempts.csv",
+      "bytes": 9603,
+      "sha256": "b57b77ba8c7ec8dc7000e564e823dcdba95ccb0e8c9c5c404f66fd5f7451c96c"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/group_round2_matched_control_20261123/checks/bank_B_gate.json",
+      "bytes": 3157,
+      "sha256": "e901a8c4a90fef1ae67098a9f84bf7e07317c8a7ab34a5b302b273a7a1391ba5"
+    }
+  ],
+  "sealed_outputs": [
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_donor_detection_controls_20261124/inputs/units.csv",
+      "bytes": 2889,
+      "sha256": "7dcad82978d236db182c872b267360a4cd446d7c8659e76a41b4326b850bac66"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_donor_detection_controls_20261124/cache/A/config/GSE294559_bank.json",
+      "bytes": 2939,
+      "sha256": "4d044a8b1df6748643de2d8410402f9bda4888552a2b015545a1e03939103a63"
+    },
+    {
+      "path": "ODRP修正_20261104/exploration/r3_crc_donor_detection_controls_20261124/cache/B/config/GSE294559_bank.json",
+      "bytes": 2939,
+      "sha256": "ef3e8b44bf10202531adb9a36a9e30ea29cb7c7987ad2e0241f159526364e903"
+    }
+  ]
+}

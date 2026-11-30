@@ -1,0 +1,3 @@
+﻿source_file,source_line,endpoint,method,n_PDO,n_drugs,mean_spearman_rho,ci95_low,ci95_high,permutation_p_one_sided,n_positive_drug_rho,bootstrap_undefined
+scoring/signature_validation_20261105/global_validation.csv,2,proliferation_inhibition_AUC,ucell_signed,12,6,0.07925407925407925,-0.2595303762074224,0.3832116788321167,0.25412,4,0
+scoring/signature_validation_20261105/global_validation.csv,3,proliferation_inhibition_AUC,bcs,12,6,0.06526806526806528,-0.28351568612604433,0.3625304136253041,0.29103,5,0

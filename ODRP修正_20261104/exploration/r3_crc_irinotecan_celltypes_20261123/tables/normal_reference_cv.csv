@@ -1,0 +1,5 @@
+lineage,n_truth,n_called,n_confirmed,precision,recall,donors_with_enough_truth,donors_with_enough_precision,valid,hold_reason
+absorptive,910,450,412,0.9155555555555556,0.45274725274725275,3,3,True,
+goblet,394,270,221,0.8185185185185185,0.5609137055837563,3,3,True,
+stem,1016,344,281,0.8168604651162791,0.2765748031496063,3,3,False,recall
+enteroendocrine,115,93,78,0.8387096774193549,0.6782608695652174,3,3,True,

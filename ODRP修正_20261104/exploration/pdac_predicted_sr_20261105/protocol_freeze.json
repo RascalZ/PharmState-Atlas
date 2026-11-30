@@ -1,0 +1,41 @@
+{
+  "frozen_utc": "2026-11-05T11:26:46.221435+00:00",
+  "inputs": [
+    {
+      "path": "F:\\课题\\类器官数据\\ODRP修正_20261104\\scoring\\signature_validation_20261105\\protocol.json",
+      "sha256": "bd6dbe87f93df5343ae38eb57a1c45f51491f31b6a30fdf9b8b05aba7b989f3a"
+    },
+    {
+      "path": "F:\\课题\\类器官数据\\ODRP修正_20261104\\scoring\\signature_validation_20261105\\decision.json",
+      "sha256": "3343d2468115d3e9f7df7ee6bb19bf6b97e6954ca9200425dbc8a1426430d46b"
+    },
+    {
+      "path": "F:\\课题\\类器官数据\\ODRP修正_20261104\\scoring\\signature_validation_20261105\\delivery_manifest.json",
+      "sha256": "9a7f87fad977329b82290f3f74acdbf71a20ef79dd72c2a8b0746f4bff0ed6ad"
+    },
+    {
+      "path": "F:\\课题\\类器官数据\\ODRP修正_20261104\\progress\\feishu_predicted_sr_mainline_20261105\\execution_handoff.md",
+      "sha256": "5f6ffe18b6ff584ee7f0aa1ed2a814a2e8783fe279ef7291b2735bc3c47d7d0a"
+    },
+    {
+      "path": "F:\\课题\\类器官数据\\ODRP修正_20261104\\exploration\\pdac_predicted_sr_20261105\\protocol.json",
+      "sha256": "3ddf2d1a36d7b5b15a1f44434bae68903a1e7ead20c02a39d6fab8014bba60be"
+    },
+    {
+      "path": "F:\\课题\\类器官数据\\ODRP修正_20261104\\exploration\\pdac_predicted_sr_20261105\\assets\\drug_signatures.json",
+      "sha256": "d933afba67d76cff71cedd5d171c4242bf285b5d8031ce3854e9be652391add5"
+    },
+    {
+      "path": "F:\\课题\\类器官数据\\ODRP修正_20261104\\exploration\\pdac_predicted_sr_20261105\\assets\\h.all.v2025.1.Hs.symbols.gmt",
+      "sha256": "f22066af72e215ccb7b89d88e492c07e1eef17534c2ca7b0f9902cfecbbdd8e9"
+    },
+    {
+      "path": "F:\\课题\\类器官数据\\ODRP修正_20261104\\exploration\\pdac_predicted_sr_20261105\\assets\\lineage_markers.json",
+      "sha256": "28af01fbb66e4423845194eddac6411d560f7670da88348df11b072c7eaebbc7"
+    },
+    {
+      "path": "F:\\课题\\类器官数据\\ODRP修正_20261104\\exploration\\pdac_predicted_sr_20261105\\assets\\state_programs.json",
+      "sha256": "fba3f06658bb6345214e7e19337f5e7cf035611b475a6f0bcf70a0da2a20b217"
+    }
+  ]
+}

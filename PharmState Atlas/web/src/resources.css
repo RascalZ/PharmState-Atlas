@@ -1,0 +1,79 @@
+.resource-page {padding-block:clamp(28px,3.5vw,48px) 64px;}
+.resource-page-head {display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:5px 24px;margin-bottom:24px;padding-bottom:15px;border-bottom:1px solid var(--rule-strong);}
+.resource-page-head h1 {font:400 clamp(36px,4vw,53px)/1.06 var(--serif);letter-spacing:-.025em;}
+.resource-page-head p {color:var(--quiet);font-size:14px;margin:0;}
+.resource-page-head time {font-family:var(--mono);font-size:12px;}
+.resource-table-wrap,.reference-scroll {max-width:100%;overflow-x:auto;}
+.resource-table,.reference-table {width:100%;border-collapse:collapse;text-align:left;font-size:14px;}
+.resource-table :is(th,td) {padding:13px 16px;}
+.resource-table :is(th,td):first-child,.reference-table :is(th,td):first-child {padding-left:10px;}
+.resource-table :is(th,td):last-child {width:16%;text-align:right;}
+.resource-table :is(th,td):nth-child(2) {width:12%;text-align:right;}
+.resource-table td:nth-child(2) {color:var(--muted);font:13px/1.4 var(--mono);}
+.resource-table thead,.reference-table thead {background:var(--soft);color:var(--muted);border-block:1px solid var(--border);}
+.resource-table thead th,.reference-table thead th {font-size:12px;font-weight:640;letter-spacing:.035em;text-align:inherit;}
+.resource-table tbody tr,.reference-table tbody tr {border-bottom:1px solid var(--border);}
+.resource-table tbody tr:hover,.reference-table tbody tr:hover {background:var(--hover);}
+.resource-table .resource-file-title {color:var(--ink);font:500 18px/1.28 var(--serif);}
+.resource-file-title:hover {color:var(--accent);}
+.resource-table small {display:block;margin-top:3px;font-size:12px;color:var(--muted);}
+.resource-download {display:inline-flex;align-items:center;gap:7px;border:1px solid var(--rule-strong);border-radius:3px;padding:5px 11px;background:var(--sheet);color:var(--ink);font-size:13px;font-weight:500;white-space:nowrap;}
+.resource-download:hover {background:var(--soft);color:var(--accent);border-color:var(--accent);text-decoration:none;}
+.resource-status {padding-top:12px;color:var(--quiet);font-size:13px;}
+.resource-help {border-top:1px solid var(--border);}
+.resource-help details {border-bottom:1px solid var(--border);}
+.resource-help summary {padding:13px 0;font-size:15px;font-weight:520;color:var(--ink);}
+.resource-help summary:hover {color:var(--accent);}
+.resource-help summary::marker {color:var(--accent);font-size:.78em;}
+.resource-help details > div {padding:0 0 16px;color:var(--muted);font-size:14px;line-height:1.65;}
+.resource-help p + p {margin-top:7px;}
+.resource-examples {display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 14px;margin-top:8px;font-size:13px;}
+.resource-examples a,.resource-inline-link {text-decoration:underline;}
+.resource-inline-link {display:inline-block;margin-top:7px;}
+.reference-page > section,.help-content > section {margin:0 0 25px;padding:0 0 25px;border-bottom:1px solid var(--border);scroll-margin-top:79px;}
+.reference-page h2 {font:400 clamp(23px,2.3vw,31px)/1.18 var(--serif);letter-spacing:-.012em;margin-bottom:12px;color:var(--ink);}
+.reference-page p {margin:5px 0 8px;max-width:76ch;line-height:1.65;}
+.reference-page section,.resource-notes {font-size:14px;}
+.help-layout {display:grid;grid-template-columns:minmax(155px,1fr) minmax(0,4fr);gap:clamp(24px,5vw,72px);}
+.help-anchors {display:grid;align-self:start;position:sticky;top:78px;gap:4px;border-left:1px solid var(--border);font-size:14px;}
+.help-anchors a {padding:5px 13px;color:var(--muted);}
+.help-anchors a:hover,.help-anchors a[aria-current] {color:var(--accent);background:var(--hover);}
+.help-tools {margin:0;padding-left:20px;}
+.reference-facts {margin:0;}
+.reference-facts > div {display:grid;grid-template-columns:minmax(100px,13rem) minmax(0,1fr);gap:16px;padding:7px 0;}
+.reference-facts dt {color:var(--quiet);}
+.reference-facts dd {margin:0;overflow-wrap:anywhere;}
+.reference-controls {display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin-bottom:10px;}
+.reference-controls:has(#citation-subject) {justify-content:flex-start;}
+.reference-controls h2 {margin:0;}
+.reference-controls label {display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px;min-width:0;max-width:100%;}
+.reference-controls [role="group"] {display:inline-flex;flex-wrap:wrap;}
+.reference-controls [role="group"] button {border:1px solid var(--rule-strong);padding:6px 12px;color:var(--muted);background:var(--sheet);}
+.reference-controls [role="group"] button + button {border-left:0;}
+.reference-controls [role="group"] button:first-child {border-radius:3px 0 0 3px;}
+.reference-controls [role="group"] button:last-child {border-radius:0 3px 3px 0;}
+.reference-controls [role="group"] button[aria-pressed="true"] {background:var(--ink);color:var(--sheet);}
+.reference-controls select {max-width:100%;font:inherit;border:1px solid var(--rule-strong);border-radius:3px;color:var(--ink);background-color:var(--sheet);padding:6px 8px;}
+.reference-code {padding:13px 16px;margin:9px 0;background:var(--sheet);color:var(--ink);border:1px solid var(--border);border-left:2px solid var(--accent);border-radius:2px;white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.65 var(--mono);}
+.reference-table {font-size:13px;}
+.reference-table th,.reference-table td {text-align:left;vertical-align:top;padding:8px 12px;}
+.reference-table th[scope="row"] {font-weight:500;}
+.reference-table code,.reference-table samp {overflow-wrap:anywhere;font-size:12px;}
+.ref-sr-only {position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;}
+.resource-notes {margin-top:24px;}
+.resource-notes details {scroll-margin-top:79px;}
+@media (max-width:720px) {
+  .help-layout {display:block;}
+  .help-anchors {position:static;display:flex;flex-wrap:wrap;border:0;gap:2px 14px;margin:0 0 24px;}
+  .help-anchors a {padding:2px 0;text-decoration:underline;}
+}
+@media (max-width:620px) {
+  .resource-page {padding-bottom:36px;}
+  .resource-table :is(th,td),.reference-table :is(th,td) {padding:9px 6px;}
+  .resource-table :is(th,td):first-child,.reference-table :is(th,td):first-child {padding-left:4px;}
+  .resource-table .resource-file-title {font-size:16px;}
+  .reference-scroll table {min-width:460px;}
+  .reference-facts > div {grid-template-columns:minmax(80px,30%) minmax(0,1fr);gap:8px;}
+  .reference-controls [role="group"] button,.resource-download,.reference-controls select {min-height:44px;}
+  .resource-download {padding-inline:8px;}
+}

@@ -1,0 +1,284 @@
+{
+  "version": "3.2",
+  "source_version": "3.1",
+  "unchanged_inputs_checked": 67,
+  "pages": 35,
+  "references_preserved": 21,
+  "table_1_unchanged": true,
+  "figure_pages": {
+    "1": 12,
+    "2": 13,
+    "3": 14,
+    "4": 15,
+    "5": 16,
+    "6": 17,
+    "S1": 18,
+    "S2": 19,
+    "S3": 20,
+    "S4": 21,
+    "S5": 22,
+    "S6": 23,
+    "S7": 24,
+    "S8": 25,
+    "S9": 26,
+    "S10": 27,
+    "S11": 28,
+    "S12": 29,
+    "S13": 30,
+    "S14": 31,
+    "S15": 32,
+    "S16": 33,
+    "S17": 34,
+    "S18": 35
+  },
+  "body_figure_links": {
+    "1": [
+      {
+        "paragraph": 10,
+        "callout": "图1"
+      }
+    ],
+    "2": [
+      {
+        "paragraph": 38,
+        "callout": "图2B"
+      },
+      {
+        "paragraph": 38,
+        "callout": "图2A"
+      },
+      {
+        "paragraph": 39,
+        "callout": "图2C"
+      },
+      {
+        "paragraph": 40,
+        "callout": "图2D"
+      }
+    ],
+    "S4": [
+      {
+        "paragraph": 38,
+        "callout": "补图S4D–F"
+      }
+    ],
+    "S17": [
+      {
+        "paragraph": 39,
+        "callout": "补图S17A"
+      },
+      {
+        "paragraph": 39,
+        "callout": "补图S17B"
+      }
+    ],
+    "3": [
+      {
+        "paragraph": 42,
+        "callout": "图3A"
+      },
+      {
+        "paragraph": 43,
+        "callout": "图3B"
+      },
+      {
+        "paragraph": 45,
+        "callout": "图3C"
+      }
+    ],
+    "S2": [
+      {
+        "paragraph": 43,
+        "callout": "补图S2"
+      }
+    ],
+    "S15": [
+      {
+        "paragraph": 43,
+        "callout": "补图S15A"
+      },
+      {
+        "paragraph": 64,
+        "callout": "补图S15B、C"
+      }
+    ],
+    "S1": [
+      {
+        "paragraph": 43,
+        "callout": "补图S1"
+      }
+    ],
+    "S5": [
+      {
+        "paragraph": 44,
+        "callout": "补图S5"
+      }
+    ],
+    "S6": [
+      {
+        "paragraph": 44,
+        "callout": "补图S6"
+      }
+    ],
+    "S7": [
+      {
+        "paragraph": 44,
+        "callout": "补图S7"
+      },
+      {
+        "paragraph": 44,
+        "callout": "补图S7"
+      },
+      {
+        "paragraph": 72,
+        "callout": "补图S7"
+      }
+    ],
+    "S3": [
+      {
+        "paragraph": 45,
+        "callout": "补图S3"
+      }
+    ],
+    "S18": [
+      {
+        "paragraph": 46,
+        "callout": "补图S18A、B"
+      },
+      {
+        "paragraph": 46,
+        "callout": "补图S18C"
+      }
+    ],
+    "S16": [
+      {
+        "paragraph": 48,
+        "callout": "补图S16A–C"
+      },
+      {
+        "paragraph": 48,
+        "callout": "补图S16D"
+      },
+      {
+        "paragraph": 78,
+        "callout": "补图S16"
+      }
+    ],
+    "4": [
+      {
+        "paragraph": 52,
+        "callout": "图4A、B"
+      },
+      {
+        "paragraph": 53,
+        "callout": "图4C"
+      }
+    ],
+    "5": [
+      {
+        "paragraph": 56,
+        "callout": "图5A–D"
+      },
+      {
+        "paragraph": 58,
+        "callout": "图5E–G"
+      }
+    ],
+    "S8": [
+      {
+        "paragraph": 56,
+        "callout": "补图S8"
+      }
+    ],
+    "S9": [
+      {
+        "paragraph": 56,
+        "callout": "补图S9"
+      }
+    ],
+    "S10": [
+      {
+        "paragraph": 56,
+        "callout": "补图S10"
+      }
+    ],
+    "S11": [
+      {
+        "paragraph": 56,
+        "callout": "补图S11"
+      }
+    ],
+    "S12": [
+      {
+        "paragraph": 56,
+        "callout": "补图S12"
+      }
+    ],
+    "S13": [
+      {
+        "paragraph": 56,
+        "callout": "补图S13"
+      }
+    ],
+    "S14": [
+      {
+        "paragraph": 58,
+        "callout": "补图S14"
+      }
+    ],
+    "6": [
+      {
+        "paragraph": 60,
+        "callout": "图6A"
+      },
+      {
+        "paragraph": 60,
+        "callout": "图6C"
+      },
+      {
+        "paragraph": 61,
+        "callout": "图6B"
+      },
+      {
+        "paragraph": 61,
+        "callout": "图6D"
+      },
+      {
+        "paragraph": 80,
+        "callout": "图6"
+      }
+    ]
+  },
+  "all_figure_links_arrive_on_the_correct_pdf_page": true,
+  "pdf_figure_render_mean_absolute_rgb_difference": {
+    "1": 2.1428,
+    "2": 2.0166,
+    "3": 1.273,
+    "4": 0.9439,
+    "5": 1.4877,
+    "6": 1.7487,
+    "S1": 0.8584,
+    "S2": 0.7279,
+    "S3": 0.4432,
+    "S4": 0.6318,
+    "S5": 0.6979,
+    "S6": 0.4892,
+    "S7": 0.5286,
+    "S8": 0.1546,
+    "S9": 0.5325,
+    "S10": 1.2399,
+    "S11": 1.2758,
+    "S12": 0.4961,
+    "S13": 0.6137,
+    "S14": 0.6776,
+    "S15": 0.7476,
+    "S16": 0.1881,
+    "S17": 0.8612,
+    "S18": 1.8442
+  },
+  "final_sha256": {
+    "作者审定稿_v3.2.docx": "8179803b544305fa75ff37b82f82a085df988041e39500a3f61aa17d08969b50",
+    "作者审定稿_v3.2.pdf": "b846301590fee61340e3c4e518795ff7fa8d03849bd2cbebf21b30333abd469d",
+    "Supplementary_Figures_S1-S18.pdf": "b3287cb3684ec25880ef1b4d91e98787dc4086004060d6c5b009bd8e845f275b"
+  }
+}

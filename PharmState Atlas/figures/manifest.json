@@ -1,0 +1,27 @@
+{
+  "release_id": "r1-table1-20261124-s6",
+  "publication_status": "local_preview",
+  "frozen_on": "2026-11-24",
+  "sources": {
+    "1A": {
+      "source_path": "manuscript/r1_r4_integrated_20261124_s6/tables/Fig1A_source.csv",
+      "sha256": "ab2cb85581a4fbf7be001e1957bcab101abb429a14592e5e03888f362fca0a6d",
+      "row_count": 42
+    },
+    "1B": {
+      "source_path": "manuscript/r1_r4_integrated_20261124_s6/tables/Fig1B_source.csv",
+      "sha256": "27ae6460b44f14f59bf43d1d122788774d9632de08590d92e99a428c3e083a06",
+      "row_count": 400
+    },
+    "1C": {
+      "source_path": "manuscript/r1_r4_integrated_20261124_s6/tables/Fig1C_source.csv",
+      "sha256": "e3154b19f6cb0179160fe7e5db267770cbc1b492855e6a6e69e75db87302959f",
+      "row_count": 9
+    },
+    "2": {
+      "source_path": "exploration/database_research_6h_20261120/tables/figure2_actual_rates_source.csv",
+      "sha256": "409dcc1213043a2d16ad813d3de32fae0fc25c469af30c34977c6cf92a153cb6",
+      "row_count": 32
+    }
+  }
+}

@@ -1,0 +1,2 @@
+study,endpoint,n_pairs,rho,ci_low,ci_high,bootstrap_finite,bootstrap_requested
+krieger,proliferation_inhibition_AUC,5,-0.5,-1.0,1.0,19964,20000

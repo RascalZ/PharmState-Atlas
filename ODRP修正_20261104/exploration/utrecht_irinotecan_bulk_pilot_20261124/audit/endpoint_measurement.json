@@ -1,0 +1,25 @@
+{
+  "checked_at": "2026-11-24T11:20:26+08:00",
+  "source_sheet": "Supplemental Table S2b",
+  "rows": 60,
+  "lines": 19,
+  "donors": 18,
+  "n_nonfinite_auc": 0,
+  "original_and_prior_equal": 60,
+  "aggregation": "median within the author line; even counts mean the two middle measurements",
+  "technical_repeat_count_distribution": {
+    "2": 6,
+    "3": 9,
+    "6": 2,
+    "5": 1,
+    "4": 1
+  },
+  "line_median_range": [
+    0.44875,
+    0.985988
+  ],
+  "records_with_confirmed_plate_and_well": 0,
+  "endpoint_fields_used": "original S2b published AUC only",
+  "predictors_read": false,
+  "article": "DOI 10.1016/j.cell.2015.03.053"
+}

@@ -1,0 +1,24 @@
+suppressPackageStartupMessages({library(Matrix);library(UCell);library(jsonlite);library(BiocParallel)})
+a<-commandArgs(TRUE);folder<-a[1];root<-a[2];mode<-a[3]
+gene<-readLines(file.path(folder,'genes.txt'),encoding='UTF-8');cell<-readLines(file.path(folder,'cells.txt'),encoding='UTF-8');m<-fromJSON(file.path(folder,'matrix.json'))
+x<-readBin(file.path(folder,'x.bin'),'double',n=m$nnz,size=8,endian='little');i<-readBin(file.path(folder,'i.bin'),'integer',n=m$nnz,size=4,endian='little');p<-readBin(file.path(folder,'p.bin'),'integer',n=length(cell)+1,size=4,endian='little')
+counts<-new('dgCMatrix',x=x,i=i,p=p,Dim=as.integer(c(length(gene),length(cell))),Dimnames=list(gene,cell));rm(x,i,p);gc()
+stopifnot(validObject(counts),sum(counts)==m$total_UMI,!anyDuplicated(gene),!anyDuplicated(cell))
+sigs<-fromJSON(file.path(root,'assets/drug_signatures.json'),simplifyVector=FALSE);features<-list()
+for(s in sigs)for(arm in c('up','down')){g<-intersect(unlist(s[[arm]]),gene);stopifnot(length(g)>=200);features[[paste0(s$signature_id,'__',arm)]]<-g}
+u<-ScoreSignatures_UCell(counts,features=features,maxRank=1500,name='',chunk.size=100,BPPARAM=SerialParam(),ncores=1,ties.method='average',force.gc=TRUE)
+stopifnot(identical(rownames(u),cell),all(is.finite(as.matrix(u))))
+write.csv(data.frame(cell=cell,u,check.names=FALSE),file.path(folder,'ucell.csv'),row.names=FALSE)
+if(mode=='fixture'){
+ suppressPackageStartupMessages(library(Seurat))
+ src<-file.path(root,'../../eligibility/signature_scoring_review_20261105/sources')
+ source(file.path(src,'beyondcell_R_objects.R'));source(file.path(src,'beyondcell_Score.R'))
+ expr<-log1p(sweep(as.matrix(counts),2,colSums(counts),'/')*10000)
+ gl<-lapply(sigs,function(s)list(up=unlist(s$up),down=unlist(s$down)));names(gl)<-vapply(sigs,function(s)s$signature_id,character(1))
+ gs<-geneset(genelist=gl,n.genes=250,mode=c('up','down'),info=data.frame(),inverse.score=FALSE)
+ b<-bcScore(expr,gs,expr.thres=0.1)
+ write.csv(data.frame(signature_id=rownames(b@data),b@data,check.names=FALSE),file.path(folder,'author_bcs.csv'),row.names=FALSE)
+}
+write_json(list(UCell=as.character(packageVersion('UCell')),R=as.character(getRversion()),Matrix=as.character(packageVersion('Matrix')),n_cells=length(cell),n_genes=length(gene),total_UMI=sum(counts)),file.path(folder,'R_receipt.json'),pretty=TRUE,auto_unbox=TRUE)
+capture.output(sessionInfo(),file=file.path(folder,'R_session.txt'))
+cat('COMPLETE',mode,length(cell),'cells\n')

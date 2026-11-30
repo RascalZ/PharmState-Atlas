@@ -1,0 +1,26 @@
+:root {
+  --plot-copper: #a55537;
+  --plot-blue: #45769d;
+  --plot-sage: #52836e;
+  --plot-gold: #92743e;
+  --plot-violet: #73699c;
+  --plot-rose: #b26581;
+  --plot-band: #dcb9d0;
+  --plot-heat-low: #eedfea;
+  --plot-heat-high: #65295a;
+  --plot-grid: #dcd5cb;
+  --plot-axis: #93897f;
+}
+:root[data-theme="dark"] {
+  --plot-copper: #eca68b;
+  --plot-blue: #8ebad9;
+  --plot-sage: #9bcbb3;
+  --plot-gold: #d8bb79;
+  --plot-violet: #b3a8d9;
+  --plot-rose: #d28ca5;
+  --plot-band: #76536e;
+  --plot-heat-low: #41343e;
+  --plot-heat-high: #e2a2cf;
+  --plot-grid: #403c38;
+  --plot-axis: #958c83;
+}

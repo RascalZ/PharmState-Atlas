@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "rank_formula_vs_scipy_max_error": 2.220446049250313e-16,
+  "bootstrap_tied_rank_formula_vs_scipy_max_error": 3.3306690738754696e-16,
+  "four_PDO_exact_permutations": 24,
+  "perfect_positive_one_sided_p": 0.041666666666666664,
+  "perfect_two_sided_p": 0.08333333333333333,
+  "Holm_known_case_pass": true,
+  "checks_use_synthetic_data_only": true,
+  "scientific_validity_not_established_by_numerical_checks": true
+}

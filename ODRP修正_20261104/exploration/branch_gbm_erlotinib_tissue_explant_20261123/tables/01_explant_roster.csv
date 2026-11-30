@@ -1,0 +1,17 @@
+﻿donor,region,gsm,source_sample,unit_id,n_all_cellranger,n_author_qc,n_malignant,source_case
+JK125,1,GSM5264682,JK125_reg1_org_1,GSE173278__GSM5264682,965,857,848,F:\课题\类器官数据\ODRP修正_20261104\exploration\cross_cancer_state_refinement_20261110\inputs\GSE173278__GSM5264682\cells.csv.gz
+JK125,2,GSM5264688,JK125_reg2_org_1,GSE173278__GSM5264688,1338,1180,1180,F:\课题\类器官数据\ODRP修正_20261104\exploration\cross_cancer_state_refinement_20261110\inputs\GSE173278__GSM5264688\cells.csv.gz
+JK125,2,GSM5264689,JK125_reg2_org_2,GSE173278__GSM5264689,1009,877,876,F:\课题\类器官数据\ODRP修正_20261104\exploration\cross_cancer_state_refinement_20261110\inputs\GSE173278__GSM5264689\cells.csv.gz
+JK152,1,GSM5264740,JK152_reg1_org_1,GSE173278__GSM5264740,1688,1379,1369,F:\课题\类器官数据\ODRP修正_20261104\exploration\cross_cancer_state_refinement_20261110\inputs\GSE173278__GSM5264740\cells.csv.gz
+JK152,1,GSM5264741,JK152_reg1_org_2,GSE173278__GSM5264741,1400,1169,1154,F:\课题\类器官数据\ODRP修正_20261104\exploration\cross_cancer_state_refinement_20261110\inputs\GSE173278__GSM5264741\cells.csv.gz
+JK152,2,GSM5264744,JK152_reg2_org_1,GSE173278__GSM5264744,1894,1600,1588,F:\课题\类器官数据\ODRP修正_20261104\exploration\cross_cancer_state_refinement_20261110\inputs\GSE173278__GSM5264744\cells.csv.gz
+JK152,2,GSM5264745,JK152_reg2_org_2,GSE173278__GSM5264745,2376,1956,1947,F:\课题\类器官数据\ODRP修正_20261104\exploration\cross_cancer_state_refinement_20261110\inputs\GSE173278__GSM5264745\cells.csv.gz
+JK153,1,GSM5264748,JK153_reg1_org_1,GSE173278__GSM5264748,946,826,810,F:\课题\类器官数据\ODRP修正_20261104\exploration\cross_cancer_state_refinement_20261110\inputs\GSE173278__GSM5264748\cells.csv.gz
+JK153,1,GSM5264749,JK153_reg1_org_2,GSE173278__GSM5264749,1218,1047,1036,F:\课题\类器官数据\ODRP修正_20261104\exploration\cross_cancer_state_refinement_20261110\inputs\GSE173278__GSM5264749\cells.csv.gz
+JK153,2,GSM5264753,JK153_reg2_org_2,GSE173278__GSM5264753,997,845,766,F:\课题\类器官数据\ODRP修正_20261104\exploration\cross_cancer_state_refinement_20261110\inputs\GSE173278__GSM5264753\cells.csv.gz
+JK153,2,GSM5264754,JK153_reg2_org_3,GSE173278__GSM5264754,966,829,787,F:\课题\类器官数据\ODRP修正_20261104\exploration\cross_cancer_state_refinement_20261110\inputs\GSE173278__GSM5264754\cells.csv.gz
+JK156,1,GSM5264756,JK156_reg1_org_1,GSE173278__GSM5264756,1794,1618,1618,F:\课题\类器官数据\ODRP修正_20261104\exploration\cross_cancer_state_refinement_20261110\inputs\GSE173278__GSM5264756\cells.csv.gz
+JK156,1,GSM5264757,JK156_reg1_org_2,GSE173278__GSM5264757,1696,1547,1547,F:\课题\类器官数据\ODRP修正_20261104\exploration\cross_cancer_state_refinement_20261110\inputs\GSE173278__GSM5264757\cells.csv.gz
+JK156,1,GSM5264758,JK156_reg1_org_3,GSE173278__GSM5264758,1755,1604,1604,F:\课题\类器官数据\ODRP修正_20261104\exploration\cross_cancer_state_refinement_20261110\inputs\GSE173278__GSM5264758\cells.csv.gz
+JK156,2,GSM5264761,JK156_reg2_org_1,GSE173278__GSM5264761,1309,1166,1161,F:\课题\类器官数据\ODRP修正_20261104\exploration\cross_cancer_state_refinement_20261110\inputs\GSE173278__GSM5264761\cells.csv.gz
+JK156,2,GSM5264762,JK156_reg2_org_3,GSE173278__GSM5264762,1224,1096,1096,F:\课题\类器官数据\ODRP修正_20261104\exploration\cross_cancer_state_refinement_20261110\inputs\GSE173278__GSM5264762\cells.csv.gz

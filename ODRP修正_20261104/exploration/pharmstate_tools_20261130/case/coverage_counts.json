@@ -1,0 +1,36 @@
+{
+  "gse294559": {
+    "full": {
+      "n_genes": 149,
+      "n_before_axis": 150,
+      "sufficient": true
+    },
+    "primary": {
+      "n_genes": 142,
+      "n_before_axis": 143,
+      "sufficient": true
+    },
+    "common": {
+      "n_genes": 140,
+      "n_before_axis": 143,
+      "sufficient": true
+    }
+  },
+  "krieger": {
+    "full": {
+      "n_genes": 147,
+      "n_before_axis": 150,
+      "sufficient": true
+    },
+    "primary": {
+      "n_genes": 140,
+      "n_before_axis": 143,
+      "sufficient": true
+    },
+    "common": {
+      "n_genes": 140,
+      "n_before_axis": 143,
+      "sufficient": true
+    }
+  }
+}

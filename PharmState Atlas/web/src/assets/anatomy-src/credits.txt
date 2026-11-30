@@ -1,0 +1,28 @@
+PharmState Atlas | Anatomical illustrations
+
+The organ illustrations are by Servier Medical Art, a service of Les Laboratoires Servier.
+https://smart.servier.com/
+
+Brain (brain.svg) and pancreas (pancreas.svg)
+Creator: Servier Medical Art. Distributed by Bioicons under Creative Commons Attribution 3.0 Unported.
+License: https://creativecommons.org/licenses/by/3.0/
+Bioicons source revision: 30f1dd71314bf99d22668318769e5f91834660ee.
+Changes: files renamed. Original artwork, colors and geometry retained.
+Brain: https://github.com/duerrsimon/bioicons/blob/30f1dd71314bf99d22668318769e5f91834660ee/static/icons/cc-by-3.0/Human_physiology/Servier/brain-2.svg
+Pancreas: https://github.com/duerrsimon/bioicons/blob/30f1dd71314bf99d22668318769e5f91834660ee/static/icons/cc-by-3.0/Human_physiology/Servier/pancreas-2.svg
+
+Colorectum (colorectum.svg), ovary (ovary.svg), and pancreas and biliary tract (pancreatobiliary.svg)
+Creator: Servier Medical Art. The original SMART slide sets below credit Servier Medical Art and carry the Creative Commons Attribution 4.0 International license.
+License: https://creativecommons.org/licenses/by/4.0/
+Changes: selected the original organ drawings from their slides, exported the vector shapes as SVG and specified a scalable viewBox. Slide furniture and external labels are omitted. The original colors and proportions are retained.
+
+Colorectum: SMART Digestive system, slide 28, “Colon”, Group 3 (including rectum).
+Pancreas and biliary tract: SMART Digestive system, slide 5, “Exploded view of digestive apparatus (2)”. Original groups 125, 2610, 2621 and 2955 show the pancreatic cutaway, gallbladder with bile duct and surrounding duodenum in their original anatomical arrangement.
+Source package: https://smart.servier.com/wp-content/uploads/2016/10/SMART-Digestive-system.pptx
+Downloaded package SHA-256: 6acab3f2cb530644c75997db1c3e169f396050b34767b0780c6841fdc1627e53
+
+Ovary: SMART Reproduction, slide 6, “Ovary Cycle (1)”, Group 1058 (ovary in section with follicles and corpus luteum).
+Source package: https://smart.servier.com/wp-content/uploads/2016/10/SMART-Reproduction.pptx
+Downloaded package SHA-256: 544c02bffc6a99a89025e92fff84c5efa13fe83c8f031a6a4c5e6217c3216c04
+
+The anterior locator and its organ markers are original schematic vector drawings for PharmState Atlas.
