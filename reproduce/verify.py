@@ -1,4 +1,4 @@
-"""Verify the checked-in paper, figure sources, study counts and donor-weighted result."""
+"""Verify the research release, figure sources, browser records and Utrecht results."""
 import argparse
 import csv
 import gzip
@@ -8,14 +8,15 @@ import json
 import runpy
 from pathlib import Path
 
-from supplementary_tables import OUTPUT, extract
+from xml.etree import ElementTree
+from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
 REPAIR = ROOT / "PharmState-Research"
 MAN = REPAIR / "manuscript"
 SITE = ROOT / "PharmState Atlas"
 SNAP = SITE / "analysis-data/snapshot"
-VERSION = MAN / "utrecht_v3.2_20261130"
+RELEASE = ROOT / "reproduce/initial_submission_20261202"
 SUPP = MAN / "round2_spacing_20261127"
 
 
@@ -41,21 +42,22 @@ def check_publication():
         items = list(csv.DictReader(fp, delimiter="\t"))
     for item in items:
         require(digest((ROOT / item["path"]).read_bytes()) == item["sha256"], item["path"])
-    audit = read_json(VERSION / "work/verification.json")
-    figure_ids = {str(i) for i in range(1, 7)} | {f"S{i}" for i in range(1, 19)}
-    require(audit["pages"] == 35 and set(audit["figure_pages"]) == figure_ids, "v3.2 figure list")
-    pdf_stems = {Path(item["path"]).stem for item in items if item["path"].endswith(".pdf")}
-    require({f"Figure_{i}" for i in figure_ids} <= pdf_stems, "Individual figure PDF coverage")
-    for filename, raw in extract().items():
-        require((OUTPUT / filename).read_bytes() == raw, filename)
-    for no, expected in [(3, 64), (4, 19), (5, 19)]:
+    workbook = RELEASE / "Supplementary_Tables_S1-S9.xlsx"
+    expected = ["Index", "S1", "S2", "S3", "S4", "S5", "S6a_metrics", "S6b_predictions",
+                "S7a_units", "S7b_donors", "S8a_thresholds", "S8b_lines", "S8c_endpoints",
+                "S8d_refits", "S9a_correlations", "S9b_line_scores"]
+    with ZipFile(workbook) as archive:
+        require(archive.testzip() is None, "Workbook archive")
+        sheets = ElementTree.fromstring(archive.read("xl/workbook.xml")).findall("{*}sheets/{*}sheet")
+        require([sheet.attrib["name"] for sheet in sheets] == expected, "Supplementary workbook sheet list")
+    for no, expected_rows in [(3, 64), (4, 19), (5, 19)]:
         path, = (SUPP / "补充表").glob(f"S{no}_*.csv")
-        require(len(records(path.read_bytes())) == expected, path.name)
+        require(len(records(path.read_bytes())) == expected_rows, path.name)
     receipt = read_json(MAN / "four_figure_preview_20261130/数值核对.json")
     for name, item in receipt["source_files_relative_to_repair"].items():
         data = (REPAIR / name).read_bytes()
         require(digest(data) == item["sha256"] and len(records(data)) == item["rows"], name)
-    print(f"Paper v3.2: 35 pages, 6 main figures, 18 supplementary figures, Tables S1–S5; {len(items)} publication files verified.")
+    print(f"Research release: Tables S1–S9, {len(expected)} worksheets and {len(items)} file fingerprints verified.")
 
 
 def check_atlas(strict):

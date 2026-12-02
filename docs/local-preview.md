@@ -1,6 +1,6 @@
 # Run and verify the atlas
 
-Run these PowerShell commands from the repository root. The manuscript check needs Python 3.9 or later. Restoring the Utrecht workbook uses openpyxl. Rebuilding the analysis snapshot also uses NumPy.
+Run these PowerShell commands from the repository root. The research-file and browser check uses the Python standard library. Restoring the Utrecht observations from the original workbook uses openpyxl. Rebuilding the analysis snapshot also uses NumPy.
 
 ## Restore the measured-response source
 

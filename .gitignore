@@ -16,29 +16,20 @@
 !/PharmState-Research/
 !/PharmState-Research/manuscript/
 !/PharmState-Research/manuscript/utrecht_v3.2_20261130/
-!/PharmState-Research/manuscript/utrecht_v3.2_20261130/作者审定稿_v3.2.docx
-!/PharmState-Research/manuscript/utrecht_v3.2_20261130/作者审定稿_v3.2.pdf
-!/PharmState-Research/manuscript/utrecht_v3.2_20261130/Supplementary_Figures_S1-S18.pdf
-!/PharmState-Research/manuscript/utrecht_v3.2_20261130/图号图注与正文引用核对.md
 !/PharmState-Research/manuscript/utrecht_v3.2_20261130/work/
-!/PharmState-Research/manuscript/utrecht_v3.2_20261130/work/verification.json
 !/PharmState-Research/manuscript/utrecht_v3.2_20261130/work/source_snapshot.json
 !/PharmState-Research/manuscript/utrecht_v3.2_20261130/work/promoted/
-!/PharmState-Research/manuscript/utrecht_v3.2_20261130/work/promoted/Figure_S*.pdf
 !/PharmState-Research/manuscript/utrecht_v3.2_20261130/work/promoted/*.py
 !/PharmState-Research/manuscript/utrecht_v3.2_20261130/work/promoted/*.R
 !/PharmState-Research/manuscript/utrecht_v3.2_20261130/work/promoted/verification.json
 !/PharmState-Research/manuscript/round2_spacing_20261127/
 !/PharmState-Research/manuscript/round2_spacing_20261127/核对乌得勒支误差.py
-!/PharmState-Research/manuscript/round2_spacing_20261127/补充结果与图注.docx
 !/PharmState-Research/manuscript/round2_spacing_20261127/补充表/
 !/PharmState-Research/manuscript/round2_spacing_20261127/补充表/*.csv
 !/PharmState-Research/manuscript/utrecht_figures_rawsci_palette_20261130/
 !/PharmState-Research/manuscript/utrecht_figures_rawsci_palette_20261130/Main figures/
-!/PharmState-Research/manuscript/utrecht_figures_rawsci_palette_20261130/Main figures/Figure_*.pdf
 !/PharmState-Research/manuscript/utrecht_figures_rawsci_palette_20261130/Main figures/Figure_1.svg
 !/PharmState-Research/manuscript/utrecht_figures_rawsci_palette_20261130/Supplementary figures/
-!/PharmState-Research/manuscript/utrecht_figures_rawsci_palette_20261130/Supplementary figures/Figure_S*.pdf
 !/PharmState-Research/manuscript/utrecht_figures_rawsci_palette_20261130/work/
 !/PharmState-Research/manuscript/utrecht_figures_rawsci_palette_20261130/work/core/
 !/PharmState-Research/manuscript/utrecht_figures_rawsci_palette_20261130/work/core/*.py
@@ -56,15 +47,10 @@
 !/PharmState-Research/manuscript/utrecht_figures_rawsci_palette_20261130/work/proposed/*.py
 !/PharmState-Research/manuscript/utrecht_figures_rawsci_palette_20261130/work/proposed/*.R
 !/PharmState-Research/manuscript/utrecht_figures_rawsci_palette_20261130/work/proposed/verification.json
-!/PharmState-Research/manuscript/utrecht_figures_rawsci_palette_20261130/work/package/
-!/PharmState-Research/manuscript/utrecht_figures_rawsci_palette_20261130/work/package/*.py
-!/PharmState-Research/manuscript/utrecht_figures_rawsci_palette_20261130/work/package/*.R
-!/PharmState-Research/manuscript/utrecht_figures_rawsci_palette_20261130/work/package/verification.json
 !/PharmState-Research/manuscript/utrecht_figure_review_20261130/
 !/PharmState-Research/manuscript/utrecht_figure_review_20261130/Main figures/
 !/PharmState-Research/manuscript/utrecht_figure_review_20261130/Main figures/Figure_1.svg
 !/PharmState-Research/manuscript/utrecht_figure_review_20261130/Supplementary figures/
-!/PharmState-Research/manuscript/utrecht_figure_review_20261130/Supplementary figures/Figure_S*.pdf
 !/PharmState-Research/manuscript/utrecht_figure_review_20261130/work/
 !/PharmState-Research/manuscript/utrecht_figure_review_20261130/work/atlas_current/
 !/PharmState-Research/manuscript/utrecht_figure_review_20261130/work/atlas_current/home.png
@@ -325,3 +311,22 @@ __pycache__/
 *.pyc
 *.log
 
+
+# Keep editorial documents and submission bundles local.
+*.doc
+*.docx
+*.pdf
+*.zip
+/reproduce/supplementary_tables.py
+
+# Initial submission research materials
+!/reproduce/initial_submission_20261202/
+!/reproduce/initial_submission_20261202/data/
+!/reproduce/initial_submission_20261202/README.md
+!/reproduce/initial_submission_20261202/Supplementary_Tables_S1-S9.xlsx
+!/reproduce/initial_submission_20261202/data/S8_deletion_estimates.csv
+!/reproduce/initial_submission_20261202/data/S8_line_counts.csv
+!/reproduce/initial_submission_20261202/data/S8_line_counts_after_deletion.csv
+!/reproduce/initial_submission_20261202/data/S9_line_summaries.csv
+!/reproduce/initial_submission_20261202/reproduce_tables.py
+!/reproduce/initial_submission_20261202/requirements.txt

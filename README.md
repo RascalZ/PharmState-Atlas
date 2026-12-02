@@ -1,30 +1,29 @@
 # PharmState Atlas
 
-**A research companion for drug signatures and in vitro response in patient-derived tumor models.** The atlas connects a drug signature to cell states within a donor or culture line and, where available, to a measured response in that same model. The accompanying paper is *Single-cell drug signatures track transcriptional states in patient-derived cultures, but their predictive value across donors remains uncertain*.
+Research materials for *Cell-line-derived drug signatures track transcriptional states in patient-derived tumor cultures with uncertain cross-donor predictive value*. The [research snapshot for the 2 December 2026 initial submission](https://github.com/RascalZ/PharmState-Atlas/tree/research-20261202-initial-submission) contains the supplementary tables, derived inputs and analysis code. PharmState Atlas is the **Companion Evidence Browser** for this study.
 
 | Research material | Entry point |
 | --- | --- |
-| Author-reviewed manuscript, v3.2, 30 November 2026 | [Manuscript PDF](PharmState-Research/manuscript/utrecht_v3.2_20261130/作者审定稿_v3.2.pdf) · [Editable Word file](PharmState-Research/manuscript/utrecht_v3.2_20261130/作者审定稿_v3.2.docx) |
-| Six main figures and supplementary figures S1–S18 | [Figure and source guide](docs/analysis.md) · [Supplementary figure booklet](PharmState-Research/manuscript/utrecht_v3.2_20261130/Supplementary_Figures_S1-S18.pdf) |
-| Data and methods | [Source editions, assay definitions and access](docs/data-sources.md) · [Analysis scripts and tables](PharmState-Research/exploration/) |
-| Interactive database | [Website source](PharmState%20Atlas/) · [Build and run the local preview](docs/local-preview.md) · [OpenAPI definition](PharmState%20Atlas/web/public/openapi.json) |
+| Supplementary Tables S1–S9 | [Download the Excel workbook](reproduce/initial_submission_20261202/Supplementary_Tables_S1-S9.xlsx) |
+| Krieger whole-line prevalence and six-drug correlations (S8–S9) | [Code, four input tables and reproduction instructions](reproduce/initial_submission_20261202/) |
+| Utrecht held-out predictions and within-culture expression contrasts | [Figure and table guide](docs/analysis.md) · [Analysis files](PharmState-Research/exploration/) |
+| Original data and methods | [Source studies, assay definitions and access](docs/data-sources.md) |
+| Companion Evidence Browser | [Website source](PharmState%20Atlas/) · [Local preview and Utrecht data restoration](docs/local-preview.md) · [API definition](PharmState%20Atlas/web/public/openapi.json) |
 
-The catalog contains 11 studies. Seven contribute 747 searchable records in this edition. The records comprise 483 figure-source comparisons, 132 culture-by-signature scores and 132 measured assay observations. The latter include 72 pancreatic organoid–drug pairs and 60 repeated irinotecan measurements on 19 colorectal organoid lines from 18 donors. Record counts describe different experimental units.
+## Reproduce the submission results
 
-The six tools on the English website are **Cell-cycle RNA contrasts**, **Matched gene sets**, **Joint-low state comparison**, **Pathway explorer**, **Paired drug response** and **Signature overlap**. The homepage links each of five tumor-site categories to its anatomical illustration and study records. The manuscript PDF preserves the version of the interface used for Figure 6.
+From the repository root, run the following commands. The first check uses the Python standard library. It verifies file fingerprints, workbook contents, the frozen browser snapshot and the original two-model Utrecht comparison. The second check reads the workbook, recalculates the Utrecht metrics and secondary-cohort summaries, and runs the submitted Krieger code against its line-level inputs. The Krieger code uses 20,000 paired donor resamples for each interval.
 
-## Verify the paper from a clean checkout
-
-```powershell
-git clone https://github.com/RascalZ/PharmState-Atlas.git
-cd PharmState-Atlas
+```shell
 python -X utf8 reproduce/verify.py
+python -m pip install openpyxl -r reproduce/initial_submission_20261202/requirements.txt
+python -X utf8 reproduce/check_submission_results.py
 ```
 
-The check uses the Python standard library. It verifies the figure and table fingerprints, repository copies of the tool inputs and the drug-response result from Supplementary Table S4. Repeated lines from a held-out donor receive equal weight within that donor before averaging across donors. The expected mean absolute errors are **0.10449** for cell cycle alone and **0.11274** after adding the irinotecan signature.
+To keep the three output CSVs from the Krieger analysis, run `python reproduce/initial_submission_20261202/reproduce_tables.py --output results`. Cell-level rescoring and estimation of new thresholds require the corresponding study inputs. [Krieger input and output definitions](reproduce/initial_submission_20261202/README.md)
 
-The release stores derived research tables. The 60 source observations from Utrecht can be reconstructed from the authors’ Table S2 workbook. Instructions cover the hash-checked download, complete tool verification and local database setup. [Local preview and data restoration](docs/local-preview.md)
+## Companion Evidence Browser
 
-## Release scope
+The browser catalog registers 11 studies. Seven contribute 747 searchable records comprising 483 figure-source comparisons, 132 culture-by-signature scores and 132 measured assay observations. The assay observations comprise 72 pancreatic organoid–drug pairs and 60 irinotecan measurements on 19 colorectal organoid lines from 18 donors. Supplementary Tables S6–S9 are available in the workbook and are separate from this record count.
 
-The paper is v3.2. The separate website catalog release is `r1-table1-20261124-s6` and the analysis snapshot is `pharmstate-tools-20261130`. The catalog is designated `local_preview`. The frozen eligibility decisions continue to govern use of each study. Cell-level reruns also require the corresponding expression inputs, assay metadata and study-specific protocols. [Eligibility errata](PharmState-Research/cohort/eligibility_errata_20261104.json) · [Release decision](PharmState-Research/current_repair_release.json)
+The website catalog edition is `r1-table1-20261124-s6` and the tool snapshot is `pharmstate-tools-20261130`. The catalog is designated `local_preview`. The eligibility decisions document the permitted use of each study. [Eligibility errata](PharmState-Research/cohort/eligibility_errata_20261104.json) · [Scientific release record](PharmState-Research/current_repair_release.json)
