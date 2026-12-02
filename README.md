@@ -10,6 +10,10 @@ Research materials for *Cell-line-derived drug signatures track transcriptional 
 | Original data and methods | [Source studies, assay definitions and access](docs/data-sources.md) |
 | Companion Evidence Browser | [Website source](PharmState%20Atlas/) · [Local preview and Utrecht data restoration](docs/local-preview.md) · [API definition](PharmState%20Atlas/web/public/openapi.json) |
 
+## Code license
+
+The original PharmState Atlas code is released under the [MIT License](LICENSE). Third-party software, datasets, gene sets and artwork are subject to their respective source terms. [Sources and attributions](docs/data-sources.md)
+
 ## Reproduce the submission results
 
 From the repository root, run the following commands. The first check uses the Python standard library. It verifies file fingerprints, workbook contents, the frozen browser snapshot and the original two-model Utrecht comparison. The second check reads the workbook, recalculates the Utrecht metrics and secondary-cohort summaries, and runs the submitted Krieger code against its line-level inputs. The Krieger code uses 20,000 paired donor resamples for each interval.

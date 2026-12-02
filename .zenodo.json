@@ -1,0 +1,11 @@
+{
+  "title": "PharmState Atlas: analysis scripts and companion evidence browser",
+  "creators": [
+    {
+      "name": "PharmState Atlas contributors"
+    }
+  ],
+  "description": "Research software for the study of cell-line-derived drug signatures in patient-derived tumor cultures. This release contains the analysis and reproduction scripts and the source of the PharmState Atlas companion evidence browser. The MIT License covers original project code. Third-party software, study data, gene sets and artwork are subject to their respective source terms as documented in the repository.",
+  "upload_type": "software",
+  "license": "mit"
+}

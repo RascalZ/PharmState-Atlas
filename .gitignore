@@ -4,6 +4,8 @@
 !/.gitignore
 !/.gitattributes
 !/README.md
+!/LICENSE
+!/.zenodo.json
 !/docs/
 !/docs/*.md
 !/reproduce/
